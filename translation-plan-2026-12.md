@@ -31,13 +31,13 @@
 
 ## 批次
 
-### [ ] 第 1 批：网站与章号
-- [ ] 清除过期的 `translation-lock.json` 锁
-- [ ] 按上表把 `text/` 051–086 重命名为 052–087，更新 `tools/contents.json`、`translation-progress.json` 的编号与文件名（先不翻译新章，051 和 105 在目录里先留位或暂不列出）
-- [ ] 把中文版 `工具/build_site.py` 和 `工具/site/`（app.js、style.css、interactive.*、cross.svg）移植到 `tools/`：首页（封面区、三卷封面、预告片、按部/卷分组的目录、附录区）、画廊页 gallery.html、地图集 atlas.html、阅读页（字号、日夜模式、朗读改用 ko-KR 语音、上一章/下一章、面包屑）；界面文字全部译成韩文
-- [ ] 把封面（`封面/*.jpg`）、正文插图（`图片/` → `docs/img/fig/`）、地图（`地图/`）、地图集、三维互动（`互动/huichang`、`互动/daqin` → `docs/interactive/`）、预告片（`docs/trailer.mp4`）复制进本仓库；韩文正文里引用中文站或 raw.githubusercontent 的地址全部改为本地路径
-- [ ] 重新生成网站，跑一遍本地链接检查，确认 0 个 404
-- [ ] 更新 README.md 的目录结构说明
+### [x] 第 1 批：网站与章号
+- [x] 清除过期的 `translation-lock.json` 锁
+- [x] 按上表把 `text/` 051–086 重命名为 052–087，更新 `tools/contents.json`、`translation-progress.json` 的编号与文件名（先不翻译新章，051 和 105 在目录里先留位或暂不列出）
+- [x] 把中文版 `工具/build_site.py` 和 `工具/site/`（app.js、style.css、interactive.*、cross.svg）移植到 `tools/`：首页（封面区、三卷封面、预告片、按部/卷分组的目录、附录区）、画廊页 gallery.html、地图集 atlas.html、阅读页（字号、日夜模式、朗读改用 ko-KR 语音、上一章/下一章、面包屑）；界面文字全部译成韩文
+- [x] 把封面（`封面/*.jpg`）、正文插图（`图片/` → `docs/img/fig/`）、地图（`地图/`）、地图集、三维互动（`互动/huichang`、`互动/daqin` → `docs/interactive/`）、预告片（`docs/trailer.mp4`）复制进本仓库；韩文正文里引用中文站或 raw.githubusercontent 的地址全部改为本地路径
+- [x] 重新生成网站，跑一遍本地链接检查，确认 0 个 404
+- [x] 更新 README.md 的目录结构说明
 
 ### [ ] 第 2 批：全章核对（无旧底本）
 - [ ] 007 军中乐
@@ -97,3 +97,4 @@
 ## 记录
 
 - 2026-12-14：制定计划，清点改动（约 11.4 万中文字需新译、重译或核对）。
+- 2026-12-14：完成第 1 批（网站与章号）。韩文 051–086 顺延为 052–087（含 translation-reviews 与正文内“第 N 章”交叉引用，附录 092/095/101 留待第 6 批）；051 德默特、105 附录十六在目录中先标“번역 준비 중”；移植中文版网站结构与交互（朗读改 ko-KR）；封面、插图、地图集、三维互动、预告片复制到 docs/ 自托管；新增 tools/check_links.py，本地链接 0 个 404。需作者核对：中文附录十四（103-附录14-走进大秦寺.md）“主要依据”一栏的章号似未随第 51 章插入而顺延（如埋碑仍写第 75 章、粥棚写第 53、69、71 章），韩文暂与中文保持一致。

@@ -1,29 +1,30 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>부록 13　회창 출주 3D 노선도 | 경(景)</title>
-<link rel="stylesheet" href="style.css">
-<script src="reader.js" defer></script>
+<meta name="theme-color" content="#f3ecdc">
+<title>부록 13　회창 출주: 3D 노선도 | 경(景)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=40856efa">
+<link rel="icon" href="img/icon.png">
+<link rel="prev" href="101.html"><link rel="next" href="103.html"><link rel="stylesheet" href="interactive.css?v=40856efa"><script src="interactive.js?v=40856efa" defer></script>
 </head>
-<body>
-<header class="bar">
-<a class="brand" href="index.html">경 <span>景</span></a>
-<nav aria-label="읽기 설정"><a href="index.html#contents">목차</a>
-<button id="theme" aria-label="야간 모드" aria-pressed="false">◐</button>
-<button data-size="-1" aria-label="글자 작게">가−</button>
-<button data-size="1" aria-label="글자 크게">가+</button></nav>
+<body class="interactive-page">
+<script>try{if(localStorage.getItem('gyeong-dark')==='1')document.body.classList.add('dark');var fs=localStorage.getItem('gyeong-fs');if(fs)document.documentElement.style.setProperty('--fs',fs+'px');}catch(e){}</script>
+<header class="viewer-bar">
+<a class="viewer-brand" href="index.html">景</a>
+<h1>부록 13　회창 출주: 3D 노선도</h1>
+<nav aria-label="부록 이동"><a href="index.html#toc">목차</a><a href="101.html" title="부록 12　지도">이전</a><a href="103.html" title="부록 14　대진사 속으로: 3D 생활 공간">다음</a><button id="viewer-info">사용 안내</button><button id="viewer-fullscreen">전체 화면</button></nav>
 </header>
+<main class="viewer-stage"><iframe src="interactive/huichang/index.html?embed=1" title="부록 13　회창 출주: 3D 노선도" allow="fullscreen" allowfullscreen></iframe></main>
+<dialog id="viewer-explanation" aria-labelledby="viewer-info-title"><div class="dialog-heading"><h2 id="viewer-info-title">사용 안내와 근거</h2><button id="viewer-close">안내 닫기</button></div><article><!-- interactive: huichang -->
 
-<main class="reader">
-<article data-chapter="102" data-title="부록 13　회창 출주 3D 노선도">
-<header><h1>부록 13　회창 출주 3D 노선도</h1></header>
-<!-- interactive: huichang -->
+<p>장안의 개원문을 나서 하서를 따라 사주까지 간 뒤 막하연적을 지나 서주에서 길이 갈라진다. 경복은 상단을 따라 북쪽 천산 초원으로 들어가고, 영보는 총령을 넘어 박트리아와 목록을 거쳐 계속 서쪽 바그다드 본부로 간다. 이 지도는 소설 제77장부터 제86장까지의 가는 길을 보여 주며 850년에서 끝난다. 영보의 귀로와 에필로그의 케레이트부는 포함하지 않았다.</p>
 
-<p>장안의 개원문을 나서 하서를 따라 사주까지 간 뒤 막하연적을 지나 서주에서 길이 갈라진다. 경복은 상단을 따라 북쪽 천산 초원으로 들어가고, 영보는 총령을 넘어 박트리아와 목록을 거쳐 계속 서쪽 바그다드 본부로 간다. 이 지도는 소설 제76장부터 제85장까지의 가는 길을 보여 주며 850년에서 끝난다. 영보의 귀로와 에필로그의 케레이트부는 포함하지 않았다.</p>
-<p><strong><a href="https://ny83427.github.io/jing/互动/huichang/index.html">독립 3D 지도 열기</a></strong>. 독립 페이지는 전체 화면으로 살펴보기에 더 알맞으며, 아래에 삽입된 지도도 바로 사용할 수 있다.</p>
-<iframe src="https://ny83427.github.io/jing/互动/huichang/index.html" title="회창 출주: 회전·확대와 구간별 재생이 가능한 3D 노선도" loading="lazy" allow="fullscreen" allowfullscreen style="width:100%;height:820px;border:1px solid #bcb8a8;border-radius:8px;"></iframe>
+
 
 <h2>보는 법</h2>
 <ul>
@@ -42,14 +43,7 @@
 <li>지형: <a href="https://registry.opendata.aws/terrain-tiles/">AWS Terrain Tiles</a>(Mapzen/Tilezen).</li>
 <li>그래픽 엔진: <a href="https://maplibre.org/">MapLibre GL JS</a>. 프로그램과 라이선스는 저장소에 함께 보존되어 있다.</li>
 <li>노선 기초: 이 책 부록 12와 저장소의 <code>工具/地图/places.js</code>, <code>maps.js</code>. 정확한 옛길은 엄경망의 『당대교통도고』와 담기양 주편 『중국역사지도집』 제5책을 참고할 수 있다.</li>
-</ul>
-<hr />
-<p><strong>판본</strong> v0.1　<strong>최종 수정</strong> 2026-11-29(미국 중부시간)　<strong>상태</strong> 3D 시뮬레이션(저자 심사 대기)</p>
-</article>
-<nav class="chapter-nav" aria-label="장 이동">
-<a href="101.html">이전 장</a><a href="index.html#contents">목차</a><a href="103.html">다음 장</a>
-</nav>
-</main>
-
+</ul></article></dialog>
+<script src="app.js?v=40856efa"></script>
 </body>
 </html>

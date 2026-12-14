@@ -1,0 +1,24 @@
+/* 지도·모형 부록이 함께 쓰는 전체 창 틀. 본문 읽기 화면은 바꾸지 않는다. */
+html:has(.interactive-page){height:100%;overflow:hidden}
+body.interactive-page{margin:0;width:100%;height:100dvh;overflow:hidden;display:grid;grid-template-rows:52px minmax(0,1fr);background:#17221e;color:#ede9de;font:16px/1.6 system-ui,-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+.viewer-bar{display:flex;align-items:center;gap:20px;padding:0 20px;border-bottom:1px solid #ffffff20;background:#17221e;min-width:0;z-index:1}
+.viewer-brand{font:30px "Ma Shan Zheng",Georgia,"Songti SC",serif;text-decoration:none;color:#ede9de}
+.viewer-bar h1{margin:0;font:16px/1.4 system-ui;letter-spacing:1px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
+.viewer-bar nav{margin-left:auto;display:flex;align-items:center;gap:16px;white-space:nowrap}
+.viewer-bar a,.viewer-bar button{color:#ede9de;font-size:14px;text-decoration:none}
+.viewer-bar button{padding:4px 9px;border:1px solid #ffffff40;border-radius:4px;background:transparent;cursor:pointer;font-family:inherit}
+.viewer-bar a:focus-visible,.viewer-bar button:focus-visible{outline:2px solid #d9b777;outline-offset:3px}
+.viewer-stage{width:100%;height:100%;min-height:0}
+.viewer-stage iframe{display:block;width:100%;height:100%;border:0}
+#viewer-explanation{box-sizing:border-box;max-height:85dvh;width:min(760px,calc(100% - 24px));padding:24px 30px;border:1px solid #9b9e8e;border-radius:10px;background:#f5f0e5;color:#2e3932;line-height:1.85}
+#viewer-explanation::backdrop{background:#07100bc4}
+.dialog-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:-24px;padding:12px 0;background:#f5f0e5}
+.dialog-heading h2{margin:0;font-size:21px}
+.dialog-heading button{font:14px system-ui;padding:7px 12px;cursor:pointer;color:#2e3932;background:#e8e6d9;border:1px solid #b6baa7;border-radius:4px}
+#viewer-explanation article{font-size:16px}
+#viewer-explanation article h2{font-size:20px;margin:25px 0 10px}
+#viewer-explanation article p{margin:12px 0;text-indent:0}
+#viewer-explanation table{font-size:14px;width:100%;border-collapse:collapse}
+#viewer-explanation th,#viewer-explanation td{padding:7px;border-bottom:1px solid #d6d5c5;text-align:left}
+#viewer-explanation a{color:#885f28}
+@media(max-width:700px){.viewer-bar{gap:10px;padding:0 10px}.viewer-bar h1{font-size:14px;letter-spacing:0}.viewer-bar nav{gap:9px}.viewer-bar nav a[title]{display:none}.viewer-bar button{padding:4px 6px;font-size:13px}.viewer-bar nav a{font-size:13px}.viewer-brand{font-size:26px}#viewer-explanation{padding:16px}.dialog-heading{top:-16px}}

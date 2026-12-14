@@ -1,29 +1,30 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>부록 14　대진사 속으로 | 경(景)</title>
-<link rel="stylesheet" href="style.css">
-<script src="reader.js" defer></script>
+<meta name="theme-color" content="#f3ecdc">
+<title>부록 14　대진사 속으로: 3D 생활 공간 | 경(景)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=40856efa">
+<link rel="icon" href="img/icon.png">
+<link rel="prev" href="102.html"><link rel="next" href="104.html"><link rel="stylesheet" href="interactive.css?v=40856efa"><script src="interactive.js?v=40856efa" defer></script>
 </head>
-<body>
-<header class="bar">
-<a class="brand" href="index.html">경 <span>景</span></a>
-<nav aria-label="읽기 설정"><a href="index.html#contents">목차</a>
-<button id="theme" aria-label="야간 모드" aria-pressed="false">◐</button>
-<button data-size="-1" aria-label="글자 작게">가−</button>
-<button data-size="1" aria-label="글자 크게">가+</button></nav>
+<body class="interactive-page">
+<script>try{if(localStorage.getItem('gyeong-dark')==='1')document.body.classList.add('dark');var fs=localStorage.getItem('gyeong-fs');if(fs)document.documentElement.style.setProperty('--fs',fs+'px');}catch(e){}</script>
+<header class="viewer-bar">
+<a class="viewer-brand" href="index.html">景</a>
+<h1>부록 14　대진사 속으로: 3D 생활 공간</h1>
+<nav aria-label="부록 이동"><a href="index.html#toc">목차</a><a href="102.html" title="부록 13　회창 출주: 3D 노선도">이전</a><a href="104.html" title="부록 15　삼위몽도찬: 이중 언어 대조와 두 가지 창법">다음</a><button id="viewer-info">사용 안내</button><button id="viewer-fullscreen">전체 화면</button></nav>
 </header>
-
-<main class="reader">
-<article data-chapter="103" data-title="부록 14　대진사 속으로">
-<header><h1>부록 14　대진사 속으로</h1></header>
-<!-- interactive: daqin -->
+<main class="viewer-stage"><iframe src="interactive/daqin/index.html?embed=1" title="부록 14　대진사 속으로: 3D 생활 공간" allow="fullscreen" allowfullscreen></iframe></main>
+<dialog id="viewer-explanation" aria-labelledby="viewer-info-title"><div class="dialog-heading"><h2 id="viewer-info-title">사용 안내와 근거</h2><button id="viewer-close">안내 닫기</button></div><article><!-- interactive: daqin -->
 
 <p>사찰 문 앞의 등불 하나에서 경방의 긴 책상 하나까지, 예배당의 찬사에서 약장 위 두 문자까지. 이 3D 원락은 독자가 소설 속 인물들이 예배하고 경전을 번역하며 거주하고 밥을 짓고 구제하고 진료한 공간을 알아보도록 돕는다.</p>
-<p><strong><a href="https://ny83427.github.io/jing/互动/daqin/index.html">독립 3D 장면 열기</a></strong>. 먼저 사찰 전체를 내려다본 뒤 장소를 누르기를 권한다. 경방·약방·진료처·부엌·거처·예배당은 모두 지붕을 벗겨 내부 배치를 살펴볼 수 있다.</p>
-<iframe src="https://ny83427.github.io/jing/互动/daqin/index.html" title="대진사 속으로: 회전·지붕 제거와 장소별 관찰이 가능한 3D 생활 공간" loading="lazy" allow="fullscreen" allowfullscreen style="width:100%;height:860px;border:1px solid #bcb8a8;border-radius:8px;"></iframe>
+
+
 
 <h2>보는 법</h2>
 <ul>
@@ -105,14 +106,7 @@
 <p>약방과 진료처를 앞마당 양쪽에 따로 둔 것은 이번 시뮬레이션의 배치다. 제21장에서 환자는 손상된 정전 동쪽 절반에 격리되어 있었으므로, 새로 더한 방을 전서 내내 사용한 의원으로 이해해서는 안 된다. 죽막은 방 거리로 옮긴 뒤의 단계를 사용했다. 사찰 안의 침상은 이스 가족이나 영보 가족이 평생 같은 곳에 살았다는 뜻이 아니다. 영보는 혼인 뒤 방 남쪽에 별도의 거처가 있었다.</p>
 <p>서로 다른 시대의 공간과 인물을 합쳐 생활상을 설명했다. 그림 속 작은 인물상은 활동을 나타낼 뿐 전서의 인물이 같은 날 모였다는 뜻이 아니다. 약재·기구와 진료 장면은 문학적 전시이며 약 사용이나 의료 조작의 지침을 제공하지 않는다.</p>
 <h2>프로그램과 탐색</h2>
-<p>장면은 Three.js로 그렸고 프로그램과 라이선스는 저장소에 함께 보존되어 있다. 로그인하거나 비공개 미리보기 사이트를 호출할 필요가 없다. WebGL을 지원하면 하드웨어 3D 렌더링을 사용하고, 지원하지 않으면 SVG 호환 렌더링으로 전환되어 일부 빛과 그림자 및 텍스처가 단순화된다. 오래된 브라우저는 ES 모듈을 지원하지 않을 수 있으므로 비교적 최신 Chrome·Edge·Firefox·Safari 사용을 권한다.</p>
-<hr />
-<p><strong>판본</strong> v0.1　<strong>최종 수정</strong> 2026-11-29(미국 중부시간)　<strong>상태</strong> 소설 공간 시뮬레이션(저자 심사 대기)</p>
-</article>
-<nav class="chapter-nav" aria-label="장 이동">
-<a href="102.html">이전 장</a><a href="index.html#contents">목차</a><a href="104.html">다음 장</a>
-</nav>
-</main>
-
+<p>장면은 Three.js로 그렸고 프로그램과 라이선스는 저장소에 함께 보존되어 있다. 로그인하거나 비공개 미리보기 사이트를 호출할 필요가 없다. WebGL을 지원하면 하드웨어 3D 렌더링을 사용하고, 지원하지 않으면 SVG 호환 렌더링으로 전환되어 일부 빛과 그림자 및 텍스처가 단순화된다. 오래된 브라우저는 ES 모듈을 지원하지 않을 수 있으므로 비교적 최신 Chrome·Edge·Firefox·Safari 사용을 권한다.</p></article></dialog>
+<script src="app.js?v=40856efa"></script>
 </body>
 </html>

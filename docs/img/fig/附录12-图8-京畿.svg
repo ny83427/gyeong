@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg class="map" id="svg-m5" viewBox="0 0 640 520" width="640" height="520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="京畿"><style>.map{display:block;font-family:"Noto Serif SC","Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif}
+.map .sea{fill:#cddbe4}
+.map .land{fill:#f6f3ea;stroke:#9fb2bf;stroke-width:.8}
+.map .grat{fill:none;stroke:#ffffff;stroke-width:.7;opacity:.55}
+.map .mtn{fill:#d6c3a2;opacity:.62}
+.map .plateau{fill:#e6dcc8;opacity:.4}
+.map .desert{fill:#ecdcae;opacity:.85}
+.map .basin{fill:none}
+.map .lake{fill:#cddbe4;stroke:#9fb2bf;stroke-width:.6}
+.map .river{fill:none;stroke:#6b97b8;stroke-width:.9;opacity:.85}
+.map .river.big{stroke-width:1.5}
+.map .route{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.map .pt{stroke:#fff;stroke-width:1.6}
+.map text{paint-order:stroke;stroke:#f6f3ea;stroke-width:3.6px;stroke-linejoin:round}
+.map .pl{fill:#1d1c1a;font-weight:500}
+.map .pl.r1{font-weight:700}
+.map .region{fill:#7b6f5f;font-weight:600;opacity:.85}
+.map .terr{fill:#86653d;font-weight:500}
+.map .water{fill:#3d6b8e;font-weight:500;stroke:#cddbe4}
+.map .badge circle{fill:#fff;stroke:#1d1c1a;stroke-width:1.4}
+.map .badge text{fill:#1d1c1a;font-weight:700;stroke:none;font-family:"Noto Sans SC","Noto Sans CJK SC",sans-serif}
+.map .scale rect{fill:#ffffffd0;stroke:none}
+.map .scale path{fill:none;stroke:#1d1c1a;stroke-width:1.6}
+.map .scale text{fill:#1d1c1a;stroke:none;font-family:"Noto Sans SC","Noto Sans CJK SC",sans-serif}
+.city .cfield{fill:#efeadd}
+.city .cwall{fill:#fbf9f3;stroke:#6b5a45;stroke-width:3}
+.city .cward{fill:#e6dcc6}
+.city .cward.st{fill:#efcdbf}
+.city .cward.yn{fill:#b3261e}
+.city .cmarket{fill:#dcc58e}
+.city .cpalace{fill:#d3c8b6;stroke:#9c8b72;stroke-width:1}
+.city .cimp{fill:#ddd3c2}
+.city .cwater{fill:#bcd2e0;stroke:#8fb0c6}
+.city .cw{fill:#7a6e5e;stroke:#e6dcc6;stroke-width:2.5px}
+.city .cw.st{fill:#5e1712;font-weight:700;stroke:#efcdbf}
+.city .cw.yn{fill:#fff;stroke:none;font-weight:700}
+.city .cw.big{fill:#4b3d24;font-weight:700;stroke:#dcc58e}
+.city .csub{fill:#5e1712;stroke:none;font-weight:500}
+.city .csub.yn{fill:#fff}
+.city .cpl{fill:#4b3d30;font-weight:700;stroke:none}
+.city .cterr{fill:#86653d;stroke:#efeadd}
+.city .cstreet{fill:#8a7d6a;stroke:#fbf9f3;letter-spacing:6px}
+.city .cgate{fill:#fbf9f3;stroke:#6b5a45;stroke-width:2}
+.city .cgate.key{fill:#b3261e;stroke:#b3261e}
+.city .cgl{fill:#4b3d30;stroke:#efeadd}
+.city .cgl.key{fill:#b3261e;font-weight:700}
+.city .cnote{fill:#5b5852;stroke:#efeadd}
+.city .croad{fill:none;stroke:#5b5852;stroke-width:1.6;stroke-dasharray:5 4}
+.city .ccross{fill:none;stroke:#6b5a45;stroke-width:1.6}
+</style><defs><marker id="m5-ab3261e" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker><marker id="m5-aa86b00" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a86b00"/></marker></defs><rect class="sea" width="640" height="520"/><path class="grat" d="M0,147L31.2,147.7L640,146.7"/><path class="land" d="M0,0L640,0L640,520L0,520Z"/><path class="river" d="M0,349.5L5.3,353.1L8.3,354.3L11.4,353.9L14.5,352.5L17.5,351.8L25.7,357.1L32.7,358.9L68.7,359.6L74.9,360.7L85.5,365.2L91.5,366.3L104.7,364.6L111.5,364.7L116.7,367.7L120.5,370.6L132.7,376.4L138,378.1L152,379.4L160,379L170,375.1L176.4,377.1L188.1,382.6L198,383.5L201.2,384.9L207.8,394.5L209.4,396.2L259.5,401L282.7,398.8L289.4,401.1L295.8,404.4L302.1,406L308.8,403.1L312.1,405.2L314.9,404.6L317.9,403.3L321.8,403.1L324.8,404.6L330.5,409.2L333.9,410.2L359,407.8L380.6,408.7L385.8,406.6L389.7,402.8L393.8,400.4L398.8,399.1L418.3,398.1L424.9,396.5L427.6,393L430.5,391.5L446.2,375.9L457.3,371.6L464.9,365.6L467.4,364.9L471,363L487.1,351.3L503.5,344.3L517.8,340.5L528.4,333.3L544.2,328.1L549.7,321.3L555.6,322L564.5,325.7L576.4,334.4L578.1,334.9L584,334.7L586.7,334.1L589.9,332.7L592.9,330.8L595.1,328.9L597.2,325.3L597.8,322.4L598.1,319.6L599.5,316.4L600.7,315.3L606.9,311.9L606.9,309.8L604.7,308.6L603.3,307.2L602.3,305.3L601.3,302.7L611.9,297.6L618.1,295.9L622.7,297.2L627,299.8L632.6,300.7L637.2,298.9L638.3,293.6L640,294.2"/><path class="river" d="M0,1.6L66.9,29.9L78.8,33.2L90.7,33.7L108.7,28.1L122.3,26.4L140.4,20.7L148.4,21.1L164.1,26.3L175.7,28.1L184.4,31.3L187,33.2L189.2,37.4L190.4,41.4L192.1,44.4L202.5,47.3L222.8,59.1L239,61.6L243.1,63.4L245,65.4L246.5,70.2L246.9,71.3L247.7,72.5L248.7,73.8L250.1,75.1L247.9,75.8L242.6,79.8L244.1,90.6L242.7,101.5L243.1,110.9L250,117.7L252.6,119.4L256.5,118.9L260.3,117.9L264.7,117.7L268,119.5L277.5,129.1L291.2,139.3L299.7,143.8L306.9,144.8L304.3,151.8L303.3,153.8L306.8,153.2L308.5,154.1L312,161.3L313.2,167.2L315.3,170.7L320,175L330.7,181.2L375.3,214.6L375.5,214.2L379.4,214.3L380.6,214.6L387.4,218.5L389.3,220.1L392.7,224.6L394.3,227.7L396.8,235.2L398.3,238L412,251.9L422.4,267.8L424.7,273.9L426.2,275.1L428.6,275.8L473.6,310.9L478.9,312.6L492,313.8L499.1,317.4L502.2,317.6L508,317.2L509.6,317.9L512.1,320.9L513.6,321.6L515.4,319.6L516.4,318.1L516.4,317.1L518.9,319.2L522.9,324.1L525.7,326L528.8,326.7L539.5,325.9L542.6,325.2L548.7,322.1"/><text class="terr" x="340.4" y="483.8" font-size="14" letter-spacing="2.1" text-anchor="middle">秦 岭</text><text class="terr" x="517.1" y="476.5" font-size="11" letter-spacing="1.6" text-anchor="middle">终南山</text><text class="water" x="245.6" y="359.0" font-size="12" letter-spacing="1.8" text-anchor="middle">渭 水</text><text class="water" x="407.5" y="195.0" font-size="11" letter-spacing="1.6" text-anchor="middle" transform="rotate(-50 407.5 195.0)">泾 水</text><text class="terr" x="72.0" y="98.9" font-size="11" letter-spacing="1.6" text-anchor="middle">陇 山 方 向</text><path class="route" d="M94.392,305.747C94.392,305.747,156.767,338.398,191.443,352.287C229.269,367.438,275.11,379.841,313.224,391.94C346.801,402.599,377.11,413.938,408.181,421.314C437.209,428.205,476.437,445.196,493.742,435.663C507.103,428.302,513.766,387.977,513.766,387.977" stroke="#b3261e" stroke-width="3" marker-end="url(#m5-ab3261e)" opacity="0.9"/><path class="route" d="M95.593,299.869C95.593,299.869,203.011,322.405,260.272,333.513C322.445,345.573,455.166,369.315,455.166,369.315" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m5-ab3261e)" opacity="0.9"/><path class="route" d="M513.766,387.977C513.766,387.977,471.521,374.715,451.294,358.833C423.973,337.38,399.328,295.979,372.599,260.717C342.712,221.289,323.084,167.995,281.071,132.844C231.818,91.635,85.882,40.031,85.882,40.031" stroke="#a86b00" stroke-width="3" marker-end="url(#m5-aa86b00)" opacity="0.9"/><circle class="pt" cx="513.8" cy="388.0" r="5.5" fill="#b3261e"/><circle class="pt" cx="493.7" cy="435.7" r="4.5" fill="#b3261e"/><circle class="pt" cx="94.4" cy="305.7" r="4.5" fill="#b3261e"/><circle class="pt" cx="85.9" cy="40.0" r="4.5" fill="#a86b00"/><circle class="pt" cx="454.1" cy="375.2" r="3.5" fill="#b3261e"/><circle class="pt" cx="313.2" cy="391.9" r="3.5" fill="#b3261e"/><circle class="pt" cx="324.1" cy="303.4" r="3.5" fill="#b3261e"/><circle class="pt" cx="281.1" cy="132.8" r="3.5" fill="#b3261e"/><circle class="pt" cx="486.1" cy="302.9" r="3.5" fill="#b3261e"/><circle class="pt" cx="318.6" cy="424.7" r="3.5" fill="#a86b00"/><text class="pl r1" x="522.8" y="393.0" font-size="17" text-anchor="start">长安</text><text class="pl r2" x="502.7" y="449.7" font-size="15" text-anchor="start">香积寺</text><text class="pl r2" x="85.4" y="311.1" font-size="15" text-anchor="end">凤翔</text><text class="pl r2" x="76.9" y="45.4" font-size="15" text-anchor="end">泾州</text><text class="pl r3" x="446.1" y="371.2" font-size="13.5" text-anchor="end">清渠（约）</text><text class="pl r3" x="313.2" y="382.9" font-size="13.5" text-anchor="middle">武功</text><text class="pl r3" x="333.1" y="308.3" font-size="13.5" text-anchor="start">奉天</text><text class="pl r3" x="290.1" y="137.7" font-size="13.5" text-anchor="start">邠州</text><text class="pl r3" x="477.1" y="307.8" font-size="13.5" text-anchor="end">泾阳</text><text class="pl r3" x="327.6" y="429.6" font-size="13.5" text-anchor="start">盩厔</text><g class="badge"><circle cx="432.1" cy="391.2" r="9.5"/><text x="432.1" y="395.5" text-anchor="middle" font-size="12">1</text></g><g class="badge"><circle cx="473.7" cy="445.7" r="9.5"/><text x="473.7" y="450.0" text-anchor="middle" font-size="12">2</text></g><g class="badge"><circle cx="504.1" cy="288.9" r="9.5"/><text x="504.1" y="293.2" text-anchor="middle" font-size="12">3</text></g><g class="badge"><circle cx="533.8" cy="372.0" r="9.5"/><text x="533.8" y="376.3" text-anchor="middle" font-size="12">4</text></g><g class="badge"><circle cx="103.9" cy="52.0" r="9.5"/><text x="103.9" y="56.3" text-anchor="middle" font-size="12">5</text></g><g class="scale"><rect x="30.4" y="476" width="207.46524113276323" height="32" rx="3"/><path d="M38.4 496h147.5M38.4 491v5M185.9 491v5"/><text x="191.9" y="500" font-size="12.5">50 公里</text></g></svg>

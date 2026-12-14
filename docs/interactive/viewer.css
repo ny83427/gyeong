@@ -1,0 +1,40 @@
+/* 场景始终占据可用窗口；说明面板按需打开。 */
+html,body{height:100%;overflow:hidden}
+header{height:56px;padding:0 22px}
+main{position:relative;display:grid;grid-template-columns:minmax(0,1fr);height:calc(100dvh - 56px);min-height:0}
+html.embedded body>header{display:none}
+html.embedded main{height:100dvh}
+main>aside{display:none;min-height:0;overflow:auto;overscroll-behavior:contain}
+main.panel-open>aside{display:block}
+body.route-viewer main.panel-open{grid-template-columns:330px minmax(0,1fr)}
+body.temple-viewer main.panel-open{grid-template-columns:minmax(0,1fr) 350px}
+.map-area,.world{height:100%;min-height:0}
+#panel-toggle{font-size:14px;white-space:nowrap}
+.view-buttons button,.map-top button,.tools button,.tools label{font-size:14px}
+.scene-heading h1{font-size:34px}
+.scene-heading p{font-size:14px}
+.view-buttons{top:26px;right:22px;left:auto}
+.map-top{top:20px}
+.map-top .map-caption{margin-right:auto}
+.map-top{justify-content:flex-end}
+.intro,.chapter strong,#detail .lead{font-size:15px}
+aside details,#sources{font-size:14px}
+@media(max-width:1050px){.view-buttons{top:112px;left:24px;right:auto}.scene-heading{top:20px}.scene-heading h1{font-size:30px}}
+@media(max-width:700px){
+ header{height:52px;padding:0 14px}.brand span{display:none}.head-title{font-size:13px}.back,.atlas{font-size:13px}
+ main{height:calc(100dvh - 52px)}
+ body.route-viewer main.panel-open,body.temple-viewer main.panel-open{grid-template-columns:minmax(0,1fr)}
+ main.panel-open>aside{position:absolute;z-index:8;top:172px;bottom:145px;left:12px;right:12px;border:1px solid #89937c;border-radius:8px;padding:18px;box-shadow:0 8px 30px #0004}
+ .map-area,.world{height:100%;min-height:0}
+ .map-top{left:14px;right:55px;top:14px;gap:8px}.map-top .map-caption{display:none}
+ .tools{top:65px;left:14px;gap:6px}.tools label{display:none}
+ .terrain-label{display:none}
+ #story{left:14px;bottom:125px;width:min(340px,calc(100% - 28px));padding:12px 16px;max-height:32dvh;overflow:auto}
+ #story h2{font-size:23px;margin:2px 0 4px}#story p{font-size:14px}#story a{margin-top:6px;font-size:13px}
+ .transport{bottom:48px;left:12px;right:12px}.hint{font-size:11px;bottom:22px}
+ aside nav{display:grid;overflow:visible}.chapter{width:100%;flex:auto}.chapter small{font-size:13px}
+ .scene-heading{left:16px;top:14px}.scene-heading h1{font-size:28px}.scene-heading p{display:none}
+ .view-buttons{top:95px;left:12px;right:12px;gap:5px}.view-buttons button{padding:7px;font-size:13px}
+ .compass{top:19px;right:18px}.bottom-bar{left:12px;right:12px;gap:8px}.times{gap:10px}.times button,#tour{font-size:12px}
+ #place-nav{grid-template-columns:repeat(3,1fr)}#place-nav button{font-size:14px}
+}

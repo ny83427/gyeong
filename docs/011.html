@@ -1,28 +1,30 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3ecdc">
 <title>제11장　아하드 | 경(景)</title>
-<link rel="stylesheet" href="style.css">
-<script src="reader.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=40856efa">
+<link rel="icon" href="img/icon.png">
+<link rel="prev" href="010.html"><link rel="next" href="012.html">
 </head>
-<body>
-<header class="bar">
-<a class="brand" href="index.html">경 <span>景</span></a>
-<nav aria-label="읽기 설정"><a href="index.html#contents">목차</a>
-<button id="theme" aria-label="야간 모드" aria-pressed="false">◐</button>
-<button data-size="-1" aria-label="글자 작게">가−</button>
-<button data-size="1" aria-label="글자 크게">가+</button></nav>
-</header>
+<body class="">
+<script>try{if(localStorage.getItem('gyeong-dark')==='1')document.body.classList.add('dark');var fs=localStorage.getItem('gyeong-fs');if(fs)document.documentElement.style.setProperty('--fs',fs+'px');}catch(e){}</script>
 
-<main class="reader">
-<article data-chapter="011" data-title="제11장　아하드">
-<header><p class="edition">제3권　총령길</p><h1>제11장　아하드</h1></header>
-<blockquote>
-<p>승수 나함과 대덕 급렬, 그리고 서방 금국의 귀한 후예요 속세를 벗어난 고승들이 함께 오묘한 법망을 떨치고 끊어진 맥을 이어 지켰다.</p>
-<p>― 「대진경교유행중국비」</p>
-</blockquote>
+<header class="bar">
+  <a href="index.html" class="brand">景</a>
+  <span class="crumb">제1부　아라하 · 제3권　총령길</span>
+  <span class="tools"><button id="tts-btn" title="이 장 낭독" hidden>▶ 낭독</button><button data-act="smaller" title="글자 작게">가−</button><button data-act="bigger" title="글자 크게">가＋</button><button data-act="dark" title="주간/야간">◐</button></span>
+</header>
+<main class="reader" data-slug="011.html" data-title="제11장　아하드">
+  
+  <div class="vol-title">제3권　총령길</div>
+  <h1>제11장　아하드</h1>
+  <article>
 <p>아하드 장로의 마을은 크테시폰에서 북쪽으로 닷새 길이었다.</p>
 <p>백부는 그들이 다녀오는 것을 허락하고 본부의 젊은 집사 하나를 길잡이로 붙였다. 단씨네 일곱째도 따라가겠다고 했다. 자신이 데리고 나온 사람이니 한 걸음도 떨어지지 않겠다고 했다. 허경은 본부에 남아 낙타와 짐을 지켰다.</p>
 <p>배 한 척을 빌려 강을 거슬러 올라갔다. 물을 거스르는 배는 느렸다. 뱃사공이 강가에서 밧줄을 당기며 한 걸음씩 나아갔다. 양안에는 대추야자나무와 갈대, 밀을 거둬 그루터기만 남은 밭이 이어졌다.</p>
@@ -186,11 +188,21 @@
 <p>“주여, 신을 기우는 노인에게 자비를 베푸소서.”</p>
 <p>단씨네 일곱째는 곁에서 말을 타고 들었으나 말하지 않았다. 잠시 뒤 자기 펠트 모자를 벗어 경정의 머리에 씌웠다.</p>
 <p>앞에는 총령이 있었다.</p>
-</article>
-<nav class="chapter-nav" aria-label="장 이동">
-<a href="010.html">이전 장</a><a href="index.html#contents">목차</a><a href="012.html">다음 장</a>
-</nav>
+  </article>
+  <p class="ver">중국어 원고 판본 v0.3　상태 개정고 (작가 확정) · 이 장 약 6,052자</p>
+  <nav class="pn"><a href="010.html" rel="prev">← 제10장　나무 십자가</a><a href="index.html#toc" class="up">목차</a><a href="012.html" rel="next">제12장　당나라 글자 →</a></nav>
 </main>
+<div id="tts-bar" class="tts-bar" hidden>
+  <button data-tts="prev" title="이전 단락">⏮</button>
+  <button data-tts="toggle" class="tts-main" title="재생/일시 정지">❚❚</button>
+  <button data-tts="next" title="다음 단락">⏭</button>
+  <button data-tts="stop" title="정지">■</button>
+  <label>속도<select data-tts="rate"><option value="0.8">0.8×</option><option value="1" selected>1.0×</option><option value="1.2">1.2×</option><option value="1.5">1.5×</option><option value="1.8">1.8×</option></select></label>
+  <label class="tts-voice">목소리<select data-tts="voice"></select></label>
+  <label class="tts-auto"><input type="checkbox" data-tts="auto" checked>다 읽으면 다음 장으로</label>
+  <span class="tts-tip">낭독 중에 단락을 누르면 그 단락부터 읽습니다</span>
+</div>
 
+<script src="app.js?v=40856efa"></script>
 </body>
 </html>
