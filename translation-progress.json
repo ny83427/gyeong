@@ -631,12 +631,12 @@
     {
       "id": "048",
       "source": "048-卷08-章48-吕秀岩.md",
-      "source_sha256": "7048fe4862c3889f3de9cb0418b6f387d2380326ccbc0716224ce626e5bc6e16",
+      "source_sha256": "493ecb4d8c90987b02927bb2feea67c6bd851b59524c400b7ab6c7872bfdb860",
       "translation": "text/048-제48장-여수암.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
       "source_path": "正文/048-卷08-章48-吕秀岩.md",
-      "translation_sha256": "50bb1ce86960912ffcf12de3629899afa5cf4fa573b34f227938cb630df6c6e7",
+      "translation_sha256": "36783d13c3def37e9f44217c5eb51c8b1d1cc4a13cde40011a84f820ce3ce002",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/048.json"
@@ -657,12 +657,12 @@
     {
       "id": "050",
       "source": "050-卷08-章50-郭子仪.md",
-      "source_sha256": "b3c2940fff0f7f2bbedbc36a65743cfd543bbc13f3e66f5fc331f971393f84b5",
+      "source_sha256": "66bb23565d5ca90fbc3bb4c98a9ffb954ed9164239579b654a630af9348f4df6",
       "translation": "text/050-제50장-곽자의.md",
       "status": "reviewed",
-      "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
       "source_path": "正文/050-卷08-章50-郭子仪.md",
-      "translation_sha256": "e5f399e4b48ea2ba04ed03d173adbe9b518803b358d6b5e8be77515dec2add39",
+      "translation_sha256": "9ba59b4b264f6138467c2734bb05bf4f4381b5e899a101f53799f2139c658ba0",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/050.json"
@@ -671,18 +671,24 @@
       "id": "051",
       "source": "051-卷08-章51-德默特.md",
       "source_path": "正文/051-卷08-章51-德默特.md",
-      "translation": null,
-      "status": "pending_new_translation"
+      "translation": "text/051-제51장-데메트.md",
+      "status": "reviewed",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
+      "source_sha256": "2dfd6bfbd8a83df97c1b6a61f84fed60cbb04697794bffdfe0aa320caa8e20a7",
+      "translation_sha256": "3dd53d57f81ad8d011953102c4b163a14d24f67d501f59c4411a10c1c9d65d16",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/051.json"
     },
     {
       "id": "052",
-      "source": "051-卷08-章51-伊斯.md",
-      "source_sha256": "3dc938fe98e272db41d3180f496a92b877e15e9cb30396494b288b86d9bf3a47",
+      "source": "052-卷08-章52-伊斯.md",
+      "source_sha256": "752504755e705fb5a50ffa295366c8133f6720121d2c2c236a5d8590b98f0367",
       "translation": "text/052-제52장-이사.md",
       "status": "reviewed",
-      "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
-      "source_path": "正文/051-卷08-章51-伊斯.md",
-      "translation_sha256": "08398a063cbe9aab7edffd51389da1b7ed1b189b032926b7a17361a6bf60c57c",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
+      "source_path": "正文/052-卷08-章52-伊斯.md",
+      "translation_sha256": "4ea33f3fc712b00744a052a4789a42985ab17ebdd3777ee2118e7cac494fc350",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/052.json"
@@ -702,13 +708,13 @@
     },
     {
       "id": "054",
-      "source": "053-卷09-章53-裴官人.md",
-      "source_sha256": "38f2a97687a7f00c2ad30d425f9161956c33817842555e3b3e7a51d5f919e146",
+      "source": "054-卷09-章54-裴官人.md",
+      "source_sha256": "2b5b0c7c4b69a31dede61e38d059e8c41b42251f29fc89c29bd1a22d2709472c",
       "translation": "text/054-제54장-배-관인.md",
       "status": "reviewed",
-      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-      "source_path": "正文/053-卷09-章53-裴官人.md",
-      "translation_sha256": "ea2614fd41f90b457c34ae383b1c50029c203c5b57bafc681a816f38d78b813d",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
+      "source_path": "正文/054-卷09-章54-裴官人.md",
+      "translation_sha256": "10c1d4f7adc50ff454ad33ec72618d9998477c85286a8fc1dc9a835a03b9e2c1",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/054.json"
@@ -1352,18 +1358,19 @@
     "Source uses simplified character components in the 莲 lesson; retained narrative meaning without editorial correction.",
     "2026-12-14 batch 1: renumbered Korean 051–086 to 052–087 to match jing bf6c7df (new 051 德默特 and 105 附录16 pending); chapter cross-references 51–86 bumped in 000, 076, 077, 081, 083, 084, 086, 089, 096, 097, 100, 102, 104; source_commit of those records left unchanged.",
     "2026-12-15 batch 2: full review of 007–013 against jing bf6c7df (files unchanged since e41a418); 段老七 unified as 단노칠, 两河 as 두 강의 땅 in 007/010/013, 结绳 as 매듭끈. 伯父 still appears as both 백부 and 큰아버지 across the book (to settle in batch 7 consistency check).",
-    "2026-12-15 batch 3: retranslated 042–046 in full from jing bf6c7df (unchanged at b549468); 045 retitled 요륜 (file renamed). Open consistency items for batch 7: 粥棚 죽막/죽 배급소, 唐话 당말/당나라 말, 十一娘 십일랑/십일낭, 伊萨 vs 伊斯 both 이사."
+    "2026-12-15 batch 3: retranslated 042–046 in full from jing bf6c7df (unchanged at b549468); 045 retitled 요륜 (file renamed). Open consistency items for batch 7: 粥棚 죽막/죽 배급소, 唐话 당말/당나라 말, 十一娘 십일랑/십일낭, 伊萨 vs 伊斯 both 이사.",
+    "2026-12-15 batch 4: new translation of 051 德默特 and full retranslation of 048, 050, 052, 054 from jing b549468 (bf6c7df text unchanged); 十一娘 now 십일랑 in 051/052/054, 缗 → 관. Open for batch 7: 梁州/凉州 both 양주, 相州/襄州 both 상주, 台州 대주 (vs 태주), 四郎 사랑 vs 萨朗 사랑."
   ],
   "last_batch": {
     "chapters": [
-      "042",
-      "043",
-      "044",
-      "045",
-      "046"
+      "048",
+      "050",
+      "051",
+      "052",
+      "054"
     ],
     "status": "reviewed",
-    "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+    "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
     "date": "2026-12-15"
   },
   "source_change_check": {
@@ -1375,5 +1382,5 @@
       "073"
     ]
   },
-  "phase": "sync_2026_12_batch_4"
+  "phase": "sync_2026_12_batch_5"
 }
