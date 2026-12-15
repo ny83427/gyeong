@@ -280,12 +280,12 @@
     {
       "id": "021",
       "source": "021-卷05-章21-义宁坊.md",
-      "source_sha256": "b381a43914f808714a7836acc5c1da99224bc336cc8e1e91cdd0a35f66420b5f",
+      "source_sha256": "878e91739339c79349bc0c58a8c69fc3762b31f5fb6e606e8658160b09420051",
       "translation": "text/021-제21장-의녕방.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
       "source_path": "正文/021-卷05-章21-义宁坊.md",
-      "translation_sha256": "271f135b566840010a072511c3d476f262033d825e1d96fb814d9a4890a54a65",
+      "translation_sha256": "810b93bc1c7eae623af513ea6fc3c0ab764d2c6aa8268886ea1168d6c04724d0",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/021.json"
@@ -293,12 +293,12 @@
     {
       "id": "022",
       "source": "022-卷05-章22-五十.md",
-      "source_sha256": "95abab6be30d8a8945854503a69935d651339a3562a8a096038ba08df5b4eb7b",
+      "source_sha256": "de2321761d0953464dc0b4dc5951fd1de6b668e1ea15f423eab56af905cfac1f",
       "translation": "text/022-제22장-쉰-명.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
       "source_path": "正文/022-卷05-章22-五十.md",
-      "translation_sha256": "34957cb115db3ceaeb4721b35c63e7719bec521212997e6b7e1141f36ad0df39",
+      "translation_sha256": "a766065e77465a291d5f21be2caae5998e970a3b0f0ade4d69fb8131b181bee3",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/022.json"
@@ -332,12 +332,12 @@
     {
       "id": "025",
       "source": "025-卷05-章25-哭与笑.md",
-      "source_sha256": "d2bd26e1010691fc1b508f07e94cc8e6f8457715ac9f4adca0003f0c6c7092ac",
+      "source_sha256": "3155704252f3090bf51b461245e93b969de2e0a9724291443f8a0b76a39809cd",
       "translation": "text/025-제25장-울음과-웃음.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
       "source_path": "正文/025-卷05-章25-哭与笑.md",
-      "translation_sha256": "5bcab0babccb74ef54683421b5092c5b6bd3b5d714dbc2e95332f8d1ffac9098",
+      "translation_sha256": "72ee8f8162e92cb5589e13de66eaaf969e8b131a30bf97f027e0deda1d927429",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/025.json"
@@ -371,12 +371,12 @@
     {
       "id": "028",
       "source": "028-卷06-章28-拔阿罗.md",
-      "source_sha256": "ae05dd00ef09e38ca46ebb21332f7693482dbe435cb62d59950e1615c6a4bab3",
+      "source_sha256": "562bcb2d49497b809502defa0119e02ec2aba2045217c82c5e258136cb226d01",
       "translation": "text/028-제28장-발아라.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
       "source_path": "正文/028-卷06-章28-拔阿罗.md",
-      "translation_sha256": "09d356dbe736614036d44f36acb90184d41f94f152317f33f9548def0a9d6918",
+      "translation_sha256": "cc139588b1598bf28ff49396b9cce98ec516f5ec8a14cdb7eeaaedc859bce42a",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/028.json"
@@ -449,12 +449,12 @@
     {
       "id": "034",
       "source": "034-卷06-章34-浑释之.md",
-      "source_sha256": "c7c373f7b2af78d1d8b332128daf1249531507167a30a282ee06c8c4c5dd5986",
+      "source_sha256": "5349304d0450e745adcbe66f06efe556f30fa1e97c5528e56a23570f4345b1fd",
       "translation": "text/034-제34장-혼석지.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
       "source_path": "正文/034-卷06-章34-浑释之.md",
-      "translation_sha256": "d71cfbb4b63b54845b197c530defd8f50f36755cc2cee356cffc21efcb158535",
+      "translation_sha256": "50660633ee20212fae08cd5af9dd3d6217881cacb0a077d006ace0880793e496",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/034.json"
@@ -514,12 +514,12 @@
     {
       "id": "039",
       "source": "039-卷07-章39-重逢.md",
-      "source_sha256": "a86e4404ab4727adf9224c3d013a1f8f8ae5f616ea15e49d59557a855f60bddc",
+      "source_sha256": "4c4adc5f98159c1ad144c09088296783d2814514bfb94f5a3adb7beda1096243",
       "translation": "text/039-제39장-재회.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
       "source_path": "正文/039-卷07-章39-重逢.md",
-      "translation_sha256": "e7eeae98eba07fd70d6da88f51687c4f8646072a5f584567a66c54b4f4bb446e",
+      "translation_sha256": "9444a2d9076a590e34a3674221e597ee3b6441c7c7dea08b0a51bd6fbbff586d",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/039.json"
@@ -644,12 +644,12 @@
     {
       "id": "049",
       "source": "049-卷08-章49-立碑.md",
-      "source_sha256": "b6757ea2cc49fe53fbea15ccc3d2443840af7c37f58dd3b7dbf7ed06aa69ef1a",
+      "source_sha256": "3887de044b6ce6cfb9d4672d035bc9fc04cbafee49f867120a3873ab74570303",
       "translation": "text/049-제49장-비를-세우다.md",
       "status": "reviewed",
-      "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
       "source_path": "正文/049-卷08-章49-立碑.md",
-      "translation_sha256": "b5610f747918db94783e97a0b658d726750c3e5bfefa6c99b8d9495ad456d72d",
+      "translation_sha256": "d061d802e73efa1b5bf9f8c6d3006eb20e8d642e27ad748b6a4626365bb4870c",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/049.json"
@@ -760,13 +760,13 @@
     },
     {
       "id": "058",
-      "source": "057-卷09-章57-拔阿罗.md",
-      "source_sha256": "0e137078ce02df26f813bcf4a9bda847b784fc7a0e3884162ce33b8243a229dc",
+      "source": "058-卷09-章58-拔阿罗.md",
+      "source_sha256": "1ef3136bf805308d5a6db4a951e42a6346a22d25893ac821252999030e477fb1",
       "translation": "text/058-제58장-발아라.md",
       "status": "reviewed",
-      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-      "source_path": "正文/057-卷09-章57-拔阿罗.md",
-      "translation_sha256": "c4d3c5febe0bdfa0480aa5e5be9327d23c38d504b294b72a7a10325d6533271a",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
+      "source_path": "正文/058-卷09-章58-拔阿罗.md",
+      "translation_sha256": "092546a0e243140c406b0d4bbc15d312cfc7700bf27ec7f7ac5c34338661d336",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/058.json"
@@ -786,13 +786,13 @@
     },
     {
       "id": "060",
-      "source": "059-卷09-章59-李素.md",
-      "source_sha256": "d8ba10cecdd41d8f08e47e1908df3d041f2aeba3fc3f014abe1a0c76173a346b",
+      "source": "060-卷09-章60-李素.md",
+      "source_sha256": "6cb58798b75413a03495faab6faae89d67ec6b6bdeb08a8b8fea79bf0cb0e3e7",
       "translation": "text/060-제60장-이소.md",
       "status": "reviewed",
-      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-      "source_path": "正文/059-卷09-章59-李素.md",
-      "translation_sha256": "e8185d9f09d972810177efd977ff5cce264ab8186a2b2b47a3e485098cb898bc",
+      "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
+      "source_path": "正文/060-卷09-章60-李素.md",
+      "translation_sha256": "d7c03e3513ed3c0c3a268e84b923989e6f698067414f5f1fd027cd34369f267e",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/060.json"
@@ -1359,15 +1359,20 @@
     "2026-12-14 batch 1: renumbered Korean 051–086 to 052–087 to match jing bf6c7df (new 051 德默特 and 105 附录16 pending); chapter cross-references 51–86 bumped in 000, 076, 077, 081, 083, 084, 086, 089, 096, 097, 100, 102, 104; source_commit of those records left unchanged.",
     "2026-12-15 batch 2: full review of 007–013 against jing bf6c7df (files unchanged since e41a418); 段老七 unified as 단노칠, 两河 as 두 강의 땅 in 007/010/013, 结绳 as 매듭끈. 伯父 still appears as both 백부 and 큰아버지 across the book (to settle in batch 7 consistency check).",
     "2026-12-15 batch 3: retranslated 042–046 in full from jing bf6c7df (unchanged at b549468); 045 retitled 요륜 (file renamed). Open consistency items for batch 7: 粥棚 죽막/죽 배급소, 唐话 당말/당나라 말, 十一娘 십일랑/십일낭, 伊萨 vs 伊斯 both 이사.",
-    "2026-12-15 batch 4: new translation of 051 德默特 and full retranslation of 048, 050, 052, 054 from jing b549468 (bf6c7df text unchanged); 十一娘 now 십일랑 in 051/052/054, 缗 → 관. Open for batch 7: 梁州/凉州 both 양주, 相州/襄州 both 상주, 台州 대주 (vs 태주), 四郎 사랑 vs 萨朗 사랑."
+    "2026-12-15 batch 4: new translation of 051 德默特 and full retranslation of 048, 050, 052, 054 from jing b549468 (bf6c7df text unchanged); 十一娘 now 십일랑 in 051/052/054, 缗 → 관. Open for batch 7: 梁州/凉州 both 양주, 相州/襄州 both 상주, 台州 대주 (vs 태주), 四郎 사랑 vs 萨朗 사랑.",
+    "2026-12-15 batch 5: retranslated 058 and 060 from jing b549468, updated 039 and 049 paragraph by paragraph, and applied small revisions to 021, 022, 025, 028, 034 (常三/德默特 thread). 七日一荐 → 이레마다 한 번 봉헌 and 荐饼 → 봉헌 빵 in 058/060 (older 칠일일천 still elsewhere, for batch 7); 护寺 → 사원을 지키는 형제."
   ],
   "last_batch": {
     "chapters": [
-      "048",
-      "050",
-      "051",
-      "052",
-      "054"
+      "021",
+      "022",
+      "025",
+      "028",
+      "034",
+      "039",
+      "049",
+      "058",
+      "060"
     ],
     "status": "reviewed",
     "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
@@ -1382,5 +1387,5 @@
       "073"
     ]
   },
-  "phase": "sync_2026_12_batch_5"
+  "phase": "sync_2026_12_batch_6"
 }
