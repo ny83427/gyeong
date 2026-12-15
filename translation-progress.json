@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "007",
+  "next_chapter": "042",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -100,49 +100,91 @@
       "source": "007-卷02-章07-军中乐.md",
       "source_sha256": "0edcae3d60e914fc022906cafa7658b766aa99a46c7f2344ae70c027a6fd2fb4",
       "translation": "text/007-제7장-군중악.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+      "source_path": "正文/007-卷02-章07-军中乐.md",
+      "translation_sha256": "e3fc96feb8650722f227dd5bbf987278bf1bc61ac3f6ee82d384acbce27c8484",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/007.json"
     },
     {
       "id": "008",
       "source": "008-卷02-章08-杜德.md",
       "source_sha256": "4b9f41340c8f83455143d6bb30d6d59dc1328ac19f3bd52f0107b7b9ad03f87e",
       "translation": "text/008-제8장-두덕.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+      "source_path": "正文/008-卷02-章08-杜德.md",
+      "translation_sha256": "911154d59dc52b4034a8ed5282f1ca3a49f6a09c68c18d1f1b43ed3aa007f2e3",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/008.json"
     },
     {
       "id": "009",
       "source": "009-卷03-章09-阿姆河.md",
       "source_sha256": "ef7e4b9d5b728bb88a41082903a2e7b4a9530571e32fc87b9fe9f35d315af594",
       "translation": "text/009-제9장-아무강.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+      "source_path": "正文/009-卷03-章09-阿姆河.md",
+      "translation_sha256": "a2221214259241123df37617ff0cb45d89aa8296e044fd93c7cfd852993b287b",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/009.json"
     },
     {
       "id": "010",
       "source": "010-卷03-章10-木十字.md",
       "source_sha256": "60c31a9a7c5a55dadc574087eeb4080daa55f7e5c3eb49090743321eb9200ad9",
       "translation": "text/010-제10장-나무-십자가.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+      "source_path": "正文/010-卷03-章10-木十字.md",
+      "translation_sha256": "3f3d5c775c6d6b956ae9bf1451e6ba467216030eeba9db5a152c7b1c856bad57",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/010.json"
     },
     {
       "id": "011",
       "source": "011-卷03-章11-阿哈德.md",
       "source_sha256": "c5537a68adc1810fbfa6a1a961b46a79c362d00c5c00b66cee189ee41f23abc5",
       "translation": "text/011-제11장-아하드.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+      "source_path": "正文/011-卷03-章11-阿哈德.md",
+      "translation_sha256": "a282d9748f4a8014dd676acb8f1a7938634b4f63743e246ad827537541372a15",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/011.json"
     },
     {
       "id": "012",
       "source": "012-卷03-章12-唐人字.md",
       "source_sha256": "161194756897ce695ea0c4a5349802d79083b8d9a65abff15faed5cd220973d7",
       "translation": "text/012-제12장-당나라-글자.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+      "source_path": "正文/012-卷03-章12-唐人字.md",
+      "translation_sha256": "8a84d5cd1c67b2bd835fa90f225c45b0cb6497b46bdbcd3012f7ddc948002d34",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/012.json"
     },
     {
       "id": "013",
       "source": "013-卷03-章13-油碟灯.md",
       "source_sha256": "a619e17a6e15ed6a12da32db087a281c295eb0f393ddc6a8d17d6ba54441ce53",
       "translation": "text/013-제13장-기름접시-등잔.md",
-      "status": "translated_draft"
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+      "source_path": "正文/013-卷03-章13-油碟灯.md",
+      "translation_sha256": "116115eb8cc5dba0bbe964ffd6238d3cabac6341663fe7edcf976fafac108380",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/013.json"
     },
     {
       "id": "014",
@@ -1308,58 +1350,22 @@
     "Existing translations have not yet been checked against the current Chinese revision.",
     "Chapter 013 translated in full; Chinese character forms retained for the writing lessons.",
     "Source uses simplified character components in the 莲 lesson; retained narrative meaning without editorial correction.",
-    "2026-12-14 batch 1: renumbered Korean 051–086 to 052–087 to match jing bf6c7df (new 051 德默特 and 105 附录16 pending); chapter cross-references 51–86 bumped in 000, 076, 077, 081, 083, 084, 086, 089, 096, 097, 100, 102, 104; source_commit of those records left unchanged."
+    "2026-12-14 batch 1: renumbered Korean 051–086 to 052–087 to match jing bf6c7df (new 051 德默特 and 105 附录16 pending); chapter cross-references 51–86 bumped in 000, 076, 077, 081, 083, 084, 086, 089, 096, 097, 100, 102, 104; source_commit of those records left unchanged.",
+    "2026-12-15 batch 2: full review of 007–013 against jing bf6c7df (files unchanged since e41a418); 段老七 unified as 단노칠, 两河 as 두 강의 땅 in 007/010/013, 结绳 as 매듭끈. 伯父 still appears as both 백부 and 큰아버지 across the book (to settle in batch 7 consistency check)."
   ],
   "last_batch": {
     "chapters": [
-      "000",
-      "001",
-      "002",
-      "003",
-      "004",
-      "005",
-      "006"
+      "007",
+      "008",
+      "009",
+      "010",
+      "011",
+      "012",
+      "013"
     ],
-    "status": "reviewed_and_published",
-    "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-    "publish_commit": "b28fc7449587ecfd04fb1dc516cf2a1cede82b0a",
-    "pages_workflow": "https://github.com/ny83427/Gyeong/actions/runs/47464109942",
-    "pages_url": "https://ny83427.github.io/Gyeong/006.html",
-    "site_checks": {
-      "chapter_pages": 103,
-      "html_pages_including_index": 104,
-      "local_refs_checked": 828,
-      "broken_internal_links": 0,
-      "navigation_checked": [
-        "000",
-        "001",
-        "002",
-        "003",
-        "004",
-        "005",
-        "006",
-        "007"
-      ],
-      "index_main_count": "85 / 85",
-      "pages_workflow_conclusion": "success",
-      "live_http_status": 200,
-      "live_index_main_count": "85 / 85",
-      "live_chapter": "006",
-      "live_title": "제6장　안식향 | 경(景)",
-      "live_previous_chapter": "005.html",
-      "live_next_chapter": "007.html",
-      "live_contents_link": "index.html#contents"
-    },
-    "remaining_translation": "Current-source review of 007–013, 042–044, 054, 086, 099, source-changed 048, 061 and 073, and any later source changes",
-    "later_review": [
-      "007–013",
-      "042–044",
-      "054",
-      "086",
-      "099",
-      "048, 061 and 073 source changes",
-      "any works changed during translation"
-    ]
+    "status": "reviewed",
+    "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+    "date": "2026-12-15"
   },
   "source_change_check": {
     "previous_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
@@ -1370,5 +1376,5 @@
       "073"
     ]
   },
-  "phase": "sync_2026_12_batch_2"
+  "phase": "sync_2026_12_batch_3"
 }
