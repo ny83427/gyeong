@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "042",
+  "next_chapter": "051",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -553,51 +553,51 @@
     {
       "id": "042",
       "source": "042-卷07-章42-约南.md",
-      "source_sha256": "8b75e952d7fd63cfeacb322f37f93a39c30fa045cd2244769b675aeebcfb13d2",
+      "source_sha256": "838efc19bf8d97352b43f954d91c59f7a7e5348741abb786b69f7b4d4e0880ac",
       "translation": "text/042-제42장-요난.md",
-      "status": "existing_needs_source_review",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
       "source_path": "正文/042-卷07-章42-约南.md",
-      "translation_sha256": "bf2027d2fcc6524f625dc1cf7dba5d0df5388a101001676e368bea23ba1e267a",
-      "coverage_checked": false,
-      "semantic_reviewed": false,
+      "translation_sha256": "77b36a897bd77446986918d99b63011907bce762d22fea05712177e0c6fa6c3d",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
       "review_record": "translation-reviews/042.json"
     },
     {
       "id": "043",
       "source": "043-卷07-章43-纳尔赛.md",
-      "source_sha256": "f7fb90fc1385415d502966962482578385c7b0cffd6dec453d3e39b429dfe942",
+      "source_sha256": "d0583649b6f17a56d9faf18cc92ba4333017fdc13bbdd40e0ea5807e43b709b2",
       "translation": "text/043-제43장-나르사이.md",
-      "status": "existing_needs_source_review",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
       "source_path": "正文/043-卷07-章43-纳尔赛.md",
-      "translation_sha256": "230cabdddb4b5d8554345619190d288d9365814a356ede8959025b73edfb5264",
-      "coverage_checked": false,
-      "semantic_reviewed": false,
+      "translation_sha256": "9f2c583a7b7afdf3eb8d5769b3d26d99a278c375672958d40303421ce4410d03",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
       "review_record": "translation-reviews/043.json"
     },
     {
       "id": "044",
       "source": "044-卷07-章44-僧宁恕.md",
-      "source_sha256": "3529f4aa6334073d234f47209f3215eed2e0574e9e2e559477c19e77abf04e82",
+      "source_sha256": "8ad3bc39837883d1da93404bc54be343baefa4c19c374fda8e1f6d94279a41c7",
       "translation": "text/044-제44장-승려-영서.md",
-      "status": "existing_needs_source_review",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "status": "reviewed",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
       "source_path": "正文/044-卷07-章44-僧宁恕.md",
-      "translation_sha256": "75886fb0de0f5d5b7c8a3a8ac21d7f11c1848c81410d379a912851aa423c1499",
-      "coverage_checked": false,
-      "semantic_reviewed": false,
+      "translation_sha256": "e1a72607038652f3741f95995d77cc5f24d0d5b6546b139fba896f928610f445",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
       "review_record": "translation-reviews/044.json"
     },
     {
       "id": "045",
-      "source": "045-卷08-章45-立碑之议.md",
-      "source_sha256": "0d5f0bc0dc2c8c1c1d7e61966cd0166e4cba961a8bc6ae61f6ce32613dff45b4",
-      "translation": "text/045-제45장-비를-세우자는-논의.md",
+      "source": "045-卷08-章45-曜轮.md",
+      "source_sha256": "d82fc874cd43401bfe9ddaaaa4aa0c623f6a7a56c0437f2d489df0b163b66ed8",
+      "translation": "text/045-제45장-요륜.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-      "source_path": "正文/045-卷08-章45-立碑之议.md",
-      "translation_sha256": "676f14d450158abb8ce575ee992a46a038cd9b35972312c866289fafbf8fb50f",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
+      "source_path": "正文/045-卷08-章45-曜轮.md",
+      "translation_sha256": "eb91a933aa4d628892a574f58db4272439436251a796f01fefdb5e691309ebf0",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/045.json"
@@ -605,12 +605,12 @@
     {
       "id": "046",
       "source": "046-卷08-章46-阿罗本.md",
-      "source_sha256": "da68ed618ba220b5d45d63be688eaeba74da0dd732c224436e6b650a04b3780b",
+      "source_sha256": "62743f71e39a56662317a7220f8b26cbbc3a114a72de15d481c33410f56d7629",
       "translation": "text/046-제46장-아라본.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
       "source_path": "正文/046-卷08-章46-阿罗本.md",
-      "translation_sha256": "8c9ba77b92b7d70a7af9382fd9b533fae548ed592d23af27e6cf38e65caad68c",
+      "translation_sha256": "272df572ec4906cf99f9abef5903f9da0a307bb6c27ebc78617901eb5ff535ae",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/046.json"
@@ -1351,17 +1351,16 @@
     "Chapter 013 translated in full; Chinese character forms retained for the writing lessons.",
     "Source uses simplified character components in the 莲 lesson; retained narrative meaning without editorial correction.",
     "2026-12-14 batch 1: renumbered Korean 051–086 to 052–087 to match jing bf6c7df (new 051 德默特 and 105 附录16 pending); chapter cross-references 51–86 bumped in 000, 076, 077, 081, 083, 084, 086, 089, 096, 097, 100, 102, 104; source_commit of those records left unchanged.",
-    "2026-12-15 batch 2: full review of 007–013 against jing bf6c7df (files unchanged since e41a418); 段老七 unified as 단노칠, 两河 as 두 강의 땅 in 007/010/013, 结绳 as 매듭끈. 伯父 still appears as both 백부 and 큰아버지 across the book (to settle in batch 7 consistency check)."
+    "2026-12-15 batch 2: full review of 007–013 against jing bf6c7df (files unchanged since e41a418); 段老七 unified as 단노칠, 两河 as 두 강의 땅 in 007/010/013, 结绳 as 매듭끈. 伯父 still appears as both 백부 and 큰아버지 across the book (to settle in batch 7 consistency check).",
+    "2026-12-15 batch 3: retranslated 042–046 in full from jing bf6c7df (unchanged at b549468); 045 retitled 요륜 (file renamed). Open consistency items for batch 7: 粥棚 죽막/죽 배급소, 唐话 당말/당나라 말, 十一娘 십일랑/십일낭, 伊萨 vs 伊斯 both 이사."
   ],
   "last_batch": {
     "chapters": [
-      "007",
-      "008",
-      "009",
-      "010",
-      "011",
-      "012",
-      "013"
+      "042",
+      "043",
+      "044",
+      "045",
+      "046"
     ],
     "status": "reviewed",
     "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
@@ -1376,5 +1375,5 @@
       "073"
     ]
   },
-  "phase": "sync_2026_12_batch_3"
+  "phase": "sync_2026_12_batch_4"
 }
