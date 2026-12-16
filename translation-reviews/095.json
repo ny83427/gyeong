@@ -1,18 +1,17 @@
 {
   "id": "095",
   "status": "reviewed",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "source_sha256": "f862f86b75f2f67bd08f34f9711dcfa0c897e4e3622bcb43b7820d42e366a5ca",
-  "translation_sha256": "04b600927eb008c7259df4648a93cb73c116b8c44d88d095249165082924a537",
+  "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+  "source_sha256": "df039dedb0e0570244abf56dbdcc1bcaf1dc18dec60b3c814e1908196f62fa37",
+  "translation_sha256": "486250da30f76105254bc0949827ae40d8d7fd541f99d768aea629aec1890df4",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 17,
   "total_units": 17,
   "notes": [
-    "All 17 source and translation blocks align in order; the complete 94-line chronology table, 21 numbered references, source cross-check notes and revision metadata are retained.",
-    "Compared all chronology rows cell by cell for Gregorian years, reign titles, Church of the East events, Tang and later historical events, fictional chronology, volume/chapter references, uncertainty markers and date ranges.",
-    "Manually restored the initially missed 751 Talas row during coverage review and standardized recurring patriarchal, ecclesiastical and Tang historical names in the glossary."
+    "All 17 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "章号随第 51 章插入顺延（051–086 → 052–087）。"
   ],
   "units": [
     {
@@ -32,8 +31,8 @@
     },
     {
       "id": "095-004",
-      "source_sha256": "b637bfc8c493cf77cf547c6160e4bc98ebf64b1e5e4740b894c74857f49d6f72",
-      "translation_sha256": "54308f6c69b75dcbbb9606d8d1d43e3ca6331484c7a3248ad6cef16560ba3e84"
+      "source_sha256": "540834e02d782a629b494b26934efef93ae5cc317a36670a2be776b0551348b6",
+      "translation_sha256": "722a196e491dfe2550711216f97971aceac4ae44c23028c42091d31315d0d0db"
     },
     {
       "id": "095-005",

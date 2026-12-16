@@ -1,19 +1,22 @@
 {
   "id": "041",
-  "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "source_sha256": "35b58f65a594751703ef50f6a21e69d3b074fa767a658cf45961d8461625f3fa",
-  "translation_sha256": "c610b56a0d8e3c1231f14bf79e19bddd9fb960139d5980498bfdd7d3c13774ec",
+  "status": "reviewed",
+  "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+  "source_sha256": "7ad07ab79504d12b222f2331e6da11fe4de94946a98a6d63791ff33cc5350a3a",
+  "translation_sha256": "7a4ece9b890db005bdf3616e84ef2a2eaa81c72e0eb84de2577f9f48d82d58cd",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
+  "completed_units": 82,
+  "total_units": 82,
   "notes": [
-    "82 source/translation blocks aligned in order; all scene separators, quotations and revision metadata retained.",
-    "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity."
+    "All 82 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "小改：补译常三赶羊、与西市掌柜同席一句（v0.4）。卷名“水与灯”属第 37 章后的卷七调整，留待第 7 批。"
   ],
   "units": [
     {
       "id": "041-001",
-      "source_sha256": "37704c6afeef6d7582d93a71b6505d80b019c0bcfc6a61c1bcd7483c2a05716c",
+      "source_sha256": "c4732663a8626b437fa19427134a390e98984a926acba9d53100e178f5c52114",
       "translation_sha256": "60632c2b976540d4bb4e79a1372b0ab281453aab1b43b50c2ad0172d41bcc909"
     },
     {
@@ -288,8 +291,8 @@
     },
     {
       "id": "041-056",
-      "source_sha256": "120c609785324cb4b85495e1d01fd8525a32681b7d3b68434c8ab77abb7093ce",
-      "translation_sha256": "30c0f0075541c44512afffdb09dc3f8dd555231ea272546f451b0b06ec817899"
+      "source_sha256": "abf76d3a8edc2701128a4a736bfbcac7dfdf5fa823a386bc315b3f4bb3c04c0a",
+      "translation_sha256": "e14376a0e5475bc6fdeea16bc379964cb38524ca577b62a16828f926588dd159"
     },
     {
       "id": "041-057",
@@ -418,8 +421,8 @@
     },
     {
       "id": "041-082",
-      "source_sha256": "6fe3a5f60103602b0136eadf4b14fffc4b5ac7037be9dd6320a16fbf79e036d9",
-      "translation_sha256": "7e06aee4a161814345c919661b347c4b4f857c14a7d72ace45d1fa8180bfa370"
+      "source_sha256": "039964b8f4292cb16dff5555214aca92be05544e0ca266d2fd92085696742dff",
+      "translation_sha256": "37e3d4eaa3b6d67d91fdba4498d7e0e15c25ceb5723c8d4c7a128297c2c0ed51"
     }
   ]
 }

@@ -1,14 +1,17 @@
 {
   "id": "047",
-  "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "source_sha256": "c28502e0dfaf46075923aff85f6743f9c4d45d4f2208c82d9c942640b00788b6",
-  "translation_sha256": "728acf8e85a4039f2b7c69e0c33e1b34e8c4df3700a11fc6f59a13cd8ac811bc",
+  "status": "reviewed",
+  "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+  "source_sha256": "7053ad641d90d64d96988a92dcdc5dd809752c4b7b8358f86b2f62ba5982efcc",
+  "translation_sha256": "d5f195b6054403b38b4b68ae0df805fe7724b253807804e9613e6f802662eb07",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
+  "completed_units": 39,
+  "total_units": 39,
   "notes": [
-    "39 source/translation blocks aligned in order; all scene separators, quotations and revision metadata retained.",
-    "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity."
+    "All 39 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "小改：补译萨摩安提邸店质库之利、景净拒用、常三愿出碑钱一段（v0.6）。"
   ],
   "units": [
     {
@@ -103,8 +106,8 @@
     },
     {
       "id": "047-019",
-      "source_sha256": "db21e13ad2ae0fdcacc79b2bbc56a62e685d91231be176142c622108f0d7b145",
-      "translation_sha256": "057dff3070b4134ba5f78944a66c2c95329d63c3e8fe68caaea3e522bef2902e"
+      "source_sha256": "9479a88fe996bdfac47857f0836ae0b915ffc235fb4b3c8c29e30e4dd252ddf3",
+      "translation_sha256": "8afba8c1c5cb860368e8dd8c9d072b7ddb09d295c0cef224bf93e4c101549bb1"
     },
     {
       "id": "047-020",
@@ -203,8 +206,8 @@
     },
     {
       "id": "047-039",
-      "source_sha256": "a4d2c4bf5aa49f16608eb396511cd5aad0af7e0bdc1222684533c67d232e7d50",
-      "translation_sha256": "9e9dde29a6a2dd327d8f087096f24627663f080959ee6b300cdcc7fa18098a91"
+      "source_sha256": "f66c484af4ae071ba7bc80faa62837df9001c92a12c6f0e46e06b83ec04017bd",
+      "translation_sha256": "d577847d1ecb9b8983affd9c4fff03ab07c92d3a3edef51f3640de358da783db"
     }
   ]
 }

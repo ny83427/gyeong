@@ -540,12 +540,12 @@
     {
       "id": "041",
       "source": "041-卷07-章41-婚礼.md",
-      "source_sha256": "35b58f65a594751703ef50f6a21e69d3b074fa767a658cf45961d8461625f3fa",
+      "source_sha256": "7ad07ab79504d12b222f2331e6da11fe4de94946a98a6d63791ff33cc5350a3a",
       "translation": "text/041-제41장-혼례.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
       "source_path": "正文/041-卷07-章41-婚礼.md",
-      "translation_sha256": "c610b56a0d8e3c1231f14bf79e19bddd9fb960139d5980498bfdd7d3c13774ec",
+      "translation_sha256": "7a4ece9b890db005bdf3616e84ef2a2eaa81c72e0eb84de2577f9f48d82d58cd",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/041.json"
@@ -618,12 +618,12 @@
     {
       "id": "047",
       "source": "047-卷08-章47-耀森文.md",
-      "source_sha256": "c28502e0dfaf46075923aff85f6743f9c4d45d4f2208c82d9c942640b00788b6",
+      "source_sha256": "7053ad641d90d64d96988a92dcdc5dd809752c4b7b8358f86b2f62ba5982efcc",
       "translation": "text/047-제47장-요삼문.md",
       "status": "reviewed",
-      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
       "source_path": "正文/047-卷08-章47-耀森文.md",
-      "translation_sha256": "728acf8e85a4039f2b7c69e0c33e1b34e8c4df3700a11fc6f59a13cd8ac811bc",
+      "translation_sha256": "d5f195b6054403b38b4b68ae0df805fe7724b253807804e9613e6f802662eb07",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/047.json"
@@ -721,26 +721,26 @@
     },
     {
       "id": "055",
-      "source": "054-卷09-章54-纳尔赛.md",
-      "source_sha256": "71902d3524ac364ac2f64932a0f0010727d62f7fdab9aaf98d8b8213bce73eec",
+      "source": "055-卷09-章55-纳尔赛.md",
+      "source_sha256": "0c829eeedd48a6a89063f7de4ec883e0b06a346dfdeeefbfc55dc9551b580d57",
       "translation": "text/055-제55장-나르사이.md",
-      "status": "existing_needs_source_review",
-      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-      "source_path": "正文/054-卷09-章54-纳尔赛.md",
-      "translation_sha256": "fc85859f2892823f7b46b7d878f8d3aec5323cd7fc3861ba073018c1fe2f92cd",
-      "coverage_checked": false,
-      "semantic_reviewed": false,
+      "status": "reviewed",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+      "source_path": "正文/055-卷09-章55-纳尔赛.md",
+      "translation_sha256": "4c210f4265b35ef2b635b7156274e063949325c8cb0ace6a16f4244e486c2084",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
       "review_record": "translation-reviews/055.json"
     },
     {
       "id": "056",
-      "source": "055-卷09-章55-十一娘.md",
-      "source_sha256": "2b0d7f3251ef30dc612c4247583ca2c106a9163d4e10a4afa59fb5ae2498e24e",
-      "translation": "text/056-제56장-십일낭.md",
+      "source": "056-卷09-章56-十一娘.md",
+      "source_sha256": "df6d76326597b2c81d6ec8f70d93bd99d75443e17c795f91c030d077819a5c2b",
+      "translation": "text/056-제56장-십일랑.md",
       "status": "reviewed",
-      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-      "source_path": "正文/055-卷09-章55-十一娘.md",
-      "translation_sha256": "e672e415df1f9d72b7e69f2007d8d2ea36db3c677e72ac04e4846823f7fdf442",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+      "source_path": "正文/056-卷09-章56-十一娘.md",
+      "translation_sha256": "6c189f9fc7c17b7b3dd66df39f42b0c3912e4d0454b3311d6f239aca7b3b1717",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/056.json"
@@ -799,26 +799,26 @@
     },
     {
       "id": "061",
-      "source": "060-卷09-章60-景净.md",
-      "source_sha256": "748400657411dc15e9a58472ffae9bdbe61b0cffadcf17cd8db32740270f018e",
+      "source": "061-卷09-章61-景净.md",
+      "source_sha256": "db296da18e69758fe659bdae7c44f5b26857250f540b7930bf84fadf329bedd6",
       "translation": "text/061-제61장-경정.md",
       "status": "reviewed",
-      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-      "source_path": "正文/060-卷09-章60-景净.md",
-      "translation_sha256": "ef8a0adb4a090f17876eea6dbc0f0576ffb661b3203fbf6737194ae31cc0aa5c",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+      "source_path": "正文/061-卷09-章61-景净.md",
+      "translation_sha256": "08d196ad584828aede5e3551346c8683d120752c61d9fe3c70b564dc7e57957f",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/061.json"
     },
     {
       "id": "062",
-      "source": "061-卷10-章61-定额.md",
-      "source_sha256": "11fb0486322fc0c078e4d9e034c7931028b94d498768aa8b5a73911aaaa53ace",
+      "source": "062-卷10-章62-定额.md",
+      "source_sha256": "9b0040c37a73d79c353133b087874fc736ad4644ef96b7711108398c55ac2efa",
       "translation": "text/062-제62장-정원.md",
       "status": "reviewed",
-      "source_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
-      "source_path": "正文/061-卷10-章61-定额.md",
-      "translation_sha256": "ee3b434cd3e6f1debfdefb6a362377ac3fa921faa17e885a22993794dd85dcee",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+      "source_path": "正文/062-卷10-章62-定额.md",
+      "translation_sha256": "7aad55d4c5e7cf7b74bbadbeb768e30c3c4c9311a116fe76e37ba513031e48e0",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/062.json"
@@ -968,13 +968,13 @@
     },
     {
       "id": "074",
-      "source": "073-卷11-章73-阿奴.md",
-      "source_sha256": "de7f91e4e9623aaff7ac44007e42419534623788b74938ed52da024e23b63d6a",
+      "source": "074-卷11-章74-阿奴.md",
+      "source_sha256": "81bd3ddcb820c8f917ef5a80e65ab6e1d1b13bec404ca0d44e6f39356b102c83",
       "translation": "text/074-제74장-아노.md",
       "status": "reviewed",
-      "source_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
-      "source_path": "正文/073-卷11-章73-阿奴.md",
-      "translation_sha256": "b3a73d964187e5f0e4116fc916963902b287f752efcf464f1934099022b397ec",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+      "source_path": "正文/074-卷11-章74-阿奴.md",
+      "translation_sha256": "b0c7f7cdced2039e411f208b2449103f3e2d8a6f680ca56a2beee3e054eb1f48",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/074.json"
@@ -1184,12 +1184,12 @@
     {
       "id": "092",
       "source": "092-附录4-景教碑之四-碑中人物考.md",
-      "source_sha256": "dcc5073e6777c233c9c03ed445e60de5748cba706ce84b3653d43f1f52c66d24",
+      "source_sha256": "271b40d517c5435dc53314c1309c8e763d3834f40d19460fc447aa540b839faa",
       "translation": "text/092-부록4-경교비-넷째-비문-인물-고찰.md",
       "status": "reviewed",
-      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
       "source_path": "正文/092-附录4-景教碑之四-碑中人物考.md",
-      "translation_sha256": "bfd8fdd1e4a271a9693133022a4c68500f85a4d0bbdee594b1a1965bedd7af85",
+      "translation_sha256": "58f121e9fbc196c4395df29fd2ceb6c1e7664e0c3d00e51d4180bd8f7439ad5a",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/092.json"
@@ -1223,12 +1223,12 @@
     {
       "id": "095",
       "source": "095-附录7-年表.md",
-      "source_sha256": "f862f86b75f2f67bd08f34f9711dcfa0c897e4e3622bcb43b7820d42e366a5ca",
+      "source_sha256": "df039dedb0e0570244abf56dbdcc1bcaf1dc18dec60b3c814e1908196f62fa37",
       "translation": "text/095-부록7-연표.md",
       "status": "reviewed",
-      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
       "source_path": "正文/095-附录7-年表.md",
-      "translation_sha256": "04b600927eb008c7259df4648a93cb73c116b8c44d88d095249165082924a537",
+      "translation_sha256": "486250da30f76105254bc0949827ae40d8d7fd541f99d768aea629aec1890df4",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/095.json"
@@ -1295,12 +1295,12 @@
     {
       "id": "101",
       "source": "101-附录12-地图.md",
-      "source_sha256": "8dc72379c49ceb81becefb45144fab4bde87a8f3110e98a5d5936083083480c5",
+      "source_sha256": "0fc5b2375977e89509ff6e31e36fb32f3332442dfa3634aba9d65369cd3fc2b3",
       "translation": "text/101-부록12-지도.md",
       "status": "reviewed",
-      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
       "source_path": "正文/101-附录12-地图.md",
-      "translation_sha256": "8dfba59470754264e83c19429b030d952f92a5a2d24359832177ce50469cee85",
+      "translation_sha256": "f90c888ed1a7ee22fdaa1f409e16372759607d8bfd87f15b538ae148c51af0a9",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/101.json"
@@ -1348,8 +1348,14 @@
       "id": "105",
       "source": "105-附录16-唐人饭食与军中口粮.md",
       "source_path": "正文/105-附录16-唐人饭食与军中口粮.md",
-      "translation": null,
-      "status": "pending_new_translation"
+      "translation": "text/105-부록16-당나라-사람의-밥과-군량.md",
+      "status": "reviewed",
+      "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+      "source_sha256": "6139343deafddf366f57c075527dd87303038bda6187c53fc9a50e4d8a523965",
+      "translation_sha256": "3ef062d76dea2d2b80e66aeceba2e3fb09aa15a66a4888e899ea386b423c5166",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/105.json"
     }
   ],
   "notes": [
@@ -1360,23 +1366,26 @@
     "2026-12-15 batch 2: full review of 007–013 against jing bf6c7df (files unchanged since e41a418); 段老七 unified as 단노칠, 两河 as 두 강의 땅 in 007/010/013, 结绳 as 매듭끈. 伯父 still appears as both 백부 and 큰아버지 across the book (to settle in batch 7 consistency check).",
     "2026-12-15 batch 3: retranslated 042–046 in full from jing bf6c7df (unchanged at b549468); 045 retitled 요륜 (file renamed). Open consistency items for batch 7: 粥棚 죽막/죽 배급소, 唐话 당말/당나라 말, 十一娘 십일랑/십일낭, 伊萨 vs 伊斯 both 이사.",
     "2026-12-15 batch 4: new translation of 051 德默特 and full retranslation of 048, 050, 052, 054 from jing b549468 (bf6c7df text unchanged); 十一娘 now 십일랑 in 051/052/054, 缗 → 관. Open for batch 7: 梁州/凉州 both 양주, 相州/襄州 both 상주, 台州 대주 (vs 태주), 四郎 사랑 vs 萨朗 사랑.",
-    "2026-12-15 batch 5: retranslated 058 and 060 from jing b549468, updated 039 and 049 paragraph by paragraph, and applied small revisions to 021, 022, 025, 028, 034 (常三/德默特 thread). 七日一荐 → 이레마다 한 번 봉헌 and 荐饼 → 봉헌 빵 in 058/060 (older 칠일일천 still elsewhere, for batch 7); 护寺 → 사원을 지키는 형제."
+    "2026-12-15 batch 5: retranslated 058 and 060 from jing b549468, updated 039 and 049 paragraph by paragraph, and applied small revisions to 021, 022, 025, 028, 034 (常三/德默特 thread). 七日一荐 → 이레마다 한 번 봉헌 and 荐饼 → 봉헌 빵 in 058/060 (older 칠일일천 still elsewhere, for batch 7); 护寺 → 사원을 지키는 형제.",
+    "2026-12-16 batch 6: 小改 041、047、055、056、061、062、074，附录 092 新增文贞条，095/101 章号顺延，新译 105；底本 jing c258856（这些章在 bf6c7df 之后仅 041、056、061 有改动，已一并译入）。056 文件改名 십일랑。Open for batch 7: 七日一荐 칠일일천 遍见 045、055–072 等章，需统一为 이레마다 한 번 봉헌；077、100、104 仍有 이스（伊斯）需改为 이사；卷七卷名 中文已改“水与灯”。"
   ],
   "last_batch": {
     "chapters": [
-      "021",
-      "022",
-      "025",
-      "028",
-      "034",
-      "039",
-      "049",
-      "058",
-      "060"
+      "041",
+      "047",
+      "055",
+      "056",
+      "061",
+      "062",
+      "074",
+      "092",
+      "095",
+      "101",
+      "105"
     ],
     "status": "reviewed",
-    "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
-    "date": "2026-12-15"
+    "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+    "date": "2026-12-16"
   },
   "source_change_check": {
     "previous_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
@@ -1387,5 +1396,5 @@
       "073"
     ]
   },
-  "phase": "sync_2026_12_batch_6"
+  "phase": "sync_2026_12_batch_7"
 }

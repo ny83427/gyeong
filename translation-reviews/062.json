@@ -1,14 +1,17 @@
 {
   "id": "062",
-  "source_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
-  "source_sha256": "11fb0486322fc0c078e4d9e034c7931028b94d498768aa8b5a73911aaaa53ace",
-  "translation_sha256": "41261c6b1b1c7ca2e610576b53b237b53b650c9c053cc0eeb3d6a6d8123f28d5",
+  "status": "reviewed",
+  "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
+  "source_sha256": "9b0040c37a73d79c353133b087874fc736ad4644ef96b7711108398c55ac2efa",
+  "translation_sha256": "7aad55d4c5e7cf7b74bbadbeb768e30c3c4c9311a116fe76e37ba513031e48e0",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
+  "completed_units": 121,
+  "total_units": 121,
   "notes": [
-    "121 source/translation blocks aligned in order; all scene separators, quotations and revision metadata retained.",
-    "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity."
+    "All 121 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "小改：删“所求改为所谢”（v0.3.1）。"
   ],
   "units": [
     {
@@ -23,8 +26,8 @@
     },
     {
       "id": "062-003",
-      "source_sha256": "7de2e4c4ff95c512ba87435146d281c95d29353494ba388922068ad3e17f506e",
-      "translation_sha256": "5ef9f2b29c9c81328b8e8225be38d1f145de21d8209fcdc88e418b6ff9849752"
+      "source_sha256": "2072810ac32744ec06f9630665fa607108061c70a4b8f4ea727ddcd6768f058d",
+      "translation_sha256": "66ffe26646c9e635a925b6029529973b854e24fc7e3f87c2ddcf4a2cdb30774d"
     },
     {
       "id": "062-004",
@@ -563,8 +566,8 @@
     },
     {
       "id": "062-111",
-      "source_sha256": "0b71751d4689d81bcd9163554bd2d3e962ad4cabe885eb92da2e5cf81d9d8eb8",
-      "translation_sha256": "1b1f8c00432c5666c4901eedc48ce9b9a0b5c505dedc9093b4ba19c05cb72031"
+      "source_sha256": "288d14b36fece56d7abcc60883574b4404fc086c9ea1a85743cc655f4b3437d0",
+      "translation_sha256": "0585395510f87839b4c9cd7041044bde79b43408017926f109303ffc37f5ad42"
     },
     {
       "id": "062-112",
@@ -613,8 +616,8 @@
     },
     {
       "id": "062-121",
-      "source_sha256": "6fe3a5f60103602b0136eadf4b14fffc4b5ac7037be9dd6320a16fbf79e036d9",
-      "translation_sha256": "77c6a2219e7172ca3d850485af266557dbc221eec9f2c31588d4e2741570dbc2"
+      "source_sha256": "c718a8de667dd2e9e7d609c9439c04df6ee89d515093d721ae134aa0e6def7fe",
+      "translation_sha256": "92d02f4bd6b2fc4650dfa91dfda14aaa9eb19337491deb8194ea16b24a0f30dc"
     }
   ]
 }
