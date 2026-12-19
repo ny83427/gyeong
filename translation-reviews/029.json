@@ -1,14 +1,15 @@
 {
   "id": "029",
-  "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "source_sha256": "638e4024bcc46c43f7053b08fe6019ab2768423fc77efe8bbc969a2c67747cf3",
-  "translation_sha256": "b3d0e25dc1f42317755221bc9ed0857b5f67b43b1de4fc7144642433ac64a749",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "8c8d8ed6d3569afe0781a52a515eaa6b1059e6f20086c136cb76c6bc7019b436",
+  "translation_sha256": "f3dfd85de5bdfc05af311cc5634b3d2a93f20cffea69a6afb23bfb91ef97709d",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "notes": [
-    "68 source/translation blocks aligned in order; all scene separators, quotations and revision metadata retained.",
-    "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity."
+    "All 68 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity.",
+    "2026-12-19 第二轮第 3 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -103,8 +104,8 @@
     },
     {
       "id": "029-019",
-      "source_sha256": "a23dbb6c163fe24b98cb79fffafcd62d32cbcb35190e0798a16d2e3f26309e3e",
-      "translation_sha256": "a2aa0279fcbbbb821686ac49345651665ef5238b0d8d11dd0b32ed0d0a935e63"
+      "source_sha256": "79b09aa38cdd81b549206d4b32936964879d79a072df05cf9efedfb0e9cacdce",
+      "translation_sha256": "2d38c6a49990fd43214f0c784992e712b78921dd0eab35b62ef343a5e63a6e22"
     },
     {
       "id": "029-020",
@@ -163,8 +164,8 @@
     },
     {
       "id": "029-031",
-      "source_sha256": "2db2237e606bcfaeea8f20b6fca76fe4d8c0a78659a04bcae9bea209e8288cb6",
-      "translation_sha256": "70511ea153a4d254689e29436adf631ec034aebaee6b369b3c8383fbf2e7a564"
+      "source_sha256": "77755afd9b17a9cc3c71b0b966adeab0d5f793fa84a856ac34b39d4d06a73f75",
+      "translation_sha256": "d6bcb8c605a1ab96ba69f586d7f9fcfa9312012bec75e5bf684da7d366101d00"
     },
     {
       "id": "029-032",
@@ -193,7 +194,7 @@
     },
     {
       "id": "029-037",
-      "source_sha256": "d620a202625ff614763519eceb231c85a3586f9d51f0863fc8cbed53b2f78edb",
+      "source_sha256": "6e74b2cce0664bdc251c8311b5872b90731e181d1804f51b38d3b3465e4430f7",
       "translation_sha256": "1cd91dd9385acc54f5696b554982c184743ccb63a2a3fe01abd19d743258c419"
     },
     {
@@ -268,7 +269,7 @@
     },
     {
       "id": "029-052",
-      "source_sha256": "5647f8e016fbe5beb17c0e2db0f0ba176ed916d431871b82fe8b8ef659d8aca5",
+      "source_sha256": "f32516cb548f63c4f361c22b5cf8517bbebbd46904aaa723cada16b2df33b55c",
       "translation_sha256": "899415e0e26ce86d574958f60bb7b73796de6c65f602b719685f84019ae905fd"
     },
     {
@@ -283,8 +284,8 @@
     },
     {
       "id": "029-055",
-      "source_sha256": "c0bf26873f57222c25736acb735ede85f64aa318228b883f9a432c2cee956cbe",
-      "translation_sha256": "375b19613d9eab29116a02e992eb20539198dbe2b8388dc532d20f7f065712cf"
+      "source_sha256": "673087b22b84f4385d5e9742b56a4c830bc446b5c0dff74f4543b3a45d135ded",
+      "translation_sha256": "d90816c502903e4d613fda05d725c9bffac7f1254a181864d3aa37aae2383f6a"
     },
     {
       "id": "029-056",
@@ -318,7 +319,7 @@
     },
     {
       "id": "029-062",
-      "source_sha256": "c2e4220aff43c2b32fddc1195dd28f2b0e047f05a6ecaee25723923e105321df",
+      "source_sha256": "e8847c9378f1104b4168ec0404d7afd204b25c9631f176a054dbca63cf726446",
       "translation_sha256": "38c5362de8925baa1b049c93bf9586e33150eed8dc5bfd9d442cabf71c48e45b"
     },
     {
@@ -348,8 +349,11 @@
     },
     {
       "id": "029-068",
-      "source_sha256": "a5073a524804034cf0df5527659e850262d607aae02dacf6b4c17e8e59e87124",
-      "translation_sha256": "fb3de042fcd54d4e78a06cb7f636c74b95f9ecbd08e6fa5b0301a0fb099a0fd9"
+      "source_sha256": "845099003da9f04bd58254d03ac72d1abe11910d0ca909ea9090a3c6d116483b",
+      "translation_sha256": "52e5e2490f5ea36b6ca8223162594b97f89361a4a3e4f4eda11a2c10197313db"
     }
-  ]
+  ],
+  "status": "reviewed",
+  "completed_units": 68,
+  "total_units": 68
 }

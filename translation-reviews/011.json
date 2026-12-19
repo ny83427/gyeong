@@ -1,9 +1,9 @@
 {
   "id": "011",
   "status": "reviewed",
-  "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
-  "source_sha256": "c5537a68adc1810fbfa6a1a961b46a79c362d00c5c00b66cee189ee41f23abc5",
-  "translation_sha256": "a282d9748f4a8014dd676acb8f1a7938634b4f63743e246ad827537541372a15",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "4708435b41ac4327b93e8fd64b41c9c946763bd4c0c34029c39a724c74aa3a16",
+  "translation_sha256": "7081fe5b3a9764cfd12eddcb52d3b66c3fcc74d97800ea46de8fc70ab43e2ead",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 169,
   "notes": [
     "All 169 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "逐段对照当前中文 v0.3 全章核对：拆开误并段恢复 169 段对应，补回大量删略，修正商船、叔公等误译，饭/万字音笑话保留汉字。"
+    "逐段对照当前中文 v0.3 全章核对：拆开误并段恢复 169 段对应，补回大量删略，修正商船、叔公等误译，饭/万字音笑话保留汉字。",
+    "2026-12-19 第二轮第 3 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -136,8 +137,8 @@
     },
     {
       "id": "011-025",
-      "source_sha256": "a3b3423fc879e70c183d396b75904f4a77a1a927f16edec7a2c347050fbd9b65",
-      "translation_sha256": "e0ceb5aa14855c763fadb9a9296ea65224534e25eee0506d5625eb98fdd69f1e"
+      "source_sha256": "83418b640eed0db4cc27cb5f612f1b4c60617a0aa315003e6caf5b727a0bda31",
+      "translation_sha256": "5736a6f5b3b1c231157d6f142a3ae840449be107943e730ce60b78b41e27002a"
     },
     {
       "id": "011-026",
@@ -376,8 +377,8 @@
     },
     {
       "id": "011-073",
-      "source_sha256": "31483c98699559b0ab3e57a8b27e9cc47a831563ab645130d45ddca52a7a244b",
-      "translation_sha256": "b11aadc3757d344bfb15aa2b92c6ea88f73566acf79a6bd7d8b20dafb4ad4c1d"
+      "source_sha256": "4cf1fb765c8c305ec8a1bef5bbbc3070aef7b021ab151922a76595ff87001fb7",
+      "translation_sha256": "9e08aa7cf0fd0bee35e3dffc003ea5febc075bd1d60a911b9e21c4fd49bc2422"
     },
     {
       "id": "011-074",
@@ -401,8 +402,8 @@
     },
     {
       "id": "011-078",
-      "source_sha256": "24a2dec2dd72b5261cfbe5ba087baa4519c2d97c19d59b78dba2929b6fc79b12",
-      "translation_sha256": "c5f8ef22fb77e2b6e5c266e6f5fc15a2f9b0421aa78d4d0caad81022ac848b3a"
+      "source_sha256": "9329d8b29f1eef0d1fd6800b45340aae5f42134949505a76ab90ca4078aa1bb7",
+      "translation_sha256": "e0fa82093e6ad0bd1eb1183dc684df1a9846936aa7255b19e1ba4395d8dd2dab"
     },
     {
       "id": "011-079",
@@ -546,7 +547,7 @@
     },
     {
       "id": "011-107",
-      "source_sha256": "76cba4e832f931f7277cb17fd758d7f3ca21fe26f62bb0fd907ba2aaa2d65360",
+      "source_sha256": "d834bafe77a6d42a790725c3b5e279627cac92159034928f5f3b7276ce35425b",
       "translation_sha256": "a735fc973ca2d0b6a74e0291a5c1a9a05274fa04d87e19998540b811d095c934"
     },
     {
@@ -656,8 +657,8 @@
     },
     {
       "id": "011-129",
-      "source_sha256": "5db9745093bdaf70ecc56ec22b285817bec92bf07b6274bfd532976892fa9cc2",
-      "translation_sha256": "65b92cd05a27f52b5298e831758968376d1a247dfe743423ca4a83cc83b6e288"
+      "source_sha256": "e6091d934e3705f61047c4e1db160685fb477d1131d5e615b119b7dce0819c3a",
+      "translation_sha256": "d340fe7a7b2d0f8e3e40b7cf76139ee3aa5c23f7aee91ea5a97e7ddb4f951d18"
     },
     {
       "id": "011-130",
@@ -726,8 +727,8 @@
     },
     {
       "id": "011-143",
-      "source_sha256": "63713a55973e0625159d8fc358eef5986c808ae404043fee690db2a4201b05a6",
-      "translation_sha256": "716545b66770619f5d012835fcf7ab9c3a03e14a63dedf44520268a8014f85bd"
+      "source_sha256": "2502d417f98b6d612756053c228460ba8160a149e88310b9105c14c4b081cfd9",
+      "translation_sha256": "1731476dc1f0507a949aa2997391beee6870d7e02261514c0da911864c5ecb02"
     },
     {
       "id": "011-144",
@@ -806,7 +807,7 @@
     },
     {
       "id": "011-159",
-      "source_sha256": "837f9889f62bdbac5d30aca583a1c57fce994e1c885d9ce0e0383972dc10def9",
+      "source_sha256": "69b6797d282e75de19a8a7b21c2da6602203cb5fc290af456e5a4e94d7f04011",
       "translation_sha256": "9ce1ae81284f81e2eab6efed30a8b4179a252fd57f6fd942fbefeb9b3c05ff86"
     },
     {
@@ -856,8 +857,8 @@
     },
     {
       "id": "011-169",
-      "source_sha256": "6fe3a5f60103602b0136eadf4b14fffc4b5ac7037be9dd6320a16fbf79e036d9",
-      "translation_sha256": "b2eb711813628bfaabad4796e52b8af6ddec402e66a8f5b3946dfebd499fd0ba"
+      "source_sha256": "af5cd40b6e71dc1465f6dff49230ea9a2d542c94f64e38b7403c25e7751432e3",
+      "translation_sha256": "202041eb16eddca7ecede61e08a99f1f60cf28471201ba5757a33ce9199eb623"
     }
   ]
 }

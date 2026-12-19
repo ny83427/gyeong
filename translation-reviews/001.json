@@ -1,17 +1,18 @@
 {
   "id": "001",
   "status": "reviewed",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "source_sha256": "d7c60fdc8fe23112bdf7c0262bd414388ca65cf8625b6dd71be4e9ef2696049e",
-  "translation_sha256": "d8ed59ee76541f487a2d14f5c3fd66e109c2ad65c775e5cbeb2e7683df69a1e8",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "e6133519d53a27d30a5f379395d90f27d9468307889cf642358723106f9bc9d7",
+  "translation_sha256": "f22bff1beea25a2c911f04e4e23364b408e60040edb83c902b86b7b5b73f8bb4",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 97,
   "total_units": 97,
   "notes": [
-    "All 97 source and translation blocks align in order; headings, quotations, scene separators, notes and version metadata are retained.",
-    "Semantically checked the full Lingzhou setting, scouting history, household prayer, father-son dialogue, unopened letter, comic title explanation and v0.5 metadata. Revised every occurrence of 段老七 from the inconsistent generic surname form to glossary-standard 단노칠, with Korean particles corrected."
+    "All 97 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Semantically checked the full Lingzhou setting, scouting history, household prayer, father-son dialogue, unopened letter, comic title explanation and v0.5 metadata. Revised every occurrence of 段老七 from the inconsistent generic surname form to glossary-standard 단노칠, with Korean particles corrected.",
+    "2026-12-19 第二轮第 3 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -36,13 +37,13 @@
     },
     {
       "id": "001-005",
-      "source_sha256": "6f5f0a8d13dc07c7210f578739bb9df97cec4ae67cfb9350ba5d55395867dbc6",
-      "translation_sha256": "99f27e18b44bcf19c98d4890dbfdc73ee18f54e8227c41c086f0497fbbf4ca4b"
+      "source_sha256": "7c4b76ee02d344aeeec3a8b57ddcc27c8f40530881efe4571cefcaf563ab46a1",
+      "translation_sha256": "d4f917c8ea36bdc4bbc5b7877ccfcbe761f5aec471583ecfbc9dfd00c7300bc6"
     },
     {
       "id": "001-006",
-      "source_sha256": "f5214fff7a7454f6c19b0f7fd9089573964d2776aa1fcb5d8d60ba96a5c22212",
-      "translation_sha256": "2e4c71cfa5e02067030104f17d1175d00aabc55cd1f36aef0d1fbb6e204a07ec"
+      "source_sha256": "1f36f60afe5ee7800629486ee19b5c1958d4c1a8faf33684185a2f8f3f6bc453",
+      "translation_sha256": "a18f236b326c4d66a013223ea9002a427f01b3f66b5433aa1799ecf5781c6417"
     },
     {
       "id": "001-007",
@@ -111,7 +112,7 @@
     },
     {
       "id": "001-020",
-      "source_sha256": "5d1bcb7a4745df6f5cc1693f6e473ef5b1aa92df9b7e8a506fd3b77ea34a1ed9",
+      "source_sha256": "b5a09d26ee5f62dd88867ffee6c01b83f52050b3a2921f35b896450fbfc4678f",
       "translation_sha256": "84bcb798e89285a0acb78848b783e38ec719ffa31b96b562deb675beec779949"
     },
     {
@@ -201,7 +202,7 @@
     },
     {
       "id": "001-038",
-      "source_sha256": "adaa3b5b8b91e9c3526ad12a4843b7205dce7941599ec120cbf7a416eac40525",
+      "source_sha256": "82bfcee6c54492340531b088e97a2fefd6fadbc222268c7d659c89e9dfad6f1e",
       "translation_sha256": "0be68c0915b4bb52f8f42b951d27a858daa53bea814e886788ea2434105a5dfa"
     },
     {
@@ -386,8 +387,8 @@
     },
     {
       "id": "001-075",
-      "source_sha256": "a773a1b1963d6a775f7f4be1b2f3e790896e5c86ad735ae5f298706f75210c35",
-      "translation_sha256": "eb45aa921b0bd597722aef4c1475e193585da804769c59d0e3fa6ad623685d10"
+      "source_sha256": "1731d01e3c24c160a68e925fa0440409bf8db0c1a36d9c70ffa1da7ce79f2acf",
+      "translation_sha256": "269b3724339984974dc1911addfe545146b3e2648be1076e5ba44c60d1d314d7"
     },
     {
       "id": "001-076",
@@ -436,7 +437,7 @@
     },
     {
       "id": "001-085",
-      "source_sha256": "7fd7f3d94fd57758f5baeb68d5f47d53a0adbff737edd7be725a5439a351779a",
+      "source_sha256": "b8e6eebf8e97a30036d38a3df294d2f2bf74a069fc86c560bbfad808defbc742",
       "translation_sha256": "0973d0fd24d105d90ec0aa91576253c6df7d8c3eac414e2862be0867636a70fb"
     },
     {
@@ -466,8 +467,8 @@
     },
     {
       "id": "001-091",
-      "source_sha256": "6fa7fb10eec0e1bbd812323fcc8d176332c3660e26ec83087bc76d05f416c739",
-      "translation_sha256": "7661596fa0c7cb0cd6ae9d4303439f451d101d618dea1b2ea0dc9980adaad159"
+      "source_sha256": "489e4eb17ab49676fddd7bd97d6f9d12f1e8ff091cb63368bbbabed04e6152fd",
+      "translation_sha256": "c413c79585c7c7f9645a9ee73922a8151ad0f5d42d84f24289d58d8a25ae6a74"
     },
     {
       "id": "001-092",
@@ -496,8 +497,8 @@
     },
     {
       "id": "001-097",
-      "source_sha256": "5613313253c6466f7bea83854b5f0eb0807c0db56e445e6cb529b307291eecbb",
-      "translation_sha256": "8af4f47e26cb38daadf4d6143e7fe7a16cc373df1fb51285634e06f86dbd54eb"
+      "source_sha256": "d44e454441dcdbd73eb80cad4912568f6f9eb3d7815aefe4dff40b3a8fdc4a6a",
+      "translation_sha256": "fe544b2a9a4a58a083e7841df4454fde6e677159a262aab6a7fc68b9852331e1"
     }
   ]
 }

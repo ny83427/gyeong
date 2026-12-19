@@ -1,15 +1,16 @@
 {
   "id": "035",
-  "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "source_sha256": "9252756309c5d8e885477d31444dac8fb2fec24e7168db427dfcad70b2265249",
-  "translation_sha256": "dcf548446c0c00e099455bb47560a70428933350a693a40b037e1de386643dd3",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "b3f14665e95f9971a0afe5c6e76a46a2c5f3a5e301895c142cd01df820bba72b",
+  "translation_sha256": "a2a2704d7bee6f0679ab3dc7cbedd07ede1735a6ddee1e4ea91ff3fb84efeb25",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "notes": [
-    "126 source/translation blocks aligned in order; all scene separators, quotations and revision metadata retained.",
+    "All 126 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
     "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity.",
-    "Rechecked medicine names and doses as narrative content, denial and suspicion in dialogue, the two sons, refusal of treatment and final prayer without adding advice."
+    "Rechecked medicine names and doses as narrative content, denial and suspicion in dialogue, the two sons, refusal of treatment and final prayer without adding advice.",
+    "2026-12-19 第二轮第 3 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -29,13 +30,13 @@
     },
     {
       "id": "035-004",
-      "source_sha256": "a5b55968848c25a14337a5f723b7cb11141de309ba5594cc1264720f963f8c17",
-      "translation_sha256": "cc4f84c746a297c539249e820acd9d2c480bb8fead9fd642ac905f7cc2fa2628"
+      "source_sha256": "8e83b2707efe63729a0087cad99d2e583ca0f0ecf167b7cfa3a0c44e2fb57f27",
+      "translation_sha256": "9c4b98ec1a3b3e8bc388b81c591c9f4391d23e755fa8ffe4e5c2e4f41c21682c"
     },
     {
       "id": "035-005",
-      "source_sha256": "d132adde283f94cda77ebba26fb6b1d7facc6b654e99f16ad3049b89ce5f5ea9",
-      "translation_sha256": "f371d2aeb89761dce63ccc95e3f2c5b594deb5151376212ee54c5744c20867d0"
+      "source_sha256": "2c2215947b62a07445c890bf917509e0f9df95133bd549a2d99c268015d0de77",
+      "translation_sha256": "19345271be2dad0437c49d937af8dcfafa57d528e5d9ebbbdc9eaf0e24955600"
     },
     {
       "id": "035-006",
@@ -374,8 +375,8 @@
     },
     {
       "id": "035-073",
-      "source_sha256": "1541b7fc96b323c4698dc15ff34d35d40d62cee7a1671b9a069a3cb9e23f7870",
-      "translation_sha256": "c0ba59c4408352eaf0a21b3f34a47f70215f648d04ab269a4599c6dcd465f9d4"
+      "source_sha256": "aa034124bcd56ef45ae4097bd8b96caebe925f0559ee27222ce2d5f71f3e9e9c",
+      "translation_sha256": "58dd7cbb8038c1967444c442a5bee9833493ec3ac6ebdf5b4091cf390ffb00f8"
     },
     {
       "id": "035-074",
@@ -414,8 +415,8 @@
     },
     {
       "id": "035-081",
-      "source_sha256": "6ab24df1034006a3369d11de9818854b9036e21de5f4b08e1cdc1145ae210b8f",
-      "translation_sha256": "a3322e4cec6039595caf2398ef242de4c9d3b1438cb59f5cbe7c898ba76633b7"
+      "source_sha256": "35082197342a346d7ac22fadbc06cb3a6d57b6350ef0cf4941ae3883f199397f",
+      "translation_sha256": "3eb96d7ac5b506ff96c621e01dce5bee26820436fe5eaeb9b6e7ad23f4eb677d"
     },
     {
       "id": "035-082",
@@ -619,8 +620,8 @@
     },
     {
       "id": "035-122",
-      "source_sha256": "e014c1a014ced2e016beb77879be3153b516b3659733fb7df8fa142a44175a40",
-      "translation_sha256": "1194f424dba9bde3d68ab57cfa6208fec586884517c6a030a05a868269fb2941"
+      "source_sha256": "a7a16073d8aa110da753dd2d4f0acf1d5c378c572c372e711a49bc9dc1086897",
+      "translation_sha256": "4eb7ea30d9c356e81234e43251a62ea0b73d04df0255f603b716116f79a1709d"
     },
     {
       "id": "035-123",
@@ -639,8 +640,11 @@
     },
     {
       "id": "035-126",
-      "source_sha256": "3424874c17c0e3cfa83050424fe56658d035031213354f071a9921516ff46c20",
-      "translation_sha256": "d38ab3c21f475acca8bdcee035f1f34f033cee19e3a65df9996e824f3042b40b"
+      "source_sha256": "20d7d3825edea0480665c5e087c685ffdb01ddd44b853b499a026622fd961075",
+      "translation_sha256": "4bcc7fbe8148b188d6f11ac6cc93d27de07628bee64b1411c613a0255e9a67d4"
     }
-  ]
+  ],
+  "status": "reviewed",
+  "completed_units": 126,
+  "total_units": 126
 }

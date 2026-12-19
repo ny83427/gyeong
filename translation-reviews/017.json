@@ -1,16 +1,17 @@
 {
   "id": "017",
-  "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
-  "source_sha256": "a3ecfe1f8be564cef75466ab63a217f117bb49146e0f22130d5868f0eb9be4c7",
-  "translation_sha256": "4abcb099fbc502bc9f9c29515cdd6239ccc043e14661720fcac4866edf72ae5d",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "1d7feca0ca41f3c18e980b2e81d1d18a5c912c8d9be6b055fe90e5012a303ed1",
+  "translation_sha256": "d8a157a65b114951b35428bcff2ca3b16c7aad1b9955589b21285a399bacd416",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "notes": [
-    "160 blocks aligned in original order, including headings, epigraph, separators and metadata.",
+    "All 160 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
     "Reviewed scouting route, three canals, fog timing, chain of command and the monk dialogue.",
     "Preserved source inconsistency between canal depth being above human height and reaching eyebrows; no silent factual correction.",
-    "Preserved author status as awaiting author review rather than approved."
+    "Preserved author status as awaiting author review rather than approved.",
+    "2026-12-19 第二轮第 3 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -670,8 +671,8 @@
     },
     {
       "id": "017-132",
-      "source_sha256": "2d740cdae1935d3371559856f0eb3708e43fbff8437d914ad061b5f56d717f6f",
-      "translation_sha256": "f4502e8a3f81dbb81b430f2db9f688173bf2de5f4decc787988843ee6d171ccc"
+      "source_sha256": "6494a96bf58c40223da8a3a6a7c0d668c3b193da89e3c176263f5ee999277173",
+      "translation_sha256": "cbda2460a3e79fd679b285779286dfb20e2d679986abfc14bbb8562a38350483"
     },
     {
       "id": "017-133",
@@ -750,7 +751,7 @@
     },
     {
       "id": "017-148",
-      "source_sha256": "b5f545ee693ab4623fc58e486798a345b2f1ddb4a111ee45c226a39ad0b82d36",
+      "source_sha256": "ed3e7248f4691397b26702f5ec77f7e0ecb986444f8f83fd4674edc2179be420",
       "translation_sha256": "1b47ca84a368428f2678d3fa8602493f3a3d454ac12255c08a8565ca599ab807"
     },
     {
@@ -810,8 +811,11 @@
     },
     {
       "id": "017-160",
-      "source_sha256": "9cbe7c70c86ddf9d1cf26c547842673659ef122d9c38ab7f7e7d8a6d311e67dc",
-      "translation_sha256": "099fe11cb21cf866aaa0877a87ea34278a299f0f3206971d62f0f827e6ae6d36"
+      "source_sha256": "13d4c94904984dff4c966d73e0dbe62dffa37bb131c0ddf2d091dff2eb09102d",
+      "translation_sha256": "fce161e31a671e036130b58cee693774f08a42c2f3efc7853b4be2db6460beb5"
     }
-  ]
+  ],
+  "status": "reviewed",
+  "completed_units": 160,
+  "total_units": 160
 }

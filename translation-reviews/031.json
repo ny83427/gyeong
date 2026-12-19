@@ -1,14 +1,15 @@
 {
   "id": "031",
-  "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "source_sha256": "ed817b0e03e2dab3a18bccb9d9ad6567d3f7559cc6ca630914892afbb4981c0f",
-  "translation_sha256": "5c72147f0440b61ebce14ed573f21f8d5dc5a33cf56723cec1cbcb4e8d591a82",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "357375988f75ac73c6927cd6121855bf4907feac605d1cf85388f5e25d9f35fb",
+  "translation_sha256": "d5aa14be927ab667fde9e8b50a8028bd21559140e0c5ada436fe135568fcc0e7",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "notes": [
-    "51 source/translation blocks aligned in order; all scene separators, quotations and revision metadata retained.",
-    "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity."
+    "All 51 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity.",
+    "2026-12-19 第二轮第 3 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -213,8 +214,8 @@
     },
     {
       "id": "031-041",
-      "source_sha256": "d95c7198a00bc3d5acd559633186ab7de207f345d53ee04cbcca72e6b4e283a5",
-      "translation_sha256": "5297697a0142dbbf096b90ccdc61e6c52c1acdfbf72af8f77f29d7d8ca26f7bf"
+      "source_sha256": "bc89bb366ac2b499e6a3d2e83d69d2f48a24d8784f5f1a730d35be3aa6220ef1",
+      "translation_sha256": "46c1ae2647d8df14a7eb05b96d95647fd76e39dfa7016f9c9c30bd997948eee2"
     },
     {
       "id": "031-042",
@@ -263,8 +264,11 @@
     },
     {
       "id": "031-051",
-      "source_sha256": "18ea16384d28ab4b6df1de690fdabecf2f0b16300a38ba39c2fbd0fabd71ffc4",
-      "translation_sha256": "4288002122dd8fdfcbb6f5dc19a96e751f815fdfe287578ebb6514fcbba85ab0"
+      "source_sha256": "dc404d33f5ce7e12dabac7ae51a0c0c954f1985e3c8f63417078c79916372b6a",
+      "translation_sha256": "98efb1c4de699035bb4ad91a3b68bb5b3f66265ce4730ff0f7b762c92e6976a5"
     }
-  ]
+  ],
+  "status": "reviewed",
+  "completed_units": 51,
+  "total_units": 51
 }

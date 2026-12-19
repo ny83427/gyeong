@@ -1,9 +1,9 @@
 {
   "id": "028",
   "status": "reviewed",
-  "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
-  "source_sha256": "562bcb2d49497b809502defa0119e02ec2aba2045217c82c5e258136cb226d01",
-  "translation_sha256": "cc139588b1598bf28ff49396b9cce98ec516f5ec8a14cdb7eeaaedc859bce42a",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "66e634756a29a8331f62606240daa61f6baf1b6491bcec0ddc22e9b51176716e",
+  "translation_sha256": "5d1d98f97edafb2eff5d7ab156986dcdc4ed25bb3a5bc33760cf55fff1500a4f",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 75,
   "notes": [
     "All 75 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "按现稿 v0.4 小改：补译常三受洗得名德默特琉（데메트리오→데메트）、与拔阿罗井边对话两段。"
+    "按现稿 v0.4 小改：补译常三受洗得名德默特琉（데메트리오→데메트）、与拔阿罗井边对话两段。",
+    "2026-12-19 第二轮第 3 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -36,8 +37,8 @@
     },
     {
       "id": "028-005",
-      "source_sha256": "2a73b8ab9eb48d44d98925092aed2a581fdf9a64faad2e36c5082efa1b8bc722",
-      "translation_sha256": "95d33e2ea0a7871075f26f02aa0e6872dc26b0b2c814d5c0eb2ea99aac88564b"
+      "source_sha256": "1c7d0516d57fbc16ad5f33fc9cbc961ffc2a60bdbd28b4311f85d19d72baca77",
+      "translation_sha256": "20ba9e5f5c2296ecafd47795ef9c43c0571f6295a867b7b639cd09e23d2bd312"
     },
     {
       "id": "028-006",
@@ -191,8 +192,8 @@
     },
     {
       "id": "028-036",
-      "source_sha256": "647c5bf76137ebdbf8d4d0ec7a058976c34964b72c67c85099985ca2048f0c88",
-      "translation_sha256": "b66efd217f49eb0e09fd6fa132e5c15af2162877b16f3e4076223a7a4df802e7"
+      "source_sha256": "14624758ca8ad6160f195be7f902689f3fe6936c31691eae93f79c3c35701667",
+      "translation_sha256": "d8ab5b5b3d71043dde0dcb11b1fbb02762b0de9f1023a5e7c81adf023a925ea8"
     },
     {
       "id": "028-037",
@@ -386,8 +387,8 @@
     },
     {
       "id": "028-075",
-      "source_sha256": "039964b8f4292cb16dff5555214aca92be05544e0ca266d2fd92085696742dff",
-      "translation_sha256": "8a6f59b1aef40970bb0b891f0671aaad975bc620c0fb371a6c0a61a043e1fbf2"
+      "source_sha256": "0fcf03ed95096933d58ed4ff947a87700e9b3f67a51c2abc37d4b95eec75ed40",
+      "translation_sha256": "5bf0b4894dfae10ca5213c77c13f98489719ddaf4999884400ea88705b183b64"
     }
   ]
 }

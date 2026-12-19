@@ -1,9 +1,9 @@
 {
   "id": "012",
   "status": "reviewed",
-  "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
-  "source_sha256": "161194756897ce695ea0c4a5349802d79083b8d9a65abff15faed5cd220973d7",
-  "translation_sha256": "8a84d5cd1c67b2bd835fa90f225c45b0cb6497b46bdbcd3012f7ddc948002d34",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "60b5e0aa224c989dd0ecbee215550854de82383148e72b8f516f40cf0171ad51",
+  "translation_sha256": "975c10213a43c9283a9229b8fa025f6e94857d035709ff6866c86828379ff777",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 128,
   "notes": [
     "All 128 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "逐段对照当前中文 v0.2 全章核对：补回大量删略，修正题记与摘毡帽段误译，段老七、弥施诃、康大娘按术语表统一，字音笑话改为保留汉字的写法。"
+    "逐段对照当前中文 v0.2 全章核对：补回大量删略，修正题记与摘毡帽段误译，段老七、弥施诃、康大娘按术语表统一，字音笑话改为保留汉字的写法。",
+    "2026-12-19 第二轮第 3 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -86,8 +87,8 @@
     },
     {
       "id": "012-015",
-      "source_sha256": "a017742533e54b7bfb622d69b23db4198fcb39bc554a0caf4355a78fa7d7f140",
-      "translation_sha256": "d892666dc516c597a85356f25da474cab30c5d39929a9efe3781a77d155b4e96"
+      "source_sha256": "77d50170cc60d961330122d09fbbdd652a405b42ef0006360223a01004a7b416",
+      "translation_sha256": "fad7d1c8e0e0787b5e34ed52d7cf21774279e64721a0f4c24b838628a134ee36"
     },
     {
       "id": "012-016",
@@ -151,8 +152,8 @@
     },
     {
       "id": "012-028",
-      "source_sha256": "7d3b4f8e32b8ab47cbc27be01ccf4912fef50922071fbef4d321488f13145e76",
-      "translation_sha256": "27cc9b67cd57212a690f1c53a27ba9eeec1ea0e3f65bdf036fe7b34b1e04bd93"
+      "source_sha256": "a45ee7469cbebf66277bfac104dc4fc30906109f593e27e0f1bc2e8901b3edd1",
+      "translation_sha256": "0f1435ef5b682587dccd85d5695167d55648d45748405a24c22a350814992cfe"
     },
     {
       "id": "012-029",
@@ -391,8 +392,8 @@
     },
     {
       "id": "012-076",
-      "source_sha256": "9686913e2eacb05aa4570163910f050005e91e3703fb59aba482d23bd2c35965",
-      "translation_sha256": "eecbdc4cd2885a640ed6d118b13757304a357a8b68db2646b636948b798280cd"
+      "source_sha256": "cc99241c7bd675dcf9862e96a9e6baccab3a34fbbc48562a19cf1f72ce78637b",
+      "translation_sha256": "3bea093c179bb453b98165500cb7c56567570b0d464b1b24e3c0a49e4c09351f"
     },
     {
       "id": "012-077",
@@ -501,7 +502,7 @@
     },
     {
       "id": "012-098",
-      "source_sha256": "e8c5b50972836e5092d84af5b87dbe46087281f5701dc4df00eaa8d96d3d1c2c",
+      "source_sha256": "c0ac57868a63d8231e7b645b92da2df56c471e77aa3e457a6364ca78e78f873b",
       "translation_sha256": "9da4ba4bf0dbaf9252126e74c676a8c5261665dd47a51031097a38a571312627"
     },
     {
@@ -651,8 +652,8 @@
     },
     {
       "id": "012-128",
-      "source_sha256": "b6cc301cabb39d28dc7bad7e1122729ebecc1cfa5c78dfb432e6f33063c02375",
-      "translation_sha256": "449a60305b17ca2b0e8dfe0de0e93c8314b52bc80d102fda15693eb9464cd401"
+      "source_sha256": "f0410d96c336d533e59e96872d55c22041b0162eccfb21cb2d033c4dacfd9a1b",
+      "translation_sha256": "53c640da3c482268993a897ca3416d3e7d941760d31519017733860c494110cc"
     }
   ]
 }
