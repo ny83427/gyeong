@@ -1,9 +1,9 @@
 {
   "id": "044",
   "status": "reviewed",
-  "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
-  "source_sha256": "8ad3bc39837883d1da93404bc54be343baefa4c19c374fda8e1f6d94279a41c7",
-  "translation_sha256": "e1a72607038652f3741f95995d77cc5f24d0d5b6546b139fba896f928610f445",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "cd6994194c41f09b54042eaac06ef3f2b0380ce189347fa4ee0eeb9bba90b42a",
+  "translation_sha256": "e6a88a8b6498a2731f8d96adcf5aba1b004123d4ae21518f412948b31cb65b37",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,13 +11,14 @@
   "total_units": 153,
   "notes": [
     "All 153 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "按现稿 v0.5 整章重译；都主教写全称 관구장 주교；药铺伊萨沿用 이사 并加限定词（의관/약방 이사），与伊斯同音，待统稿决定。"
+    "按现稿 v0.5 整章重译；都主教写全称 관구장 주교；药铺伊萨沿用 이사 并加限定词（의관/약방 이사），与伊斯同音，待统稿决定。",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
       "id": "044-001",
-      "source_sha256": "37704c6afeef6d7582d93a71b6505d80b019c0bcfc6a61c1bcd7483c2a05716c",
-      "translation_sha256": "60632c2b976540d4bb4e79a1372b0ab281453aab1b43b50c2ad0172d41bcc909"
+      "source_sha256": "c4732663a8626b437fa19427134a390e98984a926acba9d53100e178f5c52114",
+      "translation_sha256": "b2a5dca9cb27bdf799a883414c339f566a86b80541cc7b3232bfd175633fc910"
     },
     {
       "id": "044-002",
@@ -56,8 +57,8 @@
     },
     {
       "id": "044-009",
-      "source_sha256": "f63c9fd49e4a42690c3e42fc87c14b27fb13b9dfb6ce55074d655596a03a062b",
-      "translation_sha256": "841ffb147c669ad32d5163a93376124e18f6a257b5e70388cf53f9dd03690581"
+      "source_sha256": "23bf75b20420a063815d3291e6dcac1bd4b7ba72a5185d2601ec03ed7b4f88a6",
+      "translation_sha256": "b7d9d738cf60e12edf7eb664a72616441ae1f0a0fe88d6599324bef3dd61c835"
     },
     {
       "id": "044-010",
@@ -81,8 +82,8 @@
     },
     {
       "id": "044-014",
-      "source_sha256": "c89f3b73e2ae5c3933693d30c201f4fefff54f56a249f0c115a6e6994f604948",
-      "translation_sha256": "9960ea46ffd57fa5211c05366cde32158e1c3c9f25ac55bf907ca82e0e87a990"
+      "source_sha256": "98480d305a7d54f2cd0a0d0cbe1510a5db878f44bc11e3096fa17c8a9e536faa",
+      "translation_sha256": "a8c7ff9603d84e3ef16eae5ad751463c780aa358d42211d560667ea5793ec8b3"
     },
     {
       "id": "044-015",
@@ -371,8 +372,8 @@
     },
     {
       "id": "044-072",
-      "source_sha256": "d1695250282a0987b52be653fbfd4cadfe02298f31e75c2c5fad8597fed4c06d",
-      "translation_sha256": "c567556de4739e09e03f215a873c3ef2eaefa6df991abbd843a131b685704c72"
+      "source_sha256": "1db8bb8e53f5c4bb4726598bb65fe0270d8bdbb8ebab88cde897b1699be965c7",
+      "translation_sha256": "494b8805ab1bd57ead20eda605e57937250f52bf947dc5b66f89f0fb2de21e51"
     },
     {
       "id": "044-073",
@@ -541,8 +542,8 @@
     },
     {
       "id": "044-106",
-      "source_sha256": "adb715f3e37c5e4c93ebc605380073c9f87ece9ca6f42a2afccf7a7fa8782472",
-      "translation_sha256": "e927c3f204c76c91be586362fabfafa6810cc0a1048794739e26ef625577086a"
+      "source_sha256": "4b5e6ad29d4ff9ccb2b215ccc50734e234a20072d60211ee0145d9c78cb46f13",
+      "translation_sha256": "c8f81b590a3505c7f2bee200a6d2fd6ba8d72351025eb40352d1a7444b06ead1"
     },
     {
       "id": "044-107",
@@ -776,8 +777,8 @@
     },
     {
       "id": "044-153",
-      "source_sha256": "ced9e007eb0d223fa35e4528519efdac63e9f7086151c62def0b2442e78b5cf0",
-      "translation_sha256": "611b0aa9f20a02e345b043115181292fc1ec6c845afa60df4d2eca4b50ac45bc"
+      "source_sha256": "1bedfcbd877711cf578ce46037a2aa1d8fb179d1a6198e5fc015f2730d6d3e0b",
+      "translation_sha256": "00c35263550937f3a36541e67b00bac1e6e3ce1abd1b9658c05830fb2ca0500b"
     }
   ]
 }

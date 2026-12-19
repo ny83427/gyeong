@@ -1,9 +1,9 @@
 {
   "id": "051",
   "status": "reviewed",
-  "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
-  "source_sha256": "2dfd6bfbd8a83df97c1b6a61f84fed60cbb04697794bffdfe0aa320caa8e20a7",
-  "translation_sha256": "3dd53d57f81ad8d011953102c4b163a14d24f67d501f59c4411a10c1c9d65d16",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "d3b86dd937225fdc61aea61769baf7d5104dacaf16f873082d7b43433c512079",
+  "translation_sha256": "8510b1a25606169947cceffc9be29de50612cacf9080b4b4b7e07eaa478fb765",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 97,
   "notes": [
     "All 97 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "新译（现稿 v0.3）；德默特 데메트（德默特琉 데메트리오），黄四 황사，陈六 진륙，杜佑 두우，赵赞 조찬，借商 차상，税间架 간가세，除陌 제맥전。"
+    "新译（现稿 v0.3）；德默特 데메트（德默特琉 데메트리오），黄四 황사，陈六 진륙，杜佑 두우，赵赞 조찬，借商 차상，税间架 간가세，除陌 제맥전。",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -76,8 +77,8 @@
     },
     {
       "id": "051-013",
-      "source_sha256": "1727aba9131efd2e548aba69486270719d02657593476014cfc54e0dcba41710",
-      "translation_sha256": "9682111e8c8dce0406620cb22f69337ba08b22b945b72dd298d1248f42604b9c"
+      "source_sha256": "2021432d399ed64e101a5989d91860afdcf3542ec1feb831f5f3c25d1950b9ec",
+      "translation_sha256": "eb7519eb1c39d22ead114a8c2be1951012adb85dbc7cac50ecb629dbe95b46ac"
     },
     {
       "id": "051-014",
@@ -386,8 +387,8 @@
     },
     {
       "id": "051-075",
-      "source_sha256": "1e1b4b1257141c177b2aee55b85a906c9ccaeb4be7473a74bd3f33168474afb7",
-      "translation_sha256": "1b638eb33f0c5835efb01e214bd928376dfbb502618d0ffea0c27c9485020058"
+      "source_sha256": "5c177d077d2d551b22bdda982eb781549026fa7f3df9cf77cf4029de7d75cfa5",
+      "translation_sha256": "d738a81e68afc76307f8202664312996c575cfe8f5d7d014ef8ae5b5baa9ef18"
     },
     {
       "id": "051-076",
@@ -496,8 +497,8 @@
     },
     {
       "id": "051-097",
-      "source_sha256": "78b2c66b0faa588e5c26d44e57d61bd1b5cfd0c78934dce0049f8ef9d90dcb71",
-      "translation_sha256": "f2380e2a77a5ffb8c3b8ce7ffe27627e55261ebf9d7e7b7c3ee3ee33b38379ca"
+      "source_sha256": "e57248269f81acbb7a95730954e01acb8a2c39d3f6b10c0a1bebcd23649c8765",
+      "translation_sha256": "abadaa833d9d466c687e632618ffa2161ecec56e4c002bc29a7ef7dc5275cb12"
     }
   ]
 }

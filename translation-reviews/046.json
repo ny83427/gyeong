@@ -1,9 +1,9 @@
 {
   "id": "046",
   "status": "reviewed",
-  "source_commit": "bf6c7df4e9adbce2cbad4536d01ca54afbbba8d9",
-  "source_sha256": "62743f71e39a56662317a7220f8b26cbbc3a114a72de15d481c33410f56d7629",
-  "translation_sha256": "272df572ec4906cf99f9abef5903f9da0a307bb6c27ebc78617901eb5ff535ae",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "7c959b543e065cd0f7caf63a828e3409bded10e8c098e43edc1b78e32443fef2",
+  "translation_sha256": "067e351e615e41f6fcce7e97e31e8dc7fcbdebd71f7147575b9d1ae0850462bd",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 160,
   "notes": [
     "All 160 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "按现稿 v0.8 整章重译；同行七人用天主教译名，依撒格作 이삭（避免与 以撒 이사악 混淆）；缚喝按 glossary 改为 발흐。"
+    "按现稿 v0.8 整章重译；同行七人用天主教译名，依撒格作 이삭（避免与 以撒 이사악 混淆）；缚喝按 glossary 改为 발흐。",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -366,8 +367,8 @@
     },
     {
       "id": "046-071",
-      "source_sha256": "6e81a0be5819903d4cf44b3d0d381c80a5c935d4ad1fb697d72b3007c223e740",
-      "translation_sha256": "6c3e743331977907fc9d4ee563328946feaa590fcaa0334697561bebef41139b"
+      "source_sha256": "d38718caa6af08c6232702bd49d887e28639ef1b87bd34bd26d4c7920d3c22ee",
+      "translation_sha256": "e94f2ad4e59d269708c316cefb780eb5861c4e91bf90b0421acf70265b5b6866"
     },
     {
       "id": "046-072",
@@ -391,8 +392,8 @@
     },
     {
       "id": "046-076",
-      "source_sha256": "34e6bd46e1592511f469f26c31776f6d7f7c696bb0b7c3dc94dbfa3edba60b6e",
-      "translation_sha256": "fb9f11a70d9cbe5278a3526bba724d6f29fc089e096be5b015defe73f60080ea"
+      "source_sha256": "fea4e2b168dbac4ffd7d64a00982fd9dafebb8939dbb8e88727c30c3116dfd7b",
+      "translation_sha256": "6d4525ee09e45093faba65e802df84391efed62a0cb1ab988aa090fce95484a9"
     },
     {
       "id": "046-077",
@@ -496,8 +497,8 @@
     },
     {
       "id": "046-097",
-      "source_sha256": "648715a9ab29eded45abf28518e9a12be496ccea58a3225ff93de22233cb50d4",
-      "translation_sha256": "d74bab285630625a4194cb4b9b4262b3f57075c07edfcffe7d4a7eff950bdd23"
+      "source_sha256": "9b4878c0e552194832ad578539f0c57a22cdcf92ea30d13e17f1a6a90c3f2d67",
+      "translation_sha256": "a70acf3c9542c391f9b513ea172ea89c3046b567f2ac662e21e22353488925f0"
     },
     {
       "id": "046-098",
@@ -581,8 +582,8 @@
     },
     {
       "id": "046-114",
-      "source_sha256": "c2df391cea3557b58748992e8e973716dd066954b79f8558890b40182583de2d",
-      "translation_sha256": "e568fb12c5605dc0751507fe2a98753770bea199f722a84eee961edf4e82a14b"
+      "source_sha256": "d069c1abeeae904fd9c1d74605ede743bdf95771204efbe3c8829de896e5c242",
+      "translation_sha256": "55ae0d100d06fb3687616217cbbab163888f5e3cc729402ee95b1d4413437ccf"
     },
     {
       "id": "046-115",
@@ -811,8 +812,8 @@
     },
     {
       "id": "046-160",
-      "source_sha256": "0414e890d130e7409691676217c8849d7273cdf70732619c335803ebc4d9ac36",
-      "translation_sha256": "6e03b425bd6ea316dc0d7eb7597b037b8fc5d74bff95718755a1032f54ba2c4d"
+      "source_sha256": "98de5cd49c47d30af03dfeecc430f28176ceb46537f19ed13a2a545e96628f7b",
+      "translation_sha256": "56f0894bd326e19c4615dce52097aaff2d49978e49e0e8404370c12d027d6afd"
     }
   ]
 }

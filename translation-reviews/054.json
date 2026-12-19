@@ -1,9 +1,9 @@
 {
   "id": "054",
   "status": "reviewed",
-  "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
-  "source_sha256": "2b5b0c7c4b69a31dede61e38d059e8c41b42251f29fc89c29bd1a22d2709472c",
-  "translation_sha256": "10c1d4f7adc50ff454ad33ec72618d9998477c85286a8fc1dc9a835a03b9e2c1",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "ca381ecce91f56452908a0a4a85c0389a1f7326e6d42fb712798afa4f27fe925",
+  "translation_sha256": "94326c14bedcdfabf15791ea5931621bfb6928a985414b3d6e13e6975ce4f6bb",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 115,
   "notes": [
     "All 115 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "按现稿 v0.3 整章重译；十一娘统一为 십일랑；荐饼 봉헌 빵，斐理伯 빌립，孟大娘 맹 대낭，怀远坊 회원방。"
+    "按现稿 v0.3 整章重译；十一娘统一为 십일랑；荐饼 봉헌 빵，斐理伯 빌립，孟大娘 맹 대낭，怀远坊 회원방。",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -31,8 +32,8 @@
     },
     {
       "id": "054-004",
-      "source_sha256": "8504d092345ba2c79f4d24c5fa1ebd50121b79bc420b3e8ea74c267864f3197d",
-      "translation_sha256": "8890397d2feed39ea675eeedf5ccdde3899330aa0d0e4279720f1e382b229bb9"
+      "source_sha256": "ee2aaedb0355b475e71c47eada8edffcad3a1f15b4bf3a535295c497528391eb",
+      "translation_sha256": "ca92b53f4e8bb1824de25931b7c541df11fac4477c08f6c1242b2e469b300513"
     },
     {
       "id": "054-005",
@@ -121,8 +122,8 @@
     },
     {
       "id": "054-022",
-      "source_sha256": "9cb0db8d0e438752abfbba9c14deeda21ca4449939aae38b9851b82bd319b085",
-      "translation_sha256": "caed9270d2a9d73adb330ab6bfcaab2ad1b47ac84532ed8b63d4189ec514fb35"
+      "source_sha256": "7189360cb575501bea40fa3fa165c97c13569d905210476a936876a01bc97d9d",
+      "translation_sha256": "89c62baae1be2fb19d2af0940d8f6ace269089dedee8bba691b9872322107ad7"
     },
     {
       "id": "054-023",
@@ -256,8 +257,8 @@
     },
     {
       "id": "054-049",
-      "source_sha256": "e1e03e022c28d879a59c7a6d17af9505c1abe4a993bb01c10bce16926bcf22c3",
-      "translation_sha256": "bfb68b755e5de0aa7661503317719cafb959577860c7ee4922c7964d37bb1d9a"
+      "source_sha256": "e8cf80dea5bc840fd01b702ba7eab3e17e8a8b3dc5f14512d7b5d2062b8b6c00",
+      "translation_sha256": "6ebf9ea805c8a31f67fde8ce2a8f0eb5c529679e2b6a91c58c5995db364cf68b"
     },
     {
       "id": "054-050",
@@ -426,8 +427,8 @@
     },
     {
       "id": "054-083",
-      "source_sha256": "8ac708eb91701a904bcdf6eb047fb7bfed10bbd73623c568b53c075c9cc74697",
-      "translation_sha256": "10c0d8924646494d993e00bfabef880fecbc60799c25c6e612c5c531f6f8e904"
+      "source_sha256": "4e7fd1bd5c4bda8021867ce7d645f5a4f3b7bdb0b0f96e8a8e560eab17af4133",
+      "translation_sha256": "92eeed645cba0f597a8dab0ac5239a0d9d3b8df454cfa56f59cb8386f9e4f330"
     },
     {
       "id": "054-084",
@@ -546,8 +547,8 @@
     },
     {
       "id": "054-107",
-      "source_sha256": "0ffda73acd9d6773fd21eb3fb352f56f35ae14e795b995f84f0e991d70b0397c",
-      "translation_sha256": "7b2c43a62bd565aa3d788660216ee83c25e8e9c89abaad44eed8c40cb9de9732"
+      "source_sha256": "68c20348abdfb8984fcb91e8772b262db9518bab22711b4af3fb08a335e566c9",
+      "translation_sha256": "f90e14b6f2cbe70f460716f7ef6f9c4f65c40e55d0b31d905d2766989e9bdc10"
     },
     {
       "id": "054-108",
@@ -556,8 +557,8 @@
     },
     {
       "id": "054-109",
-      "source_sha256": "83e423c016ba1e4f487f5fe30a8fbc3867613e2aac50e20503b2c037d11ab6b2",
-      "translation_sha256": "0c15da8a65d90dbb4d50bfc8a3afd3fec68628bb5ba2e8d752c0a6bcf15cc7a2"
+      "source_sha256": "8880da81912f680433b1287038f2d61450532bbfc46d234c7d96eb9e4f1f6745",
+      "translation_sha256": "6eb32fc44c28bd681b305dc876d247158bff1759c124b4454291d96bb6c23c84"
     },
     {
       "id": "054-110",
@@ -586,8 +587,8 @@
     },
     {
       "id": "054-115",
-      "source_sha256": "b5f7d5fde39fcd81f9189bbfe80223890e201143834b20c8595c296251fdb7fe",
-      "translation_sha256": "869554519e80e0bee8f5b7403ecf798203029aa89d241119f0e9441324d04ed1"
+      "source_sha256": "0b87d2ec64ad6de7294e4282ffa564ebb3ac067db2646ebe7f405735dd827999",
+      "translation_sha256": "e327bd830b659aef63874da13be34cb03f103b663cb56a307a9f206d21f7e781"
     }
   ]
 }

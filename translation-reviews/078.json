@@ -1,17 +1,18 @@
 {
   "id": "078",
   "status": "reviewed",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "source_sha256": "02723c4db6ed482524660a7c38db77ca5feb822ca047f9f892f708aa06d33abe",
-  "translation_sha256": "39e7ba5c554b28c7d29b9d33b7926ab8bc5c767135248002490d6d6390397261",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "a77ad7bbd40340b03d75f70dcfdaf03a8056415957472d32d0414d0886da79ce",
+  "translation_sha256": "e61077296ba9f4caca92c053fdf3ecf624cb6257f202b7b2e951a47772bdcb93",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 116,
   "total_units": 116,
   "notes": [
-    "116 source and translation blocks aligned in order; all 10 scene separators, the opening quotation, historical-theological footnote and revision metadata retained.",
-    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, liturgical terminology, household registration, burial, the Nativity sermon, the firekeeper's ashes and narrative callbacks."
+    "All 116 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, liturgical terminology, household registration, burial, the Nativity sermon, the firekeeper's ashes and narrative callbacks.",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -21,8 +22,8 @@
     },
     {
       "id": "078-002",
-      "source_sha256": "51f4f642cb6b2ae4d6601cb0ca00400180133e37c0edbbc6d337c2ee289c515c",
-      "translation_sha256": "eedf980976dd1847e81e7893d1deaa815b5a3cc5e8e41c29e65f3943f06b6a93"
+      "source_sha256": "357e1d21883adc10c9cbf28c6040ffabefaef14bba24ad087b44dec69b4d0b4f",
+      "translation_sha256": "2fc9f9e15c274bfb4f88711a00c1b9061c4697bb5a29690eb12196a958746ffd"
     },
     {
       "id": "078-003",
@@ -421,8 +422,8 @@
     },
     {
       "id": "078-082",
-      "source_sha256": "d07e8d4250d19f4732e63b43f34d56da3c231a64e2bb6bf53a3b5733590db0ba",
-      "translation_sha256": "2bba564f77fca4b84efc12d21efdc1a6ce067643d3a1676e1e61e2b360461ef0"
+      "source_sha256": "cd0507b3970e574e46cd6326f26e1105f8124be4fdb3930b6ff8e1df29b768c0",
+      "translation_sha256": "c59a29566d171a00bcf5a3db771daa126d9f7a84f88dddfa5fc8f77765c5bf72"
     },
     {
       "id": "078-083",
@@ -436,8 +437,8 @@
     },
     {
       "id": "078-085",
-      "source_sha256": "d243eedf9f3e4c0bfc2b5574ddcae31713a72235815952bf8797dcd2f55e91ca",
-      "translation_sha256": "c7b368ed1e4a87299348b251c3018e412cd3426d5ccbb2e1de1de82f1bdaa2ed"
+      "source_sha256": "f81149876c0b0202e9527b76e6b8dcac621d5d28fc7e40c1fdc85d7ad56bdd3d",
+      "translation_sha256": "75aa253bfb39970ad073f80d4c814c01ac05aa4cefbed1a8797814fc87b7811a"
     },
     {
       "id": "078-086",
@@ -481,8 +482,8 @@
     },
     {
       "id": "078-094",
-      "source_sha256": "c4b34b7ae96ce5e4ef6787fdd0253a2dcec02036308ed1e2ca0edd4630bdd0ec",
-      "translation_sha256": "684b09062defb3eb4f72001a796bb943bff9c7206953ec1f5b60f7ab75c9f07b"
+      "source_sha256": "9269863663d8ba9893191c77b2bfdc3e114c82d90ab127d22a574211b1f4f26c",
+      "translation_sha256": "142046c2876d01cc70d2f0d1acfab1171afe52b4b5e3665973ea1dbe8131c019"
     },
     {
       "id": "078-095",
@@ -591,8 +592,8 @@
     },
     {
       "id": "078-116",
-      "source_sha256": "4f5a00481dbea2a5e0ae14031b9f35d7d8e4398c79f797feda87b40128c4c6f7",
-      "translation_sha256": "0884d661e85743229c3711b123f24310102db14870b69e82a499bf93680c1c59"
+      "source_sha256": "b857078f992fa14f6f08d4cdeb63e251a7a028c4717f81a466386144d532a145",
+      "translation_sha256": "89e6d8a0d6542216df3d4b51e8399556d1ffa2d7c437e7d77a2cba40c19c9e70"
     }
   ]
 }

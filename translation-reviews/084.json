@@ -1,17 +1,18 @@
 {
   "id": "084",
   "status": "reviewed",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "source_sha256": "867da19450eca0d820d53a3eb86bb7a74bd310f1ecd236c4a3eba9e00a4441e6",
-  "translation_sha256": "d3b0ec75797017e5495155bb5399248b9f98147054fdc9c92fa4edb2975b25ae",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "83cc0d5256ba8d675bf2a64bbedbc92f692ad7805e5c45e64c78a9054ce36986",
+  "translation_sha256": "d5ab93f613a070e18e4f31b0b7fb61963a18e6e804d785bf665c88c00dd23630",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 226,
   "total_units": 226,
   "notes": [
-    "226 source and translation blocks aligned in order; all 14 separators, opening stele quotation, historical footnote and revision metadata retained.",
-    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, Merv and Baghdad homecomings, patriarchal audience, Guangzheng record, Hunayn's cataract operation, Samarra audience and caliphal travel document."
+    "All 226 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, Merv and Baghdad homecomings, patriarchal audience, Guangzheng record, Hunayn's cataract operation, Samarra audience and caliphal travel document.",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -21,8 +22,8 @@
     },
     {
       "id": "084-002",
-      "source_sha256": "e04dbad46f6218139b908bc398c2ac5a02da5dc7e1332f7027e9a613067e068e",
-      "translation_sha256": "5285bcef8047da74eb768730dc06c0fef72e85ff82ff0f7a031ec84f75fb13ea"
+      "source_sha256": "d7204e5021831cc4eef52fbf90533e38c579408addf59381f3fbf73c103c5d70",
+      "translation_sha256": "c4f5048e5a0b9674c3d8e320fe8076610aaaa416edc5db4d987cee2cfeab6190"
     },
     {
       "id": "084-003",
@@ -471,8 +472,8 @@
     },
     {
       "id": "084-092",
-      "source_sha256": "7372caa6f4413df1f8083c235bb1fb5d6d66fb46a9bc977ac04f665be184c29a",
-      "translation_sha256": "97300eb9420393ccd6d7385d056c2e89573123e946ceac8f3ae87638ed625a88"
+      "source_sha256": "01dd2b47ac39e79050a0ed7cbd45895fd6bfd644e61d401ebbafae1672203c92",
+      "translation_sha256": "ab1bfde95034006ede0512cbb26366abf18afc3f127b0097cf7b1e025ef13fd2"
     },
     {
       "id": "084-093",
@@ -1131,8 +1132,8 @@
     },
     {
       "id": "084-224",
-      "source_sha256": "3e31e24b6a763bf11e5488c0242fb48d999fafb1b91bac143b4c2d2a4f42bf88",
-      "translation_sha256": "160ae034a1f3cfb725f438d9510119f6996d67e8d99aa06e212ce86dc22dd46a"
+      "source_sha256": "9e883764dcf94465dd0c74a2d42f2992382071793ead29ead9eb5cb55d974ed5",
+      "translation_sha256": "f4399f1a1b523544b4fd8cb2649391ed35828f95ccd90f9d8705b0339a8d7684"
     },
     {
       "id": "084-225",
@@ -1141,8 +1142,8 @@
     },
     {
       "id": "084-226",
-      "source_sha256": "6dfcfd97e2fb1290a0fba393417eb3e128da3c63ba260c2dc593259e0c1b9f1e",
-      "translation_sha256": "90efeb5698d60eb4837855d0dc8911fb418fdd1f0a0c49956ac8e18138d36338"
+      "source_sha256": "17119bfa9429c7fd350f034db5bb157b8fe096881b6fecfd97376ab6d4c1050f",
+      "translation_sha256": "ffc1f37f0259955c1b578d686ff8f85dd34146227ccf36f6d2ac05c35ad7179a"
     }
   ]
 }

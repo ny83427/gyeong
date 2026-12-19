@@ -1,17 +1,18 @@
 {
   "id": "082",
   "status": "reviewed",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "source_sha256": "2563ba77174484dfc083e22bd01fc8cd5557edbeaf3efe559842993f94926fc7",
-  "translation_sha256": "e7b4f646b23d1c51bd752a971f37339291d5faa2159e071bae0edfe7fd7ff2ec",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "b525746dfe906660facb1a7c33581c8422dc4305a015b68e0c710fbf2219e911",
+  "translation_sha256": "f9241bdac3052669571e05497a7ec372c77fcb02c14b27934ffb5c4100daad89",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 78,
   "total_units": 78,
   "notes": [
-    "78 source and translation blocks aligned in order; all 8 scene separators, the opening stele quotation, historical footnote and revision metadata retained.",
-    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, altitude illness, Siniang's final request, Syriac burial rite, temporary interment, exhumation and onward crossing of the Congling pass."
+    "All 78 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, altitude illness, Siniang's final request, Syriac burial rite, temporary interment, exhumation and onward crossing of the Congling pass.",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -21,8 +22,8 @@
     },
     {
       "id": "082-002",
-      "source_sha256": "bc887aa760c00fdedcf1c5364da51796e3bbd1cca3f86f1d628361d4fbca63be",
-      "translation_sha256": "37d68f176438a688d05a1650847c427b27e91e4c04b6f3145fb40021faadd54c"
+      "source_sha256": "ef2ff27b0214d3348d481517a4663ee4228e3590e35ce076b827326a434ef72c",
+      "translation_sha256": "446b4cee6a624e179802a0c79ab7bc5eb7f58f46b9ed6fbd8a48b0e8ca1d2e22"
     },
     {
       "id": "082-003",
@@ -61,8 +62,8 @@
     },
     {
       "id": "082-010",
-      "source_sha256": "6a13684cae69ce619f8a63210705bd77edc1e49265c02b347cc997751a502c0b",
-      "translation_sha256": "babae23ee09ea1d7103375135358a8bc89e2c1c59399f0a99b70922ad9cc31d6"
+      "source_sha256": "bf8ba693b1a4be1ae03830552881066fd7028faefcedbcd981a329c4a58268ee",
+      "translation_sha256": "585e5585819dead2d4381aac9cdb39606f745a3f349035e11bfbf855f3d00438"
     },
     {
       "id": "082-011",
@@ -401,8 +402,8 @@
     },
     {
       "id": "082-078",
-      "source_sha256": "26dc60d43e12fb6f208698ee85f3a7a456e339f1a8787a201f17dafb4e40cb18",
-      "translation_sha256": "41fbb74dc62c557fe674a1b131336e18e2174d145abaaca6f4860e910d23f355"
+      "source_sha256": "095fcb0fdf20641ab1aeb6791766398d364c39f07822787838f8495b6d01a772",
+      "translation_sha256": "4a624626a32385c3eecb5555005f60be11132e568e49c15f34c277cb91d4dbe1"
     }
   ]
 }

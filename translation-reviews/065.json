@@ -1,14 +1,15 @@
 {
   "id": "065",
-  "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "source_sha256": "48fb549b02c4f48527464498516c0069742ba13b9d0828060b0d1de03230c359",
-  "translation_sha256": "53133ce8a9218a965a3e7959c5f59663427eec527d5b09c1d4fbbd838082a3a1",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "11a30b612ba2c40ef2ea06fe769aa45c33aa498dd797921359e5973ce7a459bf",
+  "translation_sha256": "2f343c3419120da15972591e45ff7d5b1aa79e9ed9d2da2c389be1dfdbd2e3cc",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "notes": [
-    "77 source/translation blocks aligned in order; all scene separators, quotations and revision metadata retained.",
-    "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity."
+    "All 77 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean for paragraph meaning, dialogue voice, names, numerals, negation and narrative continuity.",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -18,8 +19,8 @@
     },
     {
       "id": "065-002",
-      "source_sha256": "f485e470aed285c0a3dedd52634a9a5696c22890be4b8026b9197e562b478365",
-      "translation_sha256": "a6ae6c449829ab7dd144ac38e8305d4e5bbe719c27d321bd582ae3a881bc5c8e"
+      "source_sha256": "402cf3dab716797ff5f83978fe25c3409ab6e0df42806ba051aa3999e20ebf06",
+      "translation_sha256": "693935d430e9ca258c702d285767d406c41a59d24bd11a188b919d82abb1c2d6"
     },
     {
       "id": "065-003",
@@ -38,8 +39,8 @@
     },
     {
       "id": "065-006",
-      "source_sha256": "fc58550de04ec6705ff0f0fa121cb2fb9304b86698750d75c5ba9745c53ce3d4",
-      "translation_sha256": "6a339e21b19921593f9da7f2d9298dadf98bb755943f31946ed876093975f36c"
+      "source_sha256": "18574bbd4f69f03150cc347509e5e18269bd02677cb786821d741fc3c3a2ceeb",
+      "translation_sha256": "ef98961718969ff019408e9926a037875adb11343d306aeccc122e889eed61b2"
     },
     {
       "id": "065-007",
@@ -49,7 +50,7 @@
     {
       "id": "065-008",
       "source_sha256": "63fd7b9b4627c677005cc5a4c3b29c6670334f57a23c6f4dce25260f5eeb8914",
-      "translation_sha256": "22597116955208b29653e9a83e162dad07d1b85112cfe79968476a0bffeca4ad"
+      "translation_sha256": "b9aaf84009748bda28804225da2cbdd8feb82891077e4bc0d0be86d4d57de609"
     },
     {
       "id": "065-009",
@@ -393,8 +394,11 @@
     },
     {
       "id": "065-077",
-      "source_sha256": "6fe3a5f60103602b0136eadf4b14fffc4b5ac7037be9dd6320a16fbf79e036d9",
-      "translation_sha256": "77c6a2219e7172ca3d850485af266557dbc221eec9f2c31588d4e2741570dbc2"
+      "source_sha256": "c85d8cf27170d46c5946f1375232b4ef5166b76cbd4a78cd62bfd6f908359cef",
+      "translation_sha256": "ed2d87ce7ebc982443182bdda0766350618341c68a0cb10b9bb24376e2f435dc"
     }
-  ]
+  ],
+  "status": "reviewed",
+  "completed_units": 77,
+  "total_units": 77
 }

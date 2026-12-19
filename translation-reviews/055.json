@@ -1,9 +1,9 @@
 {
   "id": "055",
   "status": "reviewed",
-  "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
-  "source_sha256": "0c829eeedd48a6a89063f7de4ec883e0b06a346dfdeeefbfc55dc9551b580d57",
-  "translation_sha256": "4c210f4265b35ef2b635b7156274e063949325c8cb0ace6a16f4244e486c2084",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "edda93b77acf43b3f5d4e029a79cc61dcdbf0a4a43d75eb275aa6641c09e3a43",
+  "translation_sha256": "55ea7f83a37720190773c9654c86f742de9a3fdab615fdcc34f76bee1b38f472",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 87,
   "notes": [
     "All 87 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "小改：拔阿罗自述归途改为直接引语并补“阿爷教的手艺”，读碑改为问答，补常三买园一节，纳尔赛自述改为推约南、拉人时刀在手（v0.6）；改正“试殿中监”译名；十一娘统一为십일랑。"
+    "小改：拔阿罗自述归途改为直接引语并补“阿爷教的手艺”，读碑改为问答，补常三买园一节，纳尔赛自述改为推约南、拉人时刀在手（v0.6）；改正“试殿中监”译名；十一娘统一为십일랑。",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -31,8 +32,8 @@
     },
     {
       "id": "055-004",
-      "source_sha256": "002a9a09ee16d4e17029db306adba6428095a51535f506514d9847577bee7962",
-      "translation_sha256": "40ea0fcdba1879299d562ad2d9565102811392fbf6aae56e9d62349bde0dd077"
+      "source_sha256": "81116b41a5eb753a02d859fcc5217f9c441ac513f0a2b3f836195e20b450c31f",
+      "translation_sha256": "e9c5b725a5e015187b3331a74d789d12ec9e7cf04fdf6251bfb0edea9ddfc2d8"
     },
     {
       "id": "055-005",
@@ -52,7 +53,7 @@
     {
       "id": "055-008",
       "source_sha256": "de2d82f51a376433d651f3ae7d72cbbd02e30f5295cc15ff94a51aedaffbce7f",
-      "translation_sha256": "8c4b9c6b21b4aac7be413d0ff0f478c33dc61835e6beaa95bcce3e4c7cd0422d"
+      "translation_sha256": "0955422b2c2bdd47cec864d90b06298fc19a07cf18a5daa0ae8dedb945a36571"
     },
     {
       "id": "055-009",
@@ -97,12 +98,12 @@
     {
       "id": "055-017",
       "source_sha256": "84a756afa8dfa05d18c92c8d77564dd6251d58eb82cf8ef31e2555d057ad3e61",
-      "translation_sha256": "833233a4cb4a8e18cb803be6e32cc6813b582fbf545bae6ad9c3dc3596b53ecb"
+      "translation_sha256": "417217aee299215a45197fbeea63693a53f9a5eb7e8d7be4639e4fa61148981a"
     },
     {
       "id": "055-018",
       "source_sha256": "75a57e324ddf4cad394db22c239410342c01cc61caf71d8f0f9f47ae2494c5de",
-      "translation_sha256": "0657547cf620b3f4dbd9b9e000e811da285521ddc25a2d02266cfcbf7d6d160c"
+      "translation_sha256": "06716da0dbec7d3b80f66e17a8be1267bcc922bcc77b13b9f2ef46a3bd1b34fb"
     },
     {
       "id": "055-019",
@@ -167,7 +168,7 @@
     {
       "id": "055-031",
       "source_sha256": "b6b62e9973a125f616faf824360fce9bb34c8b2f677c7451a774fefc98e68956",
-      "translation_sha256": "67aa7040762ad174b7acd51e152968dbe5f875c728dd092f72f2d55cc04577b6"
+      "translation_sha256": "492bdf636764eaff3ab013359ebdbffd9d7146437a170e70364f4ce9c2fb4a5a"
     },
     {
       "id": "055-032",
@@ -302,7 +303,7 @@
     {
       "id": "055-058",
       "source_sha256": "5dbcec73b1a847ef1fc8d5cf102be1d487db5c080fb47e4565506ed2d582c0fc",
-      "translation_sha256": "5dd429631e0ed9b07b31af5be8ebdcba7cb3282a915f50b08836484ee9ced49b"
+      "translation_sha256": "322f6bf0ea0bf402442f2726101d1f20bd4d00cc1fbb631057de7898ddc6dcdb"
     },
     {
       "id": "055-059",
@@ -337,7 +338,7 @@
     {
       "id": "055-065",
       "source_sha256": "963666a6de8de0719e8413132277d6d4c1e95a74eb0668d6e6dd9a99124162c1",
-      "translation_sha256": "547f664d9402d0588bd2906b8291a1ee483a3e5957c454413c4874332aa9ef14"
+      "translation_sha256": "6250247619846b6dfa1d5f811ee25a5b068fa7b7ea4b7915f1ddbab23d54fb53"
     },
     {
       "id": "055-066",
@@ -366,8 +367,8 @@
     },
     {
       "id": "055-071",
-      "source_sha256": "9c1b820fee4acf9f05954cf63c59640619560aacbd64a16829b61205ddac7649",
-      "translation_sha256": "dfe5a3ca264fe0d69daf200c3f07839deb1daa06093167fb24acc777fe39554c"
+      "source_sha256": "22dd29b2208db2ba694caf7f363db2904f136f73a7be6372e8132f17569dee94",
+      "translation_sha256": "f20e2c3abe801a2dece19e07bb5bba1f836703bb5d992dfe054a2ed1c6cb9ef2"
     },
     {
       "id": "055-072",
@@ -426,8 +427,8 @@
     },
     {
       "id": "055-083",
-      "source_sha256": "446946a46f15fce0ec0383a17c7135c95675b8f297ffadf9f00c6b3e24a1f3bd",
-      "translation_sha256": "290d69a49e12e8021d03b8f5a8e7483d4e5831c354eda6727b88ecb169c4c112"
+      "source_sha256": "bdf062cbefb17d03d7023a4f4f2d036b3595838ffc3956ae624789546edfc246",
+      "translation_sha256": "c003cea8304b4077e04e24152258ccceb25a771b5308b7b09237a49a9d236633"
     },
     {
       "id": "055-084",
@@ -446,8 +447,8 @@
     },
     {
       "id": "055-087",
-      "source_sha256": "15c39c01c4d90645199c62b84e9662196a50cacacef0a348924ee260761ff4ca",
-      "translation_sha256": "f0d37850cd5cbb5aeee0996fd7422f0475446e65d4f18c4376a4f9bb26d707a1"
+      "source_sha256": "e027161da725d89f1f72426b7ee9316ab8f08f4a11b8cd85e785a20ea5434c71",
+      "translation_sha256": "482f60ebd4e3ad19c6ddc914a01d3c9a36af882fa2e602e6e230623805784e66"
     }
   ]
 }

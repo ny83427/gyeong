@@ -1,9 +1,9 @@
 {
   "id": "061",
   "status": "reviewed",
-  "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
-  "source_sha256": "db296da18e69758fe659bdae7c44f5b26857250f540b7930bf84fadf329bedd6",
-  "translation_sha256": "08d196ad584828aede5e3551346c8683d120752c61d9fe3c70b564dc7e57957f",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "a90f91ac678c29b4f16a9c8c0ba313b18b84bddc1336e5f117b6b1217302b570",
+  "translation_sha256": "db2f297be7497515a63ec2ec571a74d82025f4a397446ff2848b71d33698ad3d",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 99,
   "notes": [
     "All 99 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "小改：补译万年县“所司另议”案卷三十五年未结、老人送来“钱一千一百缗，帛三百二十匹”纸条、临终念德默特与“孟”（v0.4）。"
+    "小改：补译万年县“所司另议”案卷三十五年未结、老人送来“钱一千一百缗，帛三百二十匹”纸条、临终念德默特与“孟”（v0.4）。",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -31,8 +32,8 @@
     },
     {
       "id": "061-004",
-      "source_sha256": "fea1148dfedec3ec4184292a8b9f7a396b7d81b3a79633072a1c60b158cf2bf1",
-      "translation_sha256": "42a47c56085c708b4c64c045e0f786dcf2808ccd8fc8802a2130037f50c0fbcd"
+      "source_sha256": "650449d4f032cfc57ed5fb2c56aff452a3fd4a46a2f33a5d4a5244c701e94260",
+      "translation_sha256": "e837ba3a676336b7d63b37ee633eabf3f3fc55e47ce8e46611e4087769ed67c4"
     },
     {
       "id": "061-005",
@@ -96,8 +97,8 @@
     },
     {
       "id": "061-017",
-      "source_sha256": "9728a5a3ae820d4fd50073bd90924ec4532a10e004bc9dd1874524b16ae8912e",
-      "translation_sha256": "e8c9a00c4ea0fb922f28a2edf08c56a619d6f5af9eadbdccaf3161428fdad203"
+      "source_sha256": "96bb5dd01c81e29aad2ad91dfa28d0dac1e6c9f16bf372c049f0f5c3d64fa663",
+      "translation_sha256": "a247fddd67a387836ab7d7cd96f8a7b070f36cd24466ebda9ca02ceeb87cb12d"
     },
     {
       "id": "061-018",
@@ -322,7 +323,7 @@
     {
       "id": "061-062",
       "source_sha256": "b7237c4718edf712517e9ccd283b06453b1bbce584263ed785e83c6f53405005",
-      "translation_sha256": "4c5b45a5ea388d218b4bdbcecdc2a4247e9223af897a66d0c554c1dc6bc566ca"
+      "translation_sha256": "f306bf976d6e563e8f4e20619a5460f3f897311a2d2828a75c4f1db2a3b16b81"
     },
     {
       "id": "061-063",
@@ -336,8 +337,8 @@
     },
     {
       "id": "061-065",
-      "source_sha256": "aa81b751dccf8a0741de0c2a75753e3ee12541994790d0d97f0d08a01365bcee",
-      "translation_sha256": "153b713866917984c091f5b19cd451272c4460c745eb7504068bec9f61dd3715"
+      "source_sha256": "5cad393e3d8b69ffced027419a3d24791df6ad0c7d1bc5a089defa70f5b8eae0",
+      "translation_sha256": "846ee2f7682da990137a8251e368f6deda6a55ac2f3f35d22ce43aaeb7f7b227"
     },
     {
       "id": "061-066",
@@ -481,8 +482,8 @@
     },
     {
       "id": "061-094",
-      "source_sha256": "85b3ef924302f03b4ff100f89b213224d14c3fa0e3d46a24f39eff75d80b5f1a",
-      "translation_sha256": "7aba50de3450f39367245369ae79fc4fea3033e610620d06a9dcb3f59c69b442"
+      "source_sha256": "49276c650d97200be7c5f5ee2af84cb8f6ca6a8a8ea7de5e4128ee8c74cded51",
+      "translation_sha256": "0f31f0a5cbb0b44f3df681ed4c4c69e21aac6f238c9cd265ba6d4ac7d6d8e613"
     },
     {
       "id": "061-095",
@@ -506,8 +507,8 @@
     },
     {
       "id": "061-099",
-      "source_sha256": "2f03fd32722d050eaeae39e6163b9d271782700183a64346853f539245e1e859",
-      "translation_sha256": "803cd2f5538590a918726ffe198c8cca65e44dad7b92a5468c8d954bf424853c"
+      "source_sha256": "e027161da725d89f1f72426b7ee9316ab8f08f4a11b8cd85e785a20ea5434c71",
+      "translation_sha256": "482f60ebd4e3ad19c6ddc914a01d3c9a36af882fa2e602e6e230623805784e66"
     }
   ]
 }

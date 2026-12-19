@@ -1,17 +1,18 @@
 {
   "id": "085",
   "status": "reviewed",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "source_sha256": "d77cf2809bb0cd728e1b589e9c1979a92dfd276aea260917e4eb4716d878811d",
-  "translation_sha256": "ba4a414d2835d823ca844105cccd809cc0d6265638d411ac9f7f92bde31d2658",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "7c2ef27f842c277d6ea19de21f494f78bc9f44dc55a83e7e10777124e7cfb6e7",
+  "translation_sha256": "f6bb0068e3a2880f6d790d42e40b8a4b7aaf46dd532ada68fd9f1971c63bd40f",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 110,
   "total_units": 110,
   "notes": [
-    "110 source and translation blocks aligned in order; all 7 separators, opening stele quotation, historical footnote and revision metadata retained.",
-    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, kinship terms, names, dates, numerals, negation, the Zoroastrian fire's return, Elijah's stay in Merv, Lingbao's death and burial, and Salang's return to guard the Baghdad patriarchate."
+    "All 110 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, kinship terms, names, dates, numerals, negation, the Zoroastrian fire's return, Elijah's stay in Merv, Lingbao's death and burial, and Salang's return to guard the Baghdad patriarchate.",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -21,8 +22,8 @@
     },
     {
       "id": "085-002",
-      "source_sha256": "0e4d9dfd8e984b90c6aac79d262d636706c3ed581f317e1eb043884cffe37a26",
-      "translation_sha256": "9eb01441b77dd447534776bd5af0291f500b007fd6b2c64e2ddff766e5a6249a"
+      "source_sha256": "e5dcad833706b068e139e9a9431344f56aa70c39632d5562795280c9fc9c62c2",
+      "translation_sha256": "58ab78cea949894e7187094096df2292000270f1e71a0f93a6ae36c22c419182"
     },
     {
       "id": "085-003",
@@ -91,8 +92,8 @@
     },
     {
       "id": "085-016",
-      "source_sha256": "b923df7130d22322a9731a5afc71f71fc92a8f7e9daf1321e8f06553d60bbdc5",
-      "translation_sha256": "5f546404ce4ae124aea3337362d7b6eaf32d34f9b32f8d2854f3ef974c950838"
+      "source_sha256": "3027cbf94c1cb57bfe6b38d075b0a5f5fcd97fd4834f92386fb3bf69defb70db",
+      "translation_sha256": "cc08c5d4ce14821ee16a5a47021dc699f6aa30f504c2103f40f75a042889471c"
     },
     {
       "id": "085-017",
@@ -306,8 +307,8 @@
     },
     {
       "id": "085-059",
-      "source_sha256": "34647640a8ecef0a03b2fe107ee12501642e09f27e9bb33cc40524cc6c808eb3",
-      "translation_sha256": "2b8b00b426c643c365220666e52bc561549ad55b507ffd74f311b27e2f836d9a"
+      "source_sha256": "89571526e465435a6f0e840c3d92312cc18678f1430b926853179cf5aadc8042",
+      "translation_sha256": "e5281aee8068ab580cde545464645bf8813b656b489969daa7c073d025896e47"
     },
     {
       "id": "085-060",
@@ -342,7 +343,7 @@
     {
       "id": "085-066",
       "source_sha256": "cf8182fafa92bc7dc73a1112ef03a1e6b143948c495832dc1c5d1316a9603a21",
-      "translation_sha256": "56bc32aeac6db316c47a3b39919d5c40e8ab79644f3347287ee02f1726211da2"
+      "translation_sha256": "29eb2705a0f25309478d43930f5eb61566e558c11816937d9b6b9a1a699b76af"
     },
     {
       "id": "085-067",
@@ -461,8 +462,8 @@
     },
     {
       "id": "085-090",
-      "source_sha256": "b2b02accf1d1879880b30a32d74ef3b4d22c2d945d579c849aab6486306dfed3",
-      "translation_sha256": "2afe168e0c56246ca205dadb934a5c32e2b376a08cf9f663c4633b09fa274c80"
+      "source_sha256": "34d35aa039c6fd819c7549f4262e4eafbcf7b5f29f49ad9377a1038198c78458",
+      "translation_sha256": "60460a7678d3aa877d52c1cb3f2b8259d70fcf7139cbdfb7521725b78b3e8e4d"
     },
     {
       "id": "085-091",
@@ -561,8 +562,8 @@
     },
     {
       "id": "085-110",
-      "source_sha256": "144850e7192c62fd55d61dd5194ec4d871c89e82d50ff643870ff3d90f3ab255",
-      "translation_sha256": "700a4753c30c47fe933c28bc1543421442ffb96cec3c6b27c6fe977e8acd4584"
+      "source_sha256": "a3c4fcec285be2a56f43b2b6b843963c2f5bd31f55b237389c10befa93af22ba",
+      "translation_sha256": "4bdb5a6b22dbe07f36225cd720d806764b2c0d31afd23d37833d07d5a8892c32"
     }
   ]
 }

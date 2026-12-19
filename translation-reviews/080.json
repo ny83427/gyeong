@@ -1,17 +1,18 @@
 {
   "id": "080",
   "status": "reviewed",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "source_sha256": "e8593e2e9ce8c0fdc544330602e41b784eff8ca159be4ea71aeaa531f4437705",
-  "translation_sha256": "4d8d1ad2ec89738973caa5899c7388202e0578ab699196217a53f4ce01de3ad4",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "71fdaaccc32845b57d44754e9526f01bdf539b6fc9859fba5c5366a9fd03238b",
+  "translation_sha256": "b411f94dfdb24b57d503a4175074d9e7f61d7f8acbdd066fab95ad3a1e9ab2b4",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 98,
   "total_units": 98,
   "notes": [
-    "98 source and translation blocks aligned in order; all 6 scene separators, the opening stele quotation, historical footnote and revision metadata retained.",
-    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, Zhang Yichao's uprising, the He-family reunion, Christian continuity in Xizhou and the full crossing of the Moheyan desert."
+    "All 98 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, Zhang Yichao's uprising, the He-family reunion, Christian continuity in Xizhou and the full crossing of the Moheyan desert.",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -21,8 +22,8 @@
     },
     {
       "id": "080-002",
-      "source_sha256": "01a78aa9e6f6b3a8ce292b43da856737e6c57b1b02ec33ab208eac56b1ed09e7",
-      "translation_sha256": "960bee7f2b413b9e798605a97c02de39fff92b73717cd7f6c5a5f16e2024394d"
+      "source_sha256": "1bf0645fb27646d11b6bb8a291a1c45a147147cd03ea3bc99f95856426a741e0",
+      "translation_sha256": "fef4d6f902806a45438b718af2086df3777261345fc42f61644dd3087fb7a21e"
     },
     {
       "id": "080-003",
@@ -106,8 +107,8 @@
     },
     {
       "id": "080-019",
-      "source_sha256": "5e9b7cd7563e7962ca1bcdad52fd1ecba0bf416811a17c097b4e679e543fd54a",
-      "translation_sha256": "e1a421013341a1b2950ddeb3467179268dabc1f4398b0a0bb6a8ac5cd8357748"
+      "source_sha256": "63fb876d5c26172bd19200620335d9eac8facdf6500253694f86734cd513d21f",
+      "translation_sha256": "adbeb0af78779cb47b339e33bfc9f7896d47cfac8b2ce223e9ec660bf40701a6"
     },
     {
       "id": "080-020",
@@ -291,8 +292,8 @@
     },
     {
       "id": "080-056",
-      "source_sha256": "c9008b5a6aa3a7106a691ab03840303c309826ba21cc772cb85d7e9ba8da5997",
-      "translation_sha256": "66031b1fb31f90e57210dbe50f27337d6d76117ef1ad2fb77601f502621768bc"
+      "source_sha256": "d75a885248e54184ccbda8e2a0464b2f422b764da08fe925fbb319ba67fa71c5",
+      "translation_sha256": "d521a27ee4f5d367bf57a2de967c4afa491dcbee3c4d846b7e360c91bf73cbc6"
     },
     {
       "id": "080-057",
@@ -501,8 +502,8 @@
     },
     {
       "id": "080-098",
-      "source_sha256": "c1efb00ed8bfe0c1a1c3fd256ddb62ba41a13bd540d2b6679d1e0792d0acbae7",
-      "translation_sha256": "ae2c850539d3b2754c5c0676851bf7366b8c8af6d3f2ff0ab7d63af3d146a6bb"
+      "source_sha256": "095fcb0fdf20641ab1aeb6791766398d364c39f07822787838f8495b6d01a772",
+      "translation_sha256": "4a624626a32385c3eecb5555005f60be11132e568e49c15f34c277cb91d4dbe1"
     }
   ]
 }

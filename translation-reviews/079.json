@@ -1,18 +1,19 @@
 {
   "id": "079",
   "status": "reviewed",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "source_sha256": "1689fb99527106efed7198fb08ae63320b1debede6c147c57a256e37591bdbe6",
-  "translation_sha256": "c6df552987fbb0715821193b576e8e20b67fb045bf3b1288842df6824a72a970",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "4ea0232061db13155bad872e043e66026c553a9e1262daecfe815204e7a7c714",
+  "translation_sha256": "316d93bc2fa790c4426b3d25f9c33e7e2c2908f5c5aca81256a991a2e383b200",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 154,
   "total_units": 154,
   "notes": [
-    "154 source and translation blocks aligned in order; all 9 scene separators, the opening stele quotation, historical footnote and revision metadata retained.",
+    "All 154 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
     "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, liturgical terminology, the Liangzhou community, Joseph's death, deposited manuscripts, Mogao Cave 220 iconography and historical cave-library notes.",
-    "The source file differs from the older hash recorded while chapter 078 was pending; this review uses the current source at commit e41a41828a080d0e2115a3d1c9413b7cb41f91f0 and records its actual SHA256."
+    "The source file differs from the older hash recorded while chapter 078 was pending; this review uses the current source at commit e41a41828a080d0e2115a3d1c9413b7cb41f91f0 and records its actual SHA256.",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -22,8 +23,8 @@
     },
     {
       "id": "079-002",
-      "source_sha256": "30fd183db70bbc439a42ea80abc7eb7eb278a20732443c0541e4f4c0046b0921",
-      "translation_sha256": "d885e05f56e780ca51b38d61ac05386cb85c9f9e8c6f157a3a806e4858847449"
+      "source_sha256": "bee2572464db05c20156c24fa156c39caa29332382bfb164bc9d8de43afbfe81",
+      "translation_sha256": "571db8fbac040e1a87995f7dbd5d56dd749ceeefa57230973442b38e520ef96a"
     },
     {
       "id": "079-003",
@@ -172,8 +173,8 @@
     },
     {
       "id": "079-032",
-      "source_sha256": "5f4a5d3a0d47e29d5cf59c443cc3cd3c1fd63241034a7a32aee6a1059cf0db4f",
-      "translation_sha256": "5c5d9b92e0b39a75a3a81c58821991ad58a061d74a3a6a886670e08b874c797b"
+      "source_sha256": "22e613597cebc4cca43ca4dbe99c9a708bc1ee0c538a8c4e72c404be04c3aec5",
+      "translation_sha256": "93e1720b1c10b8ea2fbacc0260224a7f7b32dba360dafcbe7818ce3c869b547f"
     },
     {
       "id": "079-033",
@@ -332,8 +333,8 @@
     },
     {
       "id": "079-064",
-      "source_sha256": "bd492824ae28b48edfa40fd9a1ab83636b05548ea50ba74a1124739b780d4788",
-      "translation_sha256": "066e7b1ff85ae385e3d72adf41bede85ac9fa640de4472372d9fc350549b5ce7"
+      "source_sha256": "168ff353536b2b79dbbc6e769c2d0370d235ac3cf87c8e0668d46ec9856b2e94",
+      "translation_sha256": "c21e55b8c31fd7ee40c43297ff5f23446a74d14d9806aad438585d5bf2a4f818"
     },
     {
       "id": "079-065",
@@ -467,8 +468,8 @@
     },
     {
       "id": "079-091",
-      "source_sha256": "7ecc789781115bfed2d5c3343b328c04bbba4b3fcf521722fb054d8c0843c4ac",
-      "translation_sha256": "f2b5aaa301d282bea186d975d96540a3cbcecc92a59ce5546d0a3076459b8a77"
+      "source_sha256": "1f49c24f9c76a2f342ae64a13fd55101b7c2d09b40ed29c7f79086782175986d",
+      "translation_sha256": "5340e229de094c5a94a7179ee908d1fc044c26081e606321ec5f3c2fbef4d18e"
     },
     {
       "id": "079-092",
@@ -782,8 +783,8 @@
     },
     {
       "id": "079-154",
-      "source_sha256": "48e21d04e9c0660770a296584569c64506ef9779911dee9aa822674dd6d33e96",
-      "translation_sha256": "5abecad3f497ad71cbb26c5e1e055cddbf094112b78cfd3e067c67e7aa04cfc5"
+      "source_sha256": "420874ae8de535c0d7631d707423e996378984399a139a4a5674b9354f5dda98",
+      "translation_sha256": "906dec44afab7e3ee8e6c3889fef9e0595c7719aaec6a785a814f05d56f683cd"
     }
   ]
 }

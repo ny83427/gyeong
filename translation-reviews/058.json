@@ -1,9 +1,9 @@
 {
   "id": "058",
   "status": "reviewed",
-  "source_commit": "b549468d32050a5083b7d62fab9b96907ed6ccd5",
-  "source_sha256": "1ef3136bf805308d5a6db4a951e42a6346a22d25893ac821252999030e477fb1",
-  "translation_sha256": "092546a0e243140c406b0d4bbc15d312cfc7700bf27ec7f7ac5c34338661d336",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "2dfc1a8ffba2836e773be009ba18fc41247d389b49d56b54557acfd75281ab18",
+  "translation_sha256": "f1af3e2040c6a4a8c6fe13f297b61106fba6a409f11f91c3e4c880a64a33428b",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 130,
   "notes": [
     "All 130 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "按现稿 v0.4 重译：新增陈六还米、寺中流言与景净访德默特、德默特访拔阿罗、园子收回诸段；七日一荐统一为 이레마다 한 번 봉헌，荐饼 봉헌 빵。"
+    "按现稿 v0.4 重译：新增陈六还米、寺中流言与景净访德默特、德默特访拔阿罗、园子收回诸段；七日一荐统一为 이레마다 한 번 봉헌，荐饼 봉헌 빵。",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -31,8 +32,8 @@
     },
     {
       "id": "058-004",
-      "source_sha256": "696521b3bf8de3919a9bfd4db1d9e174ea7db901fab0f0abbc60b4e75e07b02b",
-      "translation_sha256": "3f36b82f5b0e3f78523048e7cb14f1110f0b03f47b80afaa7282b1a1f6a605e2"
+      "source_sha256": "d9350fc4b6e13bce69bc07abddf52adb7c1860d1c778573198896e315d928efb",
+      "translation_sha256": "64f38a94162b3c300de26b899e9c78824b19f438c75a13eac1b38079c6a0010e"
     },
     {
       "id": "058-005",
@@ -661,8 +662,8 @@
     },
     {
       "id": "058-130",
-      "source_sha256": "7e183366d91ab2f051b48fdd75c382038eef2d06a9787ec4da5dd009b48efd18",
-      "translation_sha256": "ba8f2d55c50a2f95568a1da604f6bf0dbc74cd885e1823f7dcf90bd8e5c9b916"
+      "source_sha256": "019ce04e6cd9172f4a7a8d3ab292b255122c444dc0daed9ac62af11a9fc0d1ec",
+      "translation_sha256": "a3dcdf0e456a0db675c0897c977ff6b1b63f6afa052ad76a584e9781daae0aa6"
     }
   ]
 }

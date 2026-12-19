@@ -1,17 +1,18 @@
 {
   "id": "072",
   "status": "reviewed",
-  "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "source_sha256": "feeb8b5d9eceac937121bcbc9c9d79267851a2b110bd80e75a9424ac66660c72",
-  "translation_sha256": "1ae5038beb12c370440ed12769fd4ee0c8984e255a7e75a6107378eb14cbb3ba",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "8509e9c2c78197f0f1558e440d14f0193ccc0502451b8fe34ed17962bd7aaec9",
+  "translation_sha256": "87b66e6e6dca16ce544dd3ee9843593492d42b7e8c75c0f54729ca287bdb47e4",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 144,
   "total_units": 144,
   "notes": [
-    "144 source and translation blocks aligned in order; all 11 scene separators, the opening quotation, historical footnote and revision metadata retained.",
-    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, monastic terminology, the bread-rule exception and narrative continuity."
+    "All 144 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, monastic terminology, the bread-rule exception and narrative continuity.",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -21,8 +22,8 @@
     },
     {
       "id": "072-002",
-      "source_sha256": "450a8985990a9e60eee811b89568950729930b7a179ff388efd2a17f9e912828",
-      "translation_sha256": "2ecf557fb4f328dd731e87b93759b7406f30b4c735f4919511478a153ba863d8"
+      "source_sha256": "040149babd118907204ed502eba492190d88c79f0dae2ab2cd7107d26b23d57f",
+      "translation_sha256": "8d05dc22efe78f0f1a8d729660e6deba26bef1b8be52cb9fd1ecf094f7dae462"
     },
     {
       "id": "072-003",
@@ -31,8 +32,8 @@
     },
     {
       "id": "072-004",
-      "source_sha256": "033848e352ada55d886baccfb8c9a6ac1ffbea459a9d2b327ef437ccc4dedf05",
-      "translation_sha256": "5d4d773d4faa0bee1460e22e6d655f9b10c2cb2feb0d2dbe4ad9a9e7d3dc54ab"
+      "source_sha256": "ba2ea0369f8864e92bae4697aede4e853d47f6164edfd2d0f1afbab9d102e266",
+      "translation_sha256": "adb4c76ef8ee41ad6f16193751fbec17eb4fc0ce179de55ad26c5f214cd46d2c"
     },
     {
       "id": "072-005",
@@ -76,8 +77,8 @@
     },
     {
       "id": "072-013",
-      "source_sha256": "4e53852f158d377ca3a3730f30b5b7b327e306ded013fdecd7111993ea428732",
-      "translation_sha256": "d95dc4c856bc54f5cd10932fc5f18e56d3c3ead95b8467d2f471f6e29c1652aa"
+      "source_sha256": "3c32fb046f8b889627a894c3191df9155ab2cbf8549670b10f27902ea6884209",
+      "translation_sha256": "37889db8d81e790ff3fd924a1f9ac0139fae21854786174163ebf87f11b1fbd3"
     },
     {
       "id": "072-014",
@@ -237,7 +238,7 @@
     {
       "id": "072-045",
       "source_sha256": "a37d7c4cd970282fb6ef9083b4a01201c72e7bfb572bb9aaf7a17f68427e54a6",
-      "translation_sha256": "009bcf8c1af26a9ae614ba5dc98560cb1f7a52cc521229f7b1d75827ea7c08a5"
+      "translation_sha256": "8898641ebc8d557e4b544acae621f8839467e97ffbc8fdeb620dc371146965a2"
     },
     {
       "id": "072-046",
@@ -252,7 +253,7 @@
     {
       "id": "072-048",
       "source_sha256": "2472324f328a62f36c81ce8198b685f4fa620f6f29c304d6d75ee297b61ccab3",
-      "translation_sha256": "fa4fc08121e6d704d57ba82f14355ac8fe076ec54273c56f0ee485c360fbd1c8"
+      "translation_sha256": "a37ab911c12adcb320c087b92e0812f3b58ec4a556c293c366934509d1abd8c1"
     },
     {
       "id": "072-049",
@@ -297,7 +298,7 @@
     {
       "id": "072-057",
       "source_sha256": "09ae34c6fa71436a822d9d13ae63448881a55c4798cd60ea2cab2f5efd210f69",
-      "translation_sha256": "681828300d7909b646d1fb9bcabf3a1f3b2ee98a37c7f3cd26cf1d5078e5f84c"
+      "translation_sha256": "c767f4fe874bb1ae2034e247e47965e779cc730f1921b1bae97f784cbb1c48fa"
     },
     {
       "id": "072-058",
@@ -342,7 +343,7 @@
     {
       "id": "072-066",
       "source_sha256": "9f0be26b2787312c913bc1ac6241c40b65f125a14af0c2243353ed6ad4f9f74b",
-      "translation_sha256": "84952658cc623e3da283408688807b2f89648c1d3ea69acfcd1e033593936123"
+      "translation_sha256": "d741cf68b4d4200ec9a6c3e084247a099b0aa8575e95d88590aa25683079e21f"
     },
     {
       "id": "072-067",
@@ -377,7 +378,7 @@
     {
       "id": "072-073",
       "source_sha256": "ddf3f420926b40f55ec288709ee9a1e17bc89d3971b48942f83e5ab6db031e76",
-      "translation_sha256": "4e3b202c22e73bb4a36bcd86dbe30bbc58adb1e732443b49ab0e4c56376aafa2"
+      "translation_sha256": "7b49d737bbc3cc046701d9d7982f478dd5158275060604ee5cdcf014f1b37b61"
     },
     {
       "id": "072-074",
@@ -402,7 +403,7 @@
     {
       "id": "072-078",
       "source_sha256": "f03413e38ad6846144b9200425f081c2f4c90423c796b497f49c9e7aae9b990d",
-      "translation_sha256": "d40f6e2eb0695f5b89ac725af348b25b01ea89419d4f20e594c598a579213f3e"
+      "translation_sha256": "e3299ec427b4227a9ef65075f16b27636a635d88385e91f6ceddb94adb79e9b0"
     },
     {
       "id": "072-079",
@@ -572,7 +573,7 @@
     {
       "id": "072-112",
       "source_sha256": "548f766c462084cd6bf71225afe21aff91ed17c58084cd8ec4dad21fd858b415",
-      "translation_sha256": "6d11e7b1a59b2d6939ef1bcb3841edf47e377c40ddaf94b72a6f85d4a453d410"
+      "translation_sha256": "c70db03ed8b49ee56f4cea8597bfb74ad7da2f2c55fd0e9ebbd81b3078a272b4"
     },
     {
       "id": "072-113",
@@ -731,8 +732,8 @@
     },
     {
       "id": "072-144",
-      "source_sha256": "197954b8d8c25fab05902a9b5c2427874ada4b307b316ba7baa29b0402fe2d59",
-      "translation_sha256": "84b6486fbcd01e6eeba07ef78eb5d56bebcd570aca814e0e1750dacdfbd313e6"
+      "source_sha256": "c85d8cf27170d46c5946f1375232b4ef5166b76cbd4a78cd62bfd6f908359cef",
+      "translation_sha256": "b76d3ba2b993cc05f41311b6d73e7574d7f5086c4e03814766f9050426d6ee92"
     }
   ]
 }

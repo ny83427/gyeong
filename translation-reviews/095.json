@@ -1,9 +1,9 @@
 {
   "id": "095",
   "status": "reviewed",
-  "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
-  "source_sha256": "df039dedb0e0570244abf56dbdcc1bcaf1dc18dec60b3c814e1908196f62fa37",
-  "translation_sha256": "486250da30f76105254bc0949827ae40d8d7fd541f99d768aea629aec1890df4",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "890df4885716daeb23a74874c89eb548ddf127ea438fe3c01c6311827252e0ee",
+  "translation_sha256": "caec2609fa6b4d9fe12b04e89b7d7a9568db99233f729f06de805c7480d0e442",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 17,
   "notes": [
     "All 17 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "章号随第 51 章插入顺延（051–086 → 052–087）。"
+    "章号随第 51 章插入顺延（051–086 → 052–087）。",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -31,8 +32,8 @@
     },
     {
       "id": "095-004",
-      "source_sha256": "540834e02d782a629b494b26934efef93ae5cc317a36670a2be776b0551348b6",
-      "translation_sha256": "722a196e491dfe2550711216f97971aceac4ae44c23028c42091d31315d0d0db"
+      "source_sha256": "d0e1018928688d0a6ec754e120051db0eff40cf900b84ce0877ca14977275c40",
+      "translation_sha256": "53006795374c33d344f1e06fe242eae114157d6c80f15df7148b74d19d75b300"
     },
     {
       "id": "095-005",
@@ -96,8 +97,8 @@
     },
     {
       "id": "095-017",
-      "source_sha256": "6e3c453d3c387f14ba2e6a0ca745028437cb431bcf7932dfb8d70729b33f077a",
-      "translation_sha256": "fe55a48c2363abb6000161783d48cdcc66306cc14d4a0d4664cbd7fb15ee124c"
+      "source_sha256": "77e07acc6363c5a7297ac92b9373d058525e6aa708d2f40cc22b644781b414d7",
+      "translation_sha256": "3231ee3295cc1b3734d95b331e66891402dbcd4518d8e9e848dd413eb846894e"
     }
   ]
 }

@@ -1,17 +1,18 @@
 {
   "id": "083",
   "status": "reviewed",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "source_sha256": "1ff189460d38ae959cdd3707dd83065f0c8f5ee6c419aa3445508dfe8d3a97b8",
-  "translation_sha256": "1900d6c397e05e806b10a6dc5a6111f737f3676390c30e9e13ba9b647db88d65",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "ea5b3ad0a54bf483d0252a03031800229b863565c66d269d85acbf5f40457e1b",
+  "translation_sha256": "8fb74e670a5a3c3dc459b0fba1e3e2855955f68d531493c6d321399c3a471586",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
   "completed_units": 116,
   "total_units": 116,
   "notes": [
-    "116 source and translation blocks aligned in order; all 9 separators, the opening stele quotation, historical footnote and revision metadata retained.",
-    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, the Balkh homecoming and graves, Milis family register, Shapur's substituted punishment, surviving relatives, patriarchal reply and departure for Baghdad."
+    "All 116 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
+    "Compared Chinese and Korean paragraph by paragraph for meaning, dialogue voice, names, dates, numerals, negation, the Balkh homecoming and graves, Milis family register, Shapur's substituted punishment, surviving relatives, patriarchal reply and departure for Baghdad.",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -21,8 +22,8 @@
     },
     {
       "id": "083-002",
-      "source_sha256": "7b88375de34e1c4e9aa8b7501dca77c809ab7d2a74f0882ef069fcb67eb80e9f",
-      "translation_sha256": "7a18bc4cf5ebf0a86cd4977cfd28673c2aada6e9b5a711c18f76296882501822"
+      "source_sha256": "7e69c85a68fa637fceee2950f37c3660be3f8b2e7efab8f9bdd56dc3c2ab5a90",
+      "translation_sha256": "8d0838ad5f17b0af075e0a8ce5be4c179600c4ec9566496b510a7502367e0d8c"
     },
     {
       "id": "083-003",
@@ -76,8 +77,8 @@
     },
     {
       "id": "083-013",
-      "source_sha256": "29f109bc6d365bc9f3406145e551794523f94b394045af59e73ac3ddd8b1f628",
-      "translation_sha256": "f1d9dfb23cf9203e44dfa084a8c9cfd74111126e69ed5bf6bc23f9cce8202eea"
+      "source_sha256": "37144371c153518accf4c459d4fb101a4ad080f3329be46c28f42ef7bd0b79b9",
+      "translation_sha256": "7dfece25de09537f02b35c45ca73fbe82e47c709291964742faf3f71836e043c"
     },
     {
       "id": "083-014",
@@ -111,8 +112,8 @@
     },
     {
       "id": "083-020",
-      "source_sha256": "e1354d8790589e6bf64b6a268bf6236139c5cdf7c96f80fd537fe63bb540f0ca",
-      "translation_sha256": "e66efe37d915ed772cc2edaceded06d3163655fb485a11a1729f49ee3decb7b2"
+      "source_sha256": "ba7d7e993566f468a7ad65af7e07b334a74d41950edc9aa5a41e958de981d7da",
+      "translation_sha256": "826107797440ee0af87e9cdb423b6b4174f4d9b8adeba64c4d965b58df9d336a"
     },
     {
       "id": "083-021",
@@ -191,13 +192,13 @@
     },
     {
       "id": "083-036",
-      "source_sha256": "283c32582cf37dbeaa8b1fe7314452be8fedb4365b573c0e07146d865c7416ab",
-      "translation_sha256": "b327618af103f6695be51dad0ec78111f957f59230625b501396e567439bdd8c"
+      "source_sha256": "fc7af8e4edc81204c31daa89d0b4a5c3e9fca73a5b1f3e62bde5dc9471d43d55",
+      "translation_sha256": "e64f188e4bbdb1693e376541e256c17f587e80899da24006ebd7776b0b2e9c8e"
     },
     {
       "id": "083-037",
       "source_sha256": "cd364b32a3de0cd857cc9090d3ad895a3c39be5d51544cb9d0035a636986b60a",
-      "translation_sha256": "7236659faa6c9febb8157eae1fd5d9a59f80365bd7cc1b13f6c01ca29f82e996"
+      "translation_sha256": "a2cbb528da606a69b71cb47c139636bedcb1f823ad99a397efdaa133dfb289d4"
     },
     {
       "id": "083-038",
@@ -207,7 +208,7 @@
     {
       "id": "083-039",
       "source_sha256": "4ebe202462aa36544e17cd3c08f2417d9e8fd26fef208f43ab85783296360c7d",
-      "translation_sha256": "b926f4bc42f70e8a647fed7f04ad98d660dd12f095d6e17c2eb8b55ac30e3632"
+      "translation_sha256": "6063f7a2c6c4c62c49f01bc1eb309ac39010c852477dadf13558b180230f6b89"
     },
     {
       "id": "083-040",
@@ -247,7 +248,7 @@
     {
       "id": "083-047",
       "source_sha256": "951d30d822ff0343576930a8700589e963c6584a8fde374a9deb5f6e1bccce0f",
-      "translation_sha256": "cf76ab6d4fe383c3ced7f5268f8f38a2d3b103fcf2969ade6af7ff02a2b6ce1b"
+      "translation_sha256": "fc849c02a316368af2887b7ecb78b5d5eb272c769f273258381a47ca96af54b4"
     },
     {
       "id": "083-048",
@@ -396,8 +397,8 @@
     },
     {
       "id": "083-077",
-      "source_sha256": "3057432be78c1bcc2ba3569879c7707ff4ae070eacb8c44d0405d0211c735bda",
-      "translation_sha256": "13143363a8059889af97abb978977d4d0efac968ecbc01ec8458f97f67c83b7b"
+      "source_sha256": "1b6682d3ff777f4475222503b2a55d462d49f915ea67f6d3a6f8cff4ebca042c",
+      "translation_sha256": "e21e09a8f1d83a0b780a681fb42c32b1f4773933f70a9a7eb07ea819a7fb5bab"
     },
     {
       "id": "083-078",
@@ -581,8 +582,8 @@
     },
     {
       "id": "083-114",
-      "source_sha256": "2f1bd5a723ea98fa81bc1a97b7eea5083b3a90f96df0fac304712cbee5df62a9",
-      "translation_sha256": "6844ba9843572212c67fe78a095ed44ef289ca0fb6d15eff4c8ba75186081464"
+      "source_sha256": "2c9e3b1825257f790be06496b8e315d1b6b57c572b973e365563064135482d4b",
+      "translation_sha256": "54369fdbb4d77665428b8318fa8497ac0ae9e0507e6b40ed43a182ccca65a4a7"
     },
     {
       "id": "083-115",
@@ -591,8 +592,8 @@
     },
     {
       "id": "083-116",
-      "source_sha256": "5d4d915d173cdf4b86f0344c33bf87a2e98f57a9fd2df602952df557e8b3e0e8",
-      "translation_sha256": "1b076f88b7712ca2cd9d9bc6ca279a2df745ce03c2fab0e249d0bd7584c1546d"
+      "source_sha256": "420874ae8de535c0d7631d707423e996378984399a139a4a5674b9354f5dda98",
+      "translation_sha256": "f3a963e2cfc54a6e1b5586d552b53ce7b5217fa663d613a343b07e59a0413d01"
     }
   ]
 }

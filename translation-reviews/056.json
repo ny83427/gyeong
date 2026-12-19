@@ -1,9 +1,9 @@
 {
   "id": "056",
   "status": "reviewed",
-  "source_commit": "c258856e8eb5856932fd08e662c636ad2c9e64f0",
-  "source_sha256": "df6d76326597b2c81d6ec8f70d93bd99d75443e17c795f91c030d077819a5c2b",
-  "translation_sha256": "6c189f9fc7c17b7b3dd66df39f42b0c3912e4d0454b3311d6f239aca7b3b1717",
+  "source_commit": "79a6c1d5c272d100892e99f5cb4721434649bf87",
+  "source_sha256": "e4fe532f976863cc83a5249ca9b68ed1913c4662c57620309a43d7733dacc191",
+  "translation_sha256": "328db7aab2ac81a3e0f0164bc7ccf3b30effe58a61b3403550c1c1f3bd7ebb41",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,8 @@
   "total_units": 81,
   "notes": [
     "All 81 source and translation blocks align in order; headings, quotations, scene separators and version metadata are retained.",
-    "小改：补译园中米粮出自常家邸店、萨布里舒欲问拔阿罗、孟大娘送梨汤、加百列丢铜十字、史家新妇诸段（v0.4）；文件名与十一娘统一为십일랑。本章七日一荐仍作칠일일천，待第 7 批统一。"
+    "小改：补译园中米粮出自常家邸店、萨布里舒欲问拔阿罗、孟大娘送梨汤、加百列丢铜十字、史家新妇诸段（v0.4）；文件名与十一娘统一为십일랑。本章七日一荐仍作칠일일천，待第 7 批统一。",
+    "2026-12-19 第二轮第 4 批：按 jing 79a6c1d 更新。"
   ],
   "units": [
     {
@@ -31,18 +32,18 @@
     },
     {
       "id": "056-004",
-      "source_sha256": "8d4695a024686450c65e105ea9f0397ad8a32764a659ba4ee8a18b7a97318686",
-      "translation_sha256": "5f5b133286c0fd7bb20e39d9e80f501d8b237c4d4e189e46009efdd91c79ecac"
+      "source_sha256": "22f192a5e8f7948ac7337485f5ff2fe82a693cfad69f6394be1cf7f74bb8111c",
+      "translation_sha256": "d5a082bd3f1b3ebdaafc6ea25b189bbe3931f69c705dd978606a93c18ea3a61e"
     },
     {
       "id": "056-005",
-      "source_sha256": "19e09a626b4d61f8964635e6606b5a43bb3e5b3750004026ec8fc6ec1868ba4d",
-      "translation_sha256": "e2fa98efc79697fdde607a0e3bd44d5fd6467d331a64ca893cca2784b00ca912"
+      "source_sha256": "98e44e0e5b217326371c7cbf0375e15acd06532bc3bcfbef6cf62a1fa86f90ca",
+      "translation_sha256": "bc3cdbd2186f2bc1c50ce24e3e1e4470fc2da876ba55ffca9615e50f365d1d90"
     },
     {
       "id": "056-006",
       "source_sha256": "dfa4538e5c8fc83d9e9aeac7f282ba9789971fe9be4e6b18b8fea459bfb4600e",
-      "translation_sha256": "865636cbd1b9cb6383515569708651210bc14a622d643679653659b96c737f2c"
+      "translation_sha256": "11357c4f946638b67a9cfd341f51ed352200f4164b41b5ce49ecd40743b9f557"
     },
     {
       "id": "056-007",
@@ -96,8 +97,8 @@
     },
     {
       "id": "056-017",
-      "source_sha256": "af6bf37bb8c3105ad4760aba51c7dec15d774875fbb0f73c60820cf99b48f3fd",
-      "translation_sha256": "61989f25aa949684e99951561c5c1ff64384582e83c8617016f389e29d97ef04"
+      "source_sha256": "7863cec738d1150a29c303859d611a609a8e5a398e8f1bb0d2fc985847266a79",
+      "translation_sha256": "765b81df5ed47e5faa09498c2b556e42873ac9e14c68419e766840b161e54e8d"
     },
     {
       "id": "056-018",
@@ -152,12 +153,12 @@
     {
       "id": "056-028",
       "source_sha256": "306233f87be7e396da16edd8fbad9010e2ddc24a4c21394f6e13ea5075576344",
-      "translation_sha256": "83355e0003b6df37e25099a1fca5cc5915d0469eeb9645d7fd195af61ad5f10c"
+      "translation_sha256": "34b2e954148554ae3fdf96852584232531e1784e030a57774b9980d708afec7a"
     },
     {
       "id": "056-029",
       "source_sha256": "6fa0fc68e723aa7b94b3143bd92eb096c4c63e2e1a9010e28ab3a95c5a69906b",
-      "translation_sha256": "69efbadac49ada2a77203ea0af21899f312891e26cc6d4bd3b8d2363da01a2eb"
+      "translation_sha256": "1d06929f267a932aef9c1c164efe9364656f0dff69395cf6e9233df8000f1ec2"
     },
     {
       "id": "056-030",
@@ -242,7 +243,7 @@
     {
       "id": "056-046",
       "source_sha256": "a32d8c98cdb95bb85f246e624649bfd248af57213b6d53e445acd313e60debf8",
-      "translation_sha256": "ecb1fd86967deb93b4cd0c411e0a41600d5326307a92725ce4066f1a5b234e7e"
+      "translation_sha256": "575e23c55f8f27e78e0649efe8070bbd4049526886ad86a887e46e7a5d052da1"
     },
     {
       "id": "056-047",
@@ -342,7 +343,7 @@
     {
       "id": "056-066",
       "source_sha256": "e1a47bda4637ccbe99d91ac0ed3545f4b8456bab5ebf42bb773c823275f05abe",
-      "translation_sha256": "0c14ea2c9e156336cae4dea6e38e4991a9dd9ffbfc57504a3d90029f7dedf3bb"
+      "translation_sha256": "d240721dde5d46e5644c05bd5fdfadc70831fd4fbd6bd227321c6a998c1c0b0c"
     },
     {
       "id": "056-067",
@@ -416,8 +417,8 @@
     },
     {
       "id": "056-081",
-      "source_sha256": "2f03fd32722d050eaeae39e6163b9d271782700183a64346853f539245e1e859",
-      "translation_sha256": "803cd2f5538590a918726ffe198c8cca65e44dad7b92a5468c8d954bf424853c"
+      "source_sha256": "a35f1f2a01edf514fcb001760f87fad01125d13b52b5439f510cda47fa64a80c",
+      "translation_sha256": "0d4bd9dc4332ad81ab4ac1305befa85ace49c1e1287ee443853a0cd64809c9d0"
     }
   ]
 }
